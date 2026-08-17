@@ -2163,6 +2163,674 @@
           "title": "Type it"
         }
       ]
+    },
+    {
+      "slug": "improvisation-timing-drills",
+      "topicSlug": "improvisation-timing-drills",
+      "format": "long",
+      "intent": "education",
+      "feature": "education",
+      "priority": 2,
+      "primaryKeyword": "jazz improvisation timing drills",
+      "secondaryKeywords": [
+        "metronome on 2 and 4",
+        "jazz time feel exercises",
+        "rushing and dragging fix",
+        "displaced downbeat practice",
+        "subdivision drills jazz"
+      ],
+      "titles": {
+        "searchExact": "3 Jazz Improvisation Timing Drills That Expose Your Weak Bar",
+        "browseCtr": [
+          "Your Time Is Fine Until Bar 7",
+          "The Drill That Found My Rushing",
+          "Metronome On 2 And 4 Isn't Enough"
+        ]
+      },
+      "description": {
+        "hook": "Most players don't have a time problem — they have a time problem in one specific place, and a steady click is very good at hiding exactly where.",
+        "body": "A metronome clicking every beat will let you rush for two bars and pull back for two bars and never tell you. That averaging is the whole issue: you sound fine to the click and wrong to a band. These three drills strip away the safety net one layer at a time.\n\nDrill one moves the click to 2 and 4, so you're responsible for where 1 lives. Drill two drops the click to beat 1 of every other bar — two full bars of silence between references, which is where most players discover their phrase endings drift. Drill three keeps the band playing but has you enter on beat 3 of the form, so you cannot lean on the count-in.\n\nWe run all three against a Blues in F at 160 and then again at 92, because slow tempos are harder and everybody pretends otherwise. The Listening Band tracks onset density and phrase gaps, so when you leave a hole at the end of bar 8 the drums answer it — which makes a drifting phrase ending immediately audible instead of theoretical.\n\nFull practice table and the written-out drills are in the article linked below.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why a steady click hides rushing"
+          },
+          {
+            "time": "0:52",
+            "label": "Drill 1 — click on 2 and 4"
+          },
+          {
+            "time": "2:20",
+            "label": "Drill 2 — click every other bar"
+          },
+          {
+            "time": "3:58",
+            "label": "Drill 3 — enter on beat 3"
+          },
+          {
+            "time": "5:10",
+            "label": "Same drills at 92 BPM"
+          },
+          {
+            "time": "6:24",
+            "label": "Reading the phrase-gap fills as feedback"
+          },
+          {
+            "time": "7:15",
+            "label": "How to build this into a week"
+          }
+        ],
+        "links": [
+          {
+            "label": "Practice these drills in the browser",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written drills and practice table",
+            "url": "https://jamalong.vercel.app/blog/improvisation-timing-drills"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzpractice",
+          "#timefeel",
+          "#improvisation",
+          "#metronome",
+          "#jazzeducation",
+          "#jamalot"
+        ],
+        "full": "Most players don't have a time problem — they have a time problem in one specific place, and a steady click is very good at hiding exactly where.\n\nA metronome clicking every beat will let you rush for two bars and pull back for two bars and never tell you. That averaging is the whole issue: you sound fine to the click and wrong to a band. These three drills strip away the safety net one layer at a time.\n\nDrill one moves the click to 2 and 4, so you're responsible for where 1 lives. Drill two drops the click to beat 1 of every other bar — two full bars of silence between references, which is where most players discover their phrase endings drift. Drill three keeps the band playing but has you enter on beat 3 of the form, so you cannot lean on the count-in.\n\nWe run all three against a Blues in F at 160 and then again at 92, because slow tempos are harder and everybody pretends otherwise. The Listening Band tracks onset density and phrase gaps, so when you leave a hole at the end of bar 8 the drums answer it — which makes a drifting phrase ending immediately audible instead of theoretical.\n\nCHAPTERS\n0:00 Why a steady click hides rushing\n0:52 Drill 1 — click on 2 and 4\n2:20 Drill 2 — click every other bar\n3:58 Drill 3 — enter on beat 3\n5:10 Same drills at 92 BPM\n6:24 Reading the phrase-gap fills as feedback\n7:15 How to build this into a week\n\nLINKS\nPractice these drills in the browser: https://jamalong.vercel.app/\nWritten drills and practice table: https://jamalong.vercel.app/blog/improvisation-timing-drills\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzpractice #timefeel #improvisation #metronome #jazzeducation #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:50",
+        "beats": [
+          {
+            "t": "0:00-0:52",
+            "title": "The averaging problem",
+            "action": "Split screen: waveform against a grid, showing two bars ahead of the beat and two behind, averaging to 'correct'.",
+            "onScreen": "YOUR CLICK IS LYING TO YOU",
+            "vo": "You played that two bars early and two bars late. Averaged out, you were perfect. That's the problem."
+          },
+          {
+            "t": "0:52-2:20",
+            "title": "Drill 1 — click on 2 and 4",
+            "action": "Screen record setting the click to 2 and 4. Play a chorus of Blues in F at 160, deliberately drift, show the click 'flipping'.",
+            "onScreen": "DRILL 1 · CLICK ON 2 & 4",
+            "vo": "When you rush against a 2-and-4 click, it doesn't just sound wrong — it flips, and suddenly you're hearing it on 1 and 3. That flip is the alarm."
+          },
+          {
+            "t": "2:20-3:58",
+            "title": "Drill 2 — click every other bar",
+            "action": "Configure a click on beat 1 of odd bars only. Play through, highlight where the drift shows at bar 4 and bar 8.",
+            "onScreen": "DRILL 2 · TWO BARS OF SILENCE",
+            "vo": "Two bars with no reference at all. Most people are fine for one bar. Bar two is where the truth shows up."
+          },
+          {
+            "t": "3:58-5:10",
+            "title": "Drill 3 — enter on beat 3",
+            "action": "Start the form, count in, but begin the solo on beat 3 of bar 1. Repeat entering on the and of 4.",
+            "onScreen": "DRILL 3 · ENTER LATE ON PURPOSE",
+            "vo": "If you can only start on beat one, you don't own the form — the count-in does."
+          },
+          {
+            "t": "5:10-6:24",
+            "title": "The same drills at 92",
+            "action": "Drop the tempo to 92. Show the same drill falling apart at slow tempo.",
+            "onScreen": "SLOW IS HARDER",
+            "vo": "Everyone practises fast because fast feels impressive. Ninety-two is where the gaps between the notes get long enough to expose you."
+          },
+          {
+            "t": "6:24-7:15",
+            "title": "Using the fills as feedback",
+            "action": "Leave a deliberate gap at the end of bar 8; the drums answer. Show it landing correctly, then show it landing awkwardly when the phrase drifted.",
+            "onScreen": "THE FILL TELLS YOU",
+            "vo": "When the band answers a phrase you didn't quite end where you thought, you hear the mismatch instantly. That's better feedback than a click."
+          },
+          {
+            "t": "7:15-7:50",
+            "title": "Building the week",
+            "action": "Show the practice table from the article; CTA to try it.",
+            "onScreen": "10 MIN A DAY",
+            "vo": "Ten minutes a day, one drill at a time. The table's in the article — link's below."
+          }
+        ]
+      },
+      "script": "You do not have a time problem. You have a time problem in one specific bar, and your metronome is covering for it.\n\nHere's why. A click on every beat lets you rush a little, then pull back a little. Averaged across the chorus you land right where you started, and the click never complains. To a band, that's two bars of pushing and two bars of dragging. To you, it sounded fine. That gap between 'fine to the click' and 'wrong to the band' is what these three drills close.\n\nDrill one: move the click to 2 and 4. Now you're responsible for where 1 lives, not the machine. Watch what happens when I rush deliberately — the click flips. Suddenly I'm hearing it as 1 and 3, and there's no ambiguity about who moved. That flip is the alarm bell, and it's much louder than a click that just sits there being right.\n\nDrill two: click on beat 1 of every other bar. Two full bars of silence between references. Most players hold together for one bar. Bar two is where it shows. Watch bar four here — and bar eight, which is where phrase endings tend to fall apart, because that's where you're thinking about what comes next instead of where you are.\n\nDrill three: enter on beat 3. Count the form in, then start your solo on beat three of bar one. Then try entering on the and of four. If you can only ever start on beat one, you don't own the form — the count-in owns it, and you're just riding along.\n\nNow the part people skip. Run all three at ninety-two. Slow tempo is harder, not easier, because the gaps between the notes get long enough that you have to actually hold the time instead of being carried by momentum. Everyone practises at two hundred because it feels impressive. Ninety-two is where you find out.\n\nOne more thing worth watching. The band here is tracking phrase gaps — when you leave a hole, it answers. So when I end a phrase a shade early at the end of bar eight, the answer comes back and it doesn't quite line up, and I hear that immediately. A click can only tell you that you're off. A response tells you where.\n\nThe written drills and a practice table for the week are in the article linked below. Ten minutes a day, one drill at a time.",
+      "cta": "Run these three drills against a band that answers you — free in the browser, no signup, at jamalong.vercel.app.",
+      "tags": [
+        "jazz timing drills",
+        "improvisation practice",
+        "metronome on 2 and 4",
+        "jazz time feel",
+        "rushing and dragging",
+        "jazz practice routine",
+        "blues in f",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why a steady click hides rushing"
+        },
+        {
+          "time": "0:52",
+          "title": "Drill 1 — click on 2 and 4"
+        },
+        {
+          "time": "2:20",
+          "title": "Drill 2 — click every other bar"
+        },
+        {
+          "time": "3:58",
+          "title": "Drill 3 — enter on beat 3"
+        },
+        {
+          "time": "5:10",
+          "title": "Same drills at 92 BPM"
+        },
+        {
+          "time": "6:24",
+          "title": "Reading the phrase-gap fills as feedback"
+        },
+        {
+          "time": "7:15",
+          "title": "How to build this into a week"
+        }
+      ]
+    },
+    {
+      "slug": "rhythm-changes-oleo",
+      "topicSlug": "rhythm-changes-oleo",
+      "format": "long",
+      "intent": "utility",
+      "feature": "catalog",
+      "priority": 1,
+      "primaryKeyword": "rhythm changes backing track",
+      "secondaryKeywords": [
+        "oleo backing track",
+        "rhythm changes bridge practice",
+        "rhythm changes 240 bpm",
+        "bb rhythm changes",
+        "aaba form practice"
+      ],
+      "titles": {
+        "searchExact": "Rhythm Changes Backing Track — Oleo At 240 BPM",
+        "browseCtr": [
+          "The Bridge Is Where Everyone Falls Off",
+          "Oleo At 240 Without The Panic",
+          "8 Bars That Break Most Players"
+        ]
+      },
+      "description": {
+        "hook": "Nobody struggles with the A sections of Oleo. They struggle with eight bars in the middle, at a tempo where there's no time to think.",
+        "body": "Rhythm changes is thirty-two bars of AABA in B-flat. The A sections move through I-vi-ii-V territory and most players have that under their fingers. The bridge is a cycle of dominants — D7, G7, C7, F7, two bars each — and it is the single most common place to hear a good player come apart, because it's harmonically simple and rhythmically unforgiving.\n\nThis walkthrough builds Oleo from 140 up to 240. We isolate the bridge and loop it alone, which is the thing most play-alongs make awkward and which takes about four seconds here. Then we put it back in context and run full choruses.\n\nBecause the rhythm section is tracking dynamics and note density, thinning out your line at 240 pulls the band down with you rather than leaving you shouting over a wall. That matters at fast tempos more than anywhere else — the usual failure mode is playing louder and busier because the track is loud and busy.\n\nOleo is one of the three tunes available in guest mode, so you can do all of this without an account.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The form in 40 seconds"
+          },
+          {
+            "time": "0:40",
+            "label": "Why the bridge is the hard part"
+          },
+          {
+            "time": "1:35",
+            "label": "Looping the bridge alone"
+          },
+          {
+            "time": "2:48",
+            "label": "140 → 180 → 210"
+          },
+          {
+            "time": "4:30",
+            "label": "240 BPM, full chorus"
+          },
+          {
+            "time": "5:45",
+            "label": "Thinning out and the band following"
+          },
+          {
+            "time": "6:50",
+            "label": "Practice order that actually works"
+          }
+        ],
+        "links": [
+          {
+            "label": "Play Oleo free in guest mode",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Full rhythm changes walkthrough",
+            "url": "https://jamalong.vercel.app/blog/rhythm-changes-oleo"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#rhythmchanges",
+          "#oleo",
+          "#jazzpractice",
+          "#bebop",
+          "#backingtrack",
+          "#jamalot"
+        ],
+        "full": "Nobody struggles with the A sections of Oleo. They struggle with eight bars in the middle, at a tempo where there's no time to think.\n\nRhythm changes is thirty-two bars of AABA in B-flat. The A sections move through I-vi-ii-V territory and most players have that under their fingers. The bridge is a cycle of dominants — D7, G7, C7, F7, two bars each — and it is the single most common place to hear a good player come apart, because it's harmonically simple and rhythmically unforgiving.\n\nThis walkthrough builds Oleo from 140 up to 240. We isolate the bridge and loop it alone, which is the thing most play-alongs make awkward and which takes about four seconds here. Then we put it back in context and run full choruses.\n\nBecause the rhythm section is tracking dynamics and note density, thinning out your line at 240 pulls the band down with you rather than leaving you shouting over a wall. That matters at fast tempos more than anywhere else — the usual failure mode is playing louder and busier because the track is loud and busy.\n\nOleo is one of the three tunes available in guest mode, so you can do all of this without an account.\n\nCHAPTERS\n0:00 The form in 40 seconds\n0:40 Why the bridge is the hard part\n1:35 Looping the bridge alone\n2:48 140 → 180 → 210\n4:30 240 BPM, full chorus\n5:45 Thinning out and the band following\n6:50 Practice order that actually works\n\nLINKS\nPlay Oleo free in guest mode: https://jamalong.vercel.app/\nFull rhythm changes walkthrough: https://jamalong.vercel.app/blog/rhythm-changes-oleo\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#rhythmchanges #oleo #jazzpractice #bebop #backingtrack #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:30",
+        "beats": [
+          {
+            "t": "0:00-0:40",
+            "title": "Form at a glance",
+            "action": "Chart on screen, AABA blocks highlighted as the head plays at 200.",
+            "onScreen": "32 BARS · AABA · Bb",
+            "vo": "Thirty-two bars, AABA, B-flat. Eight, eight, eight, eight. The A sections you know."
+          },
+          {
+            "t": "0:40-1:35",
+            "title": "The bridge problem",
+            "action": "Isolate bars 17-24, highlight D7 G7 C7 F7 two bars each.",
+            "onScreen": "D7 · G7 · C7 · F7",
+            "vo": "Four dominants, two bars each, cycling back to B-flat. On paper it's the easiest eight bars in the tune. At 240 it's where everyone falls off."
+          },
+          {
+            "t": "1:35-2:48",
+            "title": "Loop the bridge alone",
+            "action": "Screen record: select bars 17-24, set loop, drop tempo to 140. Play through several times.",
+            "onScreen": "LOOP JUST THE BRIDGE",
+            "vo": "Select the bars, loop them, drop the tempo. Four seconds of setup and now I can live in the bridge instead of waiting sixteen bars for it to come round."
+          },
+          {
+            "t": "2:48-4:30",
+            "title": "Stepping the tempo",
+            "action": "Play the bridge at 140, then 180, then 210, cutting between them.",
+            "onScreen": "140 → 180 → 210",
+            "vo": "Twenty BPM at a time. If it falls apart, go back down twenty. There's no prize for grinding at a tempo you can't hold."
+          },
+          {
+            "t": "4:30-5:45",
+            "title": "240, full chorus",
+            "action": "Full chorus at 240 with Tony-style broken time behind it.",
+            "onScreen": "240 BPM · FULL CHORUS",
+            "vo": "Full chorus, two forty. Notice I'm playing less, not more — the temptation at this tempo is to fill every bar and that's exactly what kills you at the bridge."
+          },
+          {
+            "t": "5:45-6:50",
+            "title": "Thinning out",
+            "action": "Deliberately play sparse, sustained lines; the band drops in volume and density to match.",
+            "onScreen": "PLAY LESS · BAND FOLLOWS",
+            "vo": "Watch what happens when I thin out. The band comes down with me. On a fixed track I'd be whispering under a wall of ride cymbal."
+          },
+          {
+            "t": "6:50-7:30",
+            "title": "Practice order",
+            "action": "Summary card: bridge first, slow, then A sections, then full form.",
+            "onScreen": "BRIDGE FIRST · ALWAYS",
+            "vo": "Practise the bridge first, while you're fresh. Everyone does it last, which is why everyone's bridge is worse than their A sections."
+          }
+        ]
+      },
+      "script": "Nobody has trouble with the A sections of Oleo. Let's be honest about where the tune actually breaks.\n\nThirty-two bars, AABA, B-flat. Eight bars, eight bars, eight bars, eight bars. The A sections sit in familiar I-vi-ii-V territory and if you've played any bebop at all your fingers already know them.\n\nThe bridge is the problem. Bars seventeen to twenty-four: D7, G7, C7, F7 — two bars each, a cycle of dominants walking you back to B-flat. Harmonically it is the simplest thing in the tune. At two hundred and forty beats a minute it is where good players come apart, because simple harmony at a fast tempo gives you nothing to hide behind.\n\nSo let's practise it properly. I'm selecting bars seventeen through twenty-four, setting a loop, and dropping the tempo to one forty. That took about four seconds. This is the thing that's genuinely awkward with a fixed audio play-along — you either get the whole take or you get nothing, so people end up waiting sixteen bars every time round just to spend eight bars on the part they need.\n\nNow I can live inside the bridge. One forty. Then one eighty. Then two ten. Twenty BPM at a time, and if it falls apart I go back down twenty. There's no prize for grinding away at a tempo you can't actually hold — you're just rehearsing the mistake.\n\nFull chorus at two forty. Listen to what I'm doing, or rather not doing: I'm playing less here, not more. The instinct at this tempo is to fill every bar because the track is busy and loud and you feel like you have to compete with it. That instinct is what wrecks the bridge.\n\nAnd here's why it matters that the band is listening. Watch when I thin out — long notes, space, half the density. The band comes down with me. Elvin's triplet undertow pulls back, the ride gets lighter. On a fixed recording I'd be whispering underneath a wall of cymbal that has no idea I changed anything.\n\nLast thing, and it's the most useful thing in this video: practise the bridge first, at the start of the session, while you're fresh. Everyone saves it for last, gets to it tired, plays it badly, and that's why everyone's bridge is worse than their A sections.\n\nOleo's free in guest mode — link below.",
+      "cta": "Oleo is free in guest mode, no signup. Loop the bridge and step the tempo yourself at jamalong.vercel.app.",
+      "tags": [
+        "rhythm changes",
+        "oleo",
+        "backing track",
+        "jazz practice",
+        "bebop",
+        "aaba form",
+        "fast tempo practice",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The form in 40 seconds"
+        },
+        {
+          "time": "0:40",
+          "title": "Why the bridge is the hard part"
+        },
+        {
+          "time": "1:35",
+          "title": "Looping the bridge alone"
+        },
+        {
+          "time": "2:48",
+          "title": "140 → 180 → 210"
+        },
+        {
+          "time": "4:30",
+          "title": "240 BPM, full chorus"
+        },
+        {
+          "time": "5:45",
+          "title": "Thinning out and the band following"
+        },
+        {
+          "time": "6:50",
+          "title": "Practice order that actually works"
+        }
+      ]
+    },
+    {
+      "slug": "blues-in-f-beginner",
+      "topicSlug": "blues-in-f-beginner",
+      "format": "long",
+      "intent": "education",
+      "feature": "catalog",
+      "priority": 1,
+      "primaryKeyword": "jazz blues in f backing track",
+      "secondaryKeywords": [
+        "12 bar jazz blues",
+        "blues in f changes",
+        "first jazz tune",
+        "jazz blues for beginners",
+        "beginner jazz backing track"
+      ],
+      "titles": {
+        "searchExact": "Jazz Blues In F Backing Track — Your First Jazz Tune",
+        "browseCtr": [
+          "Start Here If You've Never Played Jazz",
+          "The 12 Bars Everything Else Is Built On",
+          "Blues In F, From Absolute Zero"
+        ]
+      },
+      "description": {
+        "hook": "If you're going to learn one form properly, make it this one. Almost everything else in the repertoire is a variation on what happens in these twelve bars.",
+        "body": "Jazz blues in F is where nearly every player starts, and for good reason: it's short, the changes teach you the ii-V motion you'll use for the rest of your life, and you can play something musical on it within a week.\n\nWe go through the twelve bars slowly — F7, Bb7, F7, Cm7 to F7, Bb7, Bdim7, F7, D7, Gm7, C7, and the F7-D7 / Gm7-C7 turnaround. Then we play it at 100 BPM, then 140, then 160.\n\nThe part beginners usually miss is what to do with the space. Rather than telling you to fill every bar, we use the phrase-gap response: leave a hole at the end of bar four and the drums answer it. That teaches call and response by feel instead of by instruction, and it's the fastest way I know to stop a new player from playing continuously out of nerves.\n\nBlues in F is free in guest mode — no account needed to follow along.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why blues in F first"
+          },
+          {
+            "time": "0:48",
+            "label": "The twelve bars, one at a time"
+          },
+          {
+            "time": "2:40",
+            "label": "The quick change and the diminished"
+          },
+          {
+            "time": "3:35",
+            "label": "The turnaround"
+          },
+          {
+            "time": "4:28",
+            "label": "Playing it at 100"
+          },
+          {
+            "time": "5:30",
+            "label": "Leaving space — and getting an answer"
+          },
+          {
+            "time": "6:40",
+            "label": "Up to 140 and 160"
+          },
+          {
+            "time": "7:30",
+            "label": "Your first week"
+          }
+        ],
+        "links": [
+          {
+            "label": "Play Blues in F free, no signup",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written walkthrough and practice plan",
+            "url": "https://jamalong.vercel.app/blog/blues-in-f-beginner"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzblues",
+          "#beginnerjazz",
+          "#bluesinf",
+          "#jazzpractice",
+          "#backingtrack",
+          "#jamalot"
+        ],
+        "full": "If you're going to learn one form properly, make it this one. Almost everything else in the repertoire is a variation on what happens in these twelve bars.\n\nJazz blues in F is where nearly every player starts, and for good reason: it's short, the changes teach you the ii-V motion you'll use for the rest of your life, and you can play something musical on it within a week.\n\nWe go through the twelve bars slowly — F7, Bb7, F7, Cm7 to F7, Bb7, Bdim7, F7, D7, Gm7, C7, and the F7-D7 / Gm7-C7 turnaround. Then we play it at 100 BPM, then 140, then 160.\n\nThe part beginners usually miss is what to do with the space. Rather than telling you to fill every bar, we use the phrase-gap response: leave a hole at the end of bar four and the drums answer it. That teaches call and response by feel instead of by instruction, and it's the fastest way I know to stop a new player from playing continuously out of nerves.\n\nBlues in F is free in guest mode — no account needed to follow along.\n\nCHAPTERS\n0:00 Why blues in F first\n0:48 The twelve bars, one at a time\n2:40 The quick change and the diminished\n3:35 The turnaround\n4:28 Playing it at 100\n5:30 Leaving space — and getting an answer\n6:40 Up to 140 and 160\n7:30 Your first week\n\nLINKS\nPlay Blues in F free, no signup: https://jamalong.vercel.app/\nWritten walkthrough and practice plan: https://jamalong.vercel.app/blog/blues-in-f-beginner\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzblues #beginnerjazz #bluesinf #jazzpractice #backingtrack #jamalot"
+      },
+      "outline": {
+        "durationTarget": "8:00",
+        "beats": [
+          {
+            "t": "0:00-0:48",
+            "title": "Why this form",
+            "action": "Chart on screen. Talking head over a slow F7 vamp.",
+            "onScreen": "12 BARS · THE FOUNDATION",
+            "vo": "Twelve bars. Learn these properly and half the repertoire opens up, because most of it is a variation on what happens here."
+          },
+          {
+            "t": "0:48-2:40",
+            "title": "Bar by bar",
+            "action": "Highlight each bar on the chart as it's named and played.",
+            "onScreen": "F7 · Bb7 · F7 · Cm7 F7",
+            "vo": "F7 for a bar. B-flat seven — that's the quick change. Back to F7. Then C minor seven to F7, setting up the four chord."
+          },
+          {
+            "t": "2:40-3:35",
+            "title": "Quick change and diminished",
+            "action": "Isolate bars 5-8, play the Bdim7 slowly and let it resolve.",
+            "onScreen": "Bb7 · Bdim7 · F7 · D7",
+            "vo": "B diminished in bar six. It's a passing chord — it wants to go back to F, and if you just hear that pull you don't need to analyse it."
+          },
+          {
+            "t": "3:35-4:28",
+            "title": "The turnaround",
+            "action": "Isolate bars 9-12, show Gm7 C7 F7 D7 Gm7 C7.",
+            "onScreen": "Gm7 · C7 · F7 D7 · Gm7 C7",
+            "vo": "Nine and ten are your ii-V. Eleven and twelve send you back round. This turnaround is the single most transferable four bars in jazz."
+          },
+          {
+            "t": "4:28-5:30",
+            "title": "At 100 BPM",
+            "action": "Full chorus at 100, Philly Joe brushes, deliberately simple line.",
+            "onScreen": "100 BPM · KEEP IT SIMPLE",
+            "vo": "One hundred. I'm playing almost nothing here on purpose — three or four notes a bar. That's a real solo, not a warm-up."
+          },
+          {
+            "t": "5:30-6:40",
+            "title": "Leave a hole",
+            "action": "Play four bars, stop at bar 4, drums fill the gap. Repeat at bar 8.",
+            "onScreen": "STOP PLAYING · IT ANSWERS",
+            "vo": "Watch this. I stop at the end of bar four — and the drums fill it. That's the fastest way to learn to stop playing out of nerves."
+          },
+          {
+            "t": "6:40-7:30",
+            "title": "140 and 160",
+            "action": "Same chorus at 140, then 160, with the band tightening up.",
+            "onScreen": "140 → 160",
+            "vo": "Now the same thing faster. Same simplicity. The mistake is thinking a faster tempo needs more notes."
+          },
+          {
+            "t": "7:30-8:00",
+            "title": "Week one",
+            "action": "Practice plan card, CTA.",
+            "onScreen": "FREE · NO SIGNUP",
+            "vo": "Blues in F is free in guest mode. Twenty minutes a day for a week and you'll have a real chorus."
+          }
+        ]
+      },
+      "script": "If you're going to learn one form properly, make it this one.\n\nJazz blues in F. Twelve bars. Almost everything else in the repertoire is built out of things that happen inside these twelve bars, so the time you spend here pays you back for years.\n\nLet's walk it. Bar one, F7. Bar two, B-flat seven — that's called the quick change, and it's what makes this a jazz blues rather than a straight blues. Bar three, back to F7. Bar four, C minor seven to F7, which is a little ii-V setting up the four chord.\n\nBars five and six: B-flat seven, then B diminished seven. That diminished chord confuses beginners more than anything else in the form. Don't analyse it. Just listen to it — it wants to go back to F, and hearing that pull is worth more than knowing its name.\n\nBar seven, F7. Bar eight, D7. Then bars nine and ten, G minor seven to C seven — there's your ii-V. And bars eleven and twelve, F7 to D7, G minor seven to C7, sending you back round. That turnaround is the most transferable four bars in jazz; you'll meet it in a hundred other tunes.\n\nNow let's play it. One hundred beats a minute, brushes, Philly Joe.\n\nNotice how little I'm playing. Three or four notes a bar. I want to be clear that this is a real solo and not a warm-up — space is not what you do before you're good enough to fill it.\n\nHere's the thing I actually want you to take away. Watch what happens when I stop.\n\nI played four bars and then I stopped, and the drums answered me. That's the band hearing the gap at the end of my phrase and filling it. And the reason that matters for a beginner is this: the single most common thing new players do is play continuously, out of nerves, because silence feels like failure. When the silence gets answered, it stops feeling like failure and starts feeling like a conversation. You will learn that faster by feel in ten minutes than by being told it for a year.\n\nSame chorus at one forty. Same simplicity. And one sixty. The mistake almost everyone makes is thinking a faster tempo requires more notes. It requires better-placed notes.\n\nBlues in F is one of the three tunes free in guest mode, so you don't need an account to do any of this. Twenty minutes a day for a week and you'll have a chorus you're not embarrassed by. Link's below.",
+      "cta": "Blues in F is free in guest mode — no account, no install. Start at jamalong.vercel.app.",
+      "tags": [
+        "jazz blues",
+        "blues in f",
+        "beginner jazz",
+        "12 bar blues",
+        "jazz backing track",
+        "first jazz tune",
+        "jazz improvisation",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why blues in F first"
+        },
+        {
+          "time": "0:48",
+          "title": "The twelve bars, one at a time"
+        },
+        {
+          "time": "2:40",
+          "title": "The quick change and the diminished"
+        },
+        {
+          "time": "3:35",
+          "title": "The turnaround"
+        },
+        {
+          "time": "4:28",
+          "title": "Playing it at 100"
+        },
+        {
+          "time": "5:30",
+          "title": "Leaving space — and getting an answer"
+        },
+        {
+          "time": "6:40",
+          "title": "Up to 140 and 160"
+        },
+        {
+          "time": "7:30",
+          "title": "Your first week"
+        }
+      ]
+    },
+    {
+      "slug": "mr-pc-minor-blues",
+      "topicSlug": "mr-pc-minor-blues",
+      "format": "short",
+      "intent": "utility",
+      "feature": "catalog",
+      "priority": 2,
+      "primaryKeyword": "mr pc backing track",
+      "secondaryKeywords": [
+        "minor blues backing track",
+        "coltrane mr pc",
+        "c minor blues",
+        "fast minor blues"
+      ],
+      "titles": {
+        "searchExact": "Mr. P.C. Backing Track — Minor Blues At 280",
+        "browseCtr": [
+          "280 BPM And The Band Still Listens",
+          "Coltrane's Minor Blues, Full Speed",
+          "Can You Hold This Tempo?"
+        ]
+      },
+      "description": {
+        "hook": "Mr. P.C. at 280. Twelve bars of C minor with nowhere to hide.",
+        "body": "Coltrane's minor blues is a rite of passage — a straightforward twelve-bar form in C minor played fast enough that the form itself becomes the challenge.\n\nAt this tempo most backing tracks turn into a wall. This one is tracking note density, so when the line thins out the band thins out with it.\n\nMr. P.C. is free in guest mode.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Count-off"
+          },
+          {
+            "time": "0:06",
+            "label": "First chorus"
+          },
+          {
+            "time": "0:24",
+            "label": "Thinning out"
+          },
+          {
+            "time": "0:38",
+            "label": "Try it"
+          }
+        ],
+        "links": [
+          {
+            "label": "Play Mr. P.C. free",
+            "url": "https://jamalong.vercel.app/"
+          }
+        ],
+        "hashtags": [
+          "#mrpc",
+          "#coltrane",
+          "#minorblues",
+          "#jazzshorts",
+          "#backingtrack",
+          "#jamalot"
+        ],
+        "full": "Mr. P.C. at 280. Twelve bars of C minor with nowhere to hide.\n\nColtrane's minor blues is a rite of passage — a straightforward twelve-bar form in C minor played fast enough that the form itself becomes the challenge.\n\nAt this tempo most backing tracks turn into a wall. This one is tracking note density, so when the line thins out the band thins out with it.\n\nMr. P.C. is free in guest mode: https://jamalong.vercel.app/\n\n#mrpc #coltrane #minorblues #jazzshorts #backingtrack #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:44",
+        "beats": [
+          {
+            "t": "0:00-0:06",
+            "title": "Count-off",
+            "action": "Tempo readout slams to 280. Sticks count in.",
+            "onScreen": "280 BPM",
+            "vo": "Mr. P.C. Two eighty. Let's go."
+          },
+          {
+            "t": "0:06-0:24",
+            "title": "First chorus",
+            "action": "Fast playing over the form, chart scrolling in sync.",
+            "onScreen": "12 BARS · C MINOR",
+            "vo": "Twelve bars, C minor. At this tempo the form is the hard part, not the changes."
+          },
+          {
+            "t": "0:24-0:38",
+            "title": "Thin out",
+            "action": "Line drops to long notes; visible meter shows band density dropping with it.",
+            "onScreen": "PLAY LESS → BAND FOLLOWS",
+            "vo": "Watch — I play less, and it comes down with me. A fixed track would just keep shouting."
+          },
+          {
+            "t": "0:38-0:44",
+            "title": "CTA",
+            "action": "App URL, free badge.",
+            "onScreen": "FREE IN GUEST MODE",
+            "vo": "Free in your browser. No signup."
+          }
+        ]
+      },
+      "script": "Mr. P.C. Two hundred and eighty beats a minute. Let's go.\n\n[count-in, first chorus]\n\nTwelve bars, C minor. Coltrane's blues. At this tempo the changes aren't the hard part — holding the form is.\n\nNow watch this. I'm going to play less.\n\n[line thins to long notes, band drops with it]\n\nIt came down with me. That's the band tracking how much I'm actually playing. A fixed recording would still be shouting at me right now, and I'd be the one adjusting.\n\nIt's free in guest mode. Browser, no signup.",
+      "cta": "Free in guest mode at jamalong.vercel.app — no signup, no install.",
+      "tags": [
+        "mr pc",
+        "coltrane",
+        "minor blues",
+        "fast jazz",
+        "backing track",
+        "jazz shorts",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Count-off"
+        },
+        {
+          "time": "0:06",
+          "title": "First chorus"
+        },
+        {
+          "time": "0:24",
+          "title": "Thinning out"
+        },
+        {
+          "time": "0:38",
+          "title": "Try it"
+        }
+      ]
     }
   ]
 }
