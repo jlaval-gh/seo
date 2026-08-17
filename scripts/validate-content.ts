@@ -86,6 +86,18 @@ function main(): void {
       console.log(`  ${RED}✗${RESET} ${badMappings.length} keywords map to unknown topic slugs`);
       errors += 1;
     }
+
+    // Quotes captured from search snippets rather than the source page must be
+    // re-checked before they appear in public marketing copy.
+    const needsCheck = bundle.keywords.painPoints.filter(
+      (p) => p.quoteFidelity && p.quoteFidelity !== 'verbatim',
+    );
+    if (needsCheck.length) {
+      console.log(
+        `  ${YELLOW}!${RESET} ${needsCheck.length}/${bundle.keywords.painPoints.length} pain-point quotes are paraphrases — re-verify against the source before quoting publicly`,
+      );
+      warnings += 1;
+    }
   }
 
   heading('Social outreach integrity');

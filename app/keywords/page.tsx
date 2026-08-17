@@ -55,6 +55,18 @@ export default function KeywordsPage() {
               </blockquote>
               <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
                 <span className="chip chip-muted">{p.competitor}</span>
+                {p.quoteFidelity ? (
+                  <span
+                    className={`chip ${p.quoteFidelity === 'verbatim' ? 'chip-utility' : 'chip-disruption'}`}
+                    title={
+                      p.quoteFidelity === 'verbatim'
+                        ? 'Wording returned intact in a search snippet.'
+                        : 'Substance is accurate but exact wording needs re-checking against the source before public use.'
+                    }
+                  >
+                    {p.quoteFidelity}
+                  </span>
+                ) : null}
                 <span className="truncate text-slate-500">{p.source}</span>
               </div>
               <p className="mt-3 text-sm text-slate-400">

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-17T07:39:12.818Z",
+  "generatedAt": "2026-08-17T07:45:26.616Z",
   "voiceGuide": {
     "tone": "A working jazz musician talking to other working musicians. Specific over sweeping: name the tune, the tempo, the bar where it falls apart. Dry humor is fine, hype is not. We describe what the app does and let the reader decide whether that solves their problem. Short sentences next to long ones. No exclamation-point stacking.",
     "doList": [
@@ -652,6 +652,636 @@
           "painPointAddressed": "Backing tracks that render bossa as swing with straight eighths, leaving players without a clave-accurate reference to learn correct comping placement against.",
           "subredditRules": "JazzGuitar.be expects members to contribute musically before mentioning anything commercial, and keeps product announcements out of the technique boards. Vendors must self-identify. A genuine technique question with a disclosed affiliation is the acceptable form; a product post dressed as a question is not.",
           "postingGuidance": "Formal register, full sentences, no emoji, no bold headers. Ask a real question you actually want answered and be prepared for a long, detailed reply from someone who knows more than you - engage with it substantively. No URL. Weekday posting. Do not bump your own thread."
+        }
+      ]
+    },
+    {
+      "topicSlug": "solo-over-2-5-1",
+      "youtubeCommunity": {
+        "post": "Unpopular practice-room opinion: most 2-5-1 exercises make you worse at playing over 2-5-1s.\n\nNot because the patterns are bad. Because running a lick through twelve keys with a metronome trains your fingers to produce the lick, and then on the gig your fingers produce the lick whether or not it's the right thing to play. You end up with vocabulary that fires automatically instead of vocabulary you choose.\n\nWhat actually helped me, in order:\n\nOne. Play only guide tones for a full chorus. Third and seventh, nothing else, resolving by step - the 7 of the ii becoming the 3 of the V, the 3 of the V becoming the 7 of the I. Ugly for a while, then it isn't.\n\nTwo. Play the 2-5-1 with a hard rule: your line must end before the I chord arrives. Land on the resolution, then stop. Most of us blow through the resolution because we're already thinking about the next phrase.\n\nThree. Play it against something that reacts. If the band comes down when you come down, you start hearing the resolution as an event instead of a bar number.\n\nWhich one are you missing? Free to test in the browser: https://jamalong.vercel.app/",
+        "poll": {
+          "question": "Your 2-5-1 solos mostly sound like...",
+          "options": [
+            "Patterns I practised, fired automatically",
+            "Guide tones, safe but stiff",
+            "Fine on ii-V, lost on the I",
+            "I honestly can't hear the changes yet"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Stop running patterns over 2-5-1. Do this instead.",
+          "script": "Stop running patterns over 2-5-1. Do this instead.\n\nOne chorus. Two notes per chord. Third and seventh. That's it, that's the whole exercise.\n\nListen - Dm7, I'm playing F and C. G7, the C becomes B, the F stays. Cmaj7, the B stays, the F drops to E.\n\nHear how little moves? That's the whole thing. Two voices, moving by step.\n\nSounds boring. Play it for a week and then play your normal lines. Your lines will land on notes that mean something instead of just ending.\n\nAnd here's the trick - do it against a band that reacts. When I come down, it comes down. So the resolution is an actual event, not a bar you count to.",
+          "onScreenText": [
+            "no patterns. two notes per chord.",
+            "Dm7 -> F and C (3rd + 7th)",
+            "G7 -> C becomes B, F stays",
+            "Cmaj7 -> B stays, F drops to E",
+            "two voices. step motion.",
+            "one week. then play normally."
+          ],
+          "caption": "Guide tones for a week. It's boring and it fixes everything.",
+          "hashtags": [
+            "#jazz",
+            "#improvisation",
+            "#jazztheory",
+            "#practiceroom",
+            "#251",
+            "#musicianlife"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "Three ways to solo over a 2-5-1 that aren't running patterns.",
+          "script": "Three ways to solo over a 2-5-1 that aren't running patterns.\n\nNumber one: guide tones only. Third and seventh of each chord, nothing else. Dm7 to G7 to Cmaj7 - the seventh of the ii becomes the third of the V, the third of the V becomes the seventh of the I. Two voices, mostly moving by half step. It sounds like nothing and it teaches you everything.\n\nNumber two: end early. Play a line that resolves onto the I chord and then stop. Full stop, rest for the rest of the bar. Most of us play through resolutions because we're already planning the next phrase, and the result is lines that never land.\n\nNumber three - and this is the one you can't do with a metronome. Play it against something that responds. When I pull back here, the band pulls back with me, so the resolution registers as a change in the room, not just a chord symbol going past.\n\nDo the first two for a week before you touch a single pattern book.",
+          "onScreenText": [
+            "1. guide tones only (3rd + 7th)",
+            "7 of ii -> 3 of V -> 7 of I",
+            "2. resolve, then STOP",
+            "most lines never land",
+            "3. play it against something reactive",
+            "a week before you touch a pattern book"
+          ],
+          "caption": "Guide tones, resolving early, and playing against something that actually responds to you. Patterns are the last step, not the first.",
+          "hashtags": [
+            "#jazzimprovisation",
+            "#jazztheory",
+            "#practicesession",
+            "#jazzpiano",
+            "#musiceducation"
+          ],
+          "durationTarget": "0:44"
+        },
+        {
+          "platform": "shorts",
+          "hook": "How to solo over a 2-5-1 - three drills, no patterns.",
+          "script": "How to solo over a 2-5-1. Three drills, no pattern books.\n\nDrill one: guide tones. Play only the third and seventh of each chord. In C, that's Dm7 giving you F and C, G7 giving you B and F, Cmaj7 giving you E and B. Notice how little moves - that's the voice leading you should be hearing under every line you play.\n\nDrill two: resolve and stop. Land your line on the I chord and rest. If you can't stop, you're not hearing the resolution, you're just running.\n\nDrill three: enclosures. Approach the target note from a half step above and a half step below before landing on it. That's the sound of bebop in one sentence.\n\nPractise all three against a rhythm section that reacts to your dynamics - Jam-a-Lot reads your microphone and follows you down when you play softer, so resolutions actually register.\n\nBrowser-based. Three tunes free.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "HOW TO SOLO OVER 2-5-1",
+            "1. guide tones: 3rds + 7ths only",
+            "Dm7 F+C / G7 B+F / Cmaj7 E+B",
+            "2. resolve, then stop playing",
+            "3. enclosures: above, below, land",
+            "practise against a reactive band"
+          ],
+          "caption": "How to solo over a 2-5-1 without running patterns: guide tones, resolving and stopping, and enclosures. Practise them against a mic-reactive rhythm section, free in the browser.",
+          "hashtags": [
+            "#howtosoloover251",
+            "#jazzimprovisation",
+            "#jazztheory",
+            "#jazzlesson",
+            "#251progression"
+          ],
+          "durationTarget": "0:39"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "The pattern trap: why hours of ii-V drilling can make your solos worse",
+          "body": "A thing I got wrong for years, in case it saves someone else the time.\n\nI drilled ii-V-I patterns the standard way. Take a lick, run it through twelve keys, metronome, gradually raise the tempo. Hundreds of hours across several years. My hands got very good at it.\n\nThe problem showed up on gigs. The patterns fired on their own. I'd hear a ii-V coming, and before I'd decided anything, my fingers had already started the pattern that fits it. Technically correct, rhythmically identical every time, and completely disconnected from what anyone else in the band was doing. I'd built reflexes, not choices.\n\nWhat actually fixed it was reducing, not adding:\n\nGuide tones only. One chorus where you're only allowed the third and seventh of each chord. On a ii-V-I in C: F and C on the Dm7, B and F on the G7, E and B on the Cmaj7. The voice leading is mostly half steps and it's audible immediately. This kills patterns dead because there's nothing to run.\n\nRhythm displacement of a single cell. Take a three-note idea and play it starting on every beat and offbeat of the bar. You learn that where you place something matters more than what it is.\n\nThe stop rule. Land on the resolution and then rest, for real, for two beats minimum. Patterns can't survive this because a pattern's whole nature is momentum.\n\nThe general principle I'd offer: any drill that can be executed without listening will eventually be executed without listening. Add a constraint that requires ears, or the reps make you worse.\n\nDisclosure: I build Jam-a-Lot, a play-along that reacts to microphone input, which is obviously my answer to the \"add a constraint that requires ears\" problem. Take that as bias. Mods, remove if it's out of line.\n\nInterested in other people's anti-pattern constraints. The best one I've been given by someone else was \"play a chorus where every phrase must begin with the last note of the previous phrase.\"",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along that reacts to microphone input, which is obviously my answer to the \"add a constraint that requires ears\" problem. Take that as bias. Mods, remove if it's out of line.",
+          "painPointAddressed": "Practising vocabulary against non-reactive playback builds automatic reflexes rather than musical choices, because no drill requires listening.",
+          "subredditRules": "r/WeAreTheMusicMakers bans self-promotion in the main feed and routes it to a dedicated thread. Substantive craft posts are the sub's core content. A disclosed one-line affiliation inside a genuinely useful post is the outer edge of what's acceptable.",
+          "postingGuidance": "No link, no product description beyond the disclosure line. Post mid-week. The value has to survive deleting the disclosure sentence entirely - reread it that way before posting. Reply to the drill suggestions people offer; collecting other people's constraints in the comments is the point."
+        },
+        {
+          "venue": "r/Guitar",
+          "title": "Guide tones did more for my jazz playing than five years of scale practice",
+          "body": "Posting this for the players who are comfortable with rock and blues and keep bouncing off jazz.\n\nThe usual advice is to learn the modes. Dorian over the ii, Mixolydian over the V, Ionian over the I. It's not wrong exactly, but it's close to useless in practice, because all three of those are the same seven notes in the key. You end up playing C major over everything and wondering why it sounds like nothing is happening.\n\nWhat actually made the changes audible for me was guide tones - just the third and seventh of each chord.\n\nOn a ii-V-I in C: Dm7 gives you F and C. G7 gives you B and F. Cmaj7 gives you E and B.\n\nLook at the movement. C to B, half step. F stays put, then drops to E. Two voices, tiny motion. That's the sound of the progression. Everything else is decoration.\n\nThe exercise: pick a tune, play a full chorus using only those two notes per chord, on the guitar, in one position. It'll feel absurd. Around the third chorus you'll start hearing the chords change under your fingers rather than reading them off a chart, and that's the whole point.\n\nThen, when you go back to playing lines, put a guide tone on a strong beat where each chord changes. Your lines will suddenly sound like they're about the harmony instead of over the top of it.\n\nDisclosure: I build a play-along app called Jam-a-Lot, so I spend my working hours thinking about practice tools and I'm not an unbiased commenter. Mods, remove if that's a problem - there's no link here.\n\nThe guitar-specific tip I'd add: find guide tone pairs on the D and G strings, or the G and B strings. Keeping them on adjacent strings in a small area makes the half-step motion physical, which is when it starts sticking.",
+          "disclosure": "Disclosure: I build a play-along app called Jam-a-Lot, so I spend my working hours thinking about practice tools and I'm not an unbiased commenter. Mods, remove if that's a problem - there's no link here.",
+          "painPointAddressed": "Players told to learn modes over ii-V-I end up playing one parent scale over everything and never hear the changes; nothing in their practice tool forces them to.",
+          "subredditRules": "r/Guitar has a blanket ban on self-promotion and advertising in the main feed, with a weekly thread for it. Lesson content and technique discussion are welcome; a post that reads as marketing is removed quickly regardless of quality.",
+          "postingGuidance": "Keep the guitar-specific payload strong - the adjacent-string tip is what makes this belong in r/Guitar rather than r/Jazz. No URL under any circumstances here. Post on a weekday evening. Expect 'this is r/Guitar not r/Jazz' replies and answer them politely. Do not post another Jam-a-Lot-adjacent thread here for months."
+        }
+      ]
+    },
+    {
+      "topicSlug": "bossa-nova-clave-practice",
+      "youtubeCommunity": {
+        "post": "Ask most players to clap the bossa clave from memory and you get about four different patterns, all delivered with total confidence.\n\nThat's not a knock - it's just that we absorb Latin feels by osmosis from records and never actually learn the pattern as a pattern. Then we play \"bossa\" tunes as swing tunes with straight eighths and a rimclick, and everything sits a bit flat and nobody can say why.\n\nThe drill I'd suggest, which costs nothing:\n\nSet a slow tempo. Clap the three side, then the two side, out loud, for two full minutes without a tune. Then play the head of a bossa while continuing to hear the pattern underneath - not clapping, hearing it. If you lose it in bar 5, that's useful information.\n\nThen the harder version: play your line so it lands with the clave in some places and deliberately against it in others, and be able to tell which you're doing at any moment. That's the actual skill.\n\nWhy it fixes your time generally: the clave is a two-bar cycle, so you're forced to keep your place across a longer span than a single bar. Players whose time is shaky at the bar level are usually much worse at the two-bar level and have never noticed.\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "Can you clap the bossa clave from memory right now?",
+          "options": [
+            "Yes, and both directions (2-3 and 3-2)",
+            "Yes, one direction",
+            "I'd get it wrong and not know it",
+            "Never tried"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Clap the bossa clave right now. Bet you got it wrong.",
+          "script": "Clap the bossa clave right now. Go.\n\nYeah. Most people get it wrong and have no idea, because we learn Latin feels by vibes instead of learning the actual pattern.\n\nHere it is. Three side. Two side. Two bars, one cycle.\n\nNow here's why it fixes your time. A metronome checks you every beat. The clave checks you every two bars. If your time is shaky over a longer span - and yours probably is - you'll fall out of it and hear yourself fall out.\n\nTry this. Play the head of any bossa while hearing that pattern underneath. Not clapping. Hearing.\n\nLose it in bar 5? Good. Now you know where your time actually is.",
+          "onScreenText": [
+            "clap the bossa clave. go.",
+            "you probably got it wrong",
+            "3 side... 2 side. one cycle.",
+            "metronome checks you every beat",
+            "clave checks you every 2 BARS",
+            "lose it in bar 5? now you know."
+          ],
+          "caption": "The clave is a two-bar test. Most people's time is fine per bar and falls apart across two.",
+          "hashtags": [
+            "#bossanova",
+            "#clave",
+            "#latinjazz",
+            "#timekeeping",
+            "#jazzpractice",
+            "#rhythm"
+          ],
+          "durationTarget": "0:27"
+        },
+        {
+          "platform": "reels",
+          "hook": "The clave is a two-bar time test, and most players fail it.",
+          "script": "The clave is a two-bar time test, and most players fail it without ever finding out.\n\nHere's the pattern. Three side, two side. One cycle takes two bars, and every part in the ensemble has a fixed relationship to it.\n\nThat two-bar span is the useful part. A metronome corrects you every beat, so you never discover how your time behaves across a longer stretch. The clave lets you drift for a whole bar before it tells you - which means it actually exposes what your internal time is doing.\n\nThree stages.\n\nStage one: clap it alone at a slow tempo for two minutes. No tune. If that's boring, it means you've got it.\n\nStage two: play a melody while hearing it underneath. Don't clap. Hear it. Most people lose it around bar 5.\n\nStage three: play lines that land with the clave, then lines that deliberately cut across it - and know which one you're doing at all times.\n\nPractising it against a band that's actually oriented to the clave, rather than a swing drummer playing straight eighths, makes the whole thing about ten times easier.",
+          "onScreenText": [
+            "3 side / 2 side = one 2-bar cycle",
+            "metronome = beat-level feedback",
+            "clave = 2-bar-level feedback",
+            "stage 1: clap it alone, 2 minutes",
+            "stage 2: hear it under a melody",
+            "stage 3: land with it, then cut across it"
+          ],
+          "caption": "Bossa clave as a time drill rather than a style detail. Three stages, and the second one is where most people find out something uncomfortable about their internal time.",
+          "hashtags": [
+            "#bossanova",
+            "#clave",
+            "#latinjazz",
+            "#timefeel",
+            "#practicesession"
+          ],
+          "durationTarget": "0:45"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Bossa nova clave practice that actually fixes your time.",
+          "script": "Bossa nova clave practice that actually fixes your time. Here's the routine.\n\nThe clave is a two-bar cycle - three side, then two side. Unlike a metronome, it only checks you every two bars, which is exactly why it exposes time problems a click hides.\n\nStep one: clap the pattern alone at 70 BPM for two minutes. Both directions, 3-2 and 2-3.\n\nStep two: play a bossa head - Blue Bossa works - while hearing the clave underneath without clapping it. Note the bar where you lose it.\n\nStep three: improvise lines that land with the clave, then lines that deliberately cross it, and always know which you're doing.\n\nStep four: do it against a rhythm section that's genuinely oriented to the clave. Jam-a-Lot generates Latin feels with authentic clave and montuno voicings, and the band reacts to your mic input.\n\nBrowser-based, three tunes free.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "BOSSA NOVA CLAVE PRACTICE",
+            "2-bar cycle: 3 side + 2 side",
+            "1. clap alone at 70 BPM, 2 min",
+            "2. hear it under a melody",
+            "3. land with it / cross it on purpose",
+            "4. play against a real clave band"
+          ],
+          "caption": "A four-step bossa nova clave practice routine that fixes two-bar time, not just beat-level time. Practise against authentic clave and montuno voicings in the browser, free.",
+          "hashtags": [
+            "#bossanovaclave",
+            "#clavepractice",
+            "#latinjazz",
+            "#bossanova",
+            "#timepractice"
+          ],
+          "durationTarget": "0:38"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/jazzdrums",
+          "title": "Using clave as a time diagnostic rather than a style thing",
+          "body": "Something I picked up from a percussionist that I haven't seen written down anywhere, and I think it's genuinely useful for non-Latin players too.\n\nHis argument: a metronome is a bad diagnostic because the feedback interval is too short. Every beat, it tells you whether you're with it. You correct constantly, in tiny amounts, and you never learn what your time does when left alone. Players with excellent metronome time can still be unable to hold a tempo across eight bars unaccompanied.\n\nClave has a two-bar feedback interval. You can drift for a full bar before the pattern tells you anything. That gap is the diagnostic - it lets an error accumulate to the point where you can actually perceive it.\n\nThe drill he gave me:\n\nSet a slow tempo, 70 or so. Play the clave on a woodblock or rim, alone, for two minutes without a click. Then record it and check the last cycle against the first.\n\nThen: play the clave with your left hand while playing a simple ride pattern with your right, and stop the ride at bar 9 for four bars while the clave continues. Bring the ride back in and see if it lands.\n\nThen the horrible version: think the clave, play the ride. Two minutes. Then articulate the clave again and see if you're where you thought you were.\n\nThe thing that surprised me is how much this improved my straight-ahead playing. Holding a two-bar structure in your head while doing something else on top of it is the same skill as keeping the form during a long solo.\n\nDisclosure: I build Jam-a-Lot, a play-along that includes clave-accurate Latin feels, so I have skin in the game whenever the subject of \"your play-along's bossa isn't a real bossa\" comes up. Mods, remove if it doesn't fit here.\n\nQuestion for the drummers: is there an equivalent long-interval diagnostic for straight-ahead swing? The best I've come up with is playing with the click on beat 4 only, but that still gives feedback every bar.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along that includes clave-accurate Latin feels, so I have skin in the game whenever the subject of \"your play-along's bossa isn't a real bossa\" comes up. Mods, remove if it doesn't fit here.",
+          "painPointAddressed": "Metronome practice gives beat-level feedback that masks longer-span time problems, and most play-along Latin feels are not clave-accurate enough to serve as a reference.",
+          "subredditRules": "r/jazzdrums is small and technical, with no dedicated promo thread and low tolerance for advertising. Self-promotion is acceptable only as a disclosed footnote to a post that stands on its own technical merit.",
+          "postingGuidance": "No link. Post the drill exactly as you'd give it to a student and be ready to defend the two-minute unaccompanied claim. Weekend posting works here. If a percussionist corrects your clave terminology in the comments, thank them and edit the post - visible correction-taking is worth more than being right."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "Your time is probably fine per beat and bad per phrase",
+          "body": "A distinction that changed how I practise time, offered in case it's useful.\n\nThere are at least three different things people mean by \"good time\":\n\nBeat-level accuracy. Can you place a note where the click is? Almost everyone who practises can do this.\n\nBar-level stability. Can you hold a tempo through a bar without a reference? Most trained players are fine.\n\nPhrase-level and section-level stability. Can you play eight bars unaccompanied and arrive at bar 9 where you would have arrived if a click had been running? This is where it falls apart, and almost nobody tests it, because the tools we use for time practice give feedback so frequently that errors never accumulate enough to be perceived.\n\nTwo tests that expose it:\n\nThe mute test. Play with a click for four bars, mute it for four bars, unmute. Most DAWs and several metronome apps do this. Start with 4-on 4-off, then push to 8 and 16. The first time you try 16 bars off it's genuinely humbling.\n\nThe clave test. Play against a two-bar clave pattern instead of a click. Feedback comes every two bars instead of every beat, so drift becomes audible rather than being silently corrected. This is also why practising Latin repertoire tends to improve people's straight-ahead time - it's a longer-interval reference.\n\nThe general principle: your time is only as good as the longest span over which you've verified it. If your practice reference corrects you every beat, you have no evidence about anything longer.\n\nDisclosure: I build Jam-a-Lot, a browser play-along, so I think about practice references professionally and I'm not neutral. No link here. Mods, remove if this doesn't belong.\n\nWhat's the longest unaccompanied span anyone here has actually tested themselves on? I'm at 16 bars before I stop trusting myself.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser play-along, so I think about practice references professionally and I'm not neutral. No link here. Mods, remove if this doesn't belong.",
+          "painPointAddressed": "Short-feedback-interval practice tools (metronomes, quantized tracks) hide phrase-level time instability entirely.",
+          "subredditRules": "r/musicians removes traffic-driving posts and repeated product mentions. General craft discussion is the accepted form; disclosure is expected if you have a commercial angle at all.",
+          "postingGuidance": "Both tests are free and tool-agnostic - that's what makes this postable. No URL. Weekday morning. If people ask what to use for the mute test, name free metronome apps first, not your own product."
+        }
+      ]
+    },
+    {
+      "topicSlug": "call-and-response-fills",
+      "youtubeCommunity": {
+        "post": "Try this on your next practice session, with whatever you normally play along to.\n\nPlay a phrase. Then stop for two full bars. Actually stop - not a breath, a rest you could time with a stopwatch.\n\nWhat happens? With a normal backing track: nothing. The bass keeps walking, the ride keeps riding, the piano comps straight through your silence like you're not there. Which teaches you, slowly and permanently, that leaving space produces nothing.\n\nThat's backwards. On a bandstand, the gap is the invitation. You stop, and the drummer says something. That's the whole conversation.\n\nSo the thing I care about most in what I've been building is the phrase-gap detection. It's watching how long you go without playing, and where in the form that gap falls - because a bar and a half of space across the turnaround means something completely different from the same gap in the middle of bar 3. Leave a real hole and you get answered.\n\nHonest question: when did you last deliberately rest for two bars in a solo?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "How much space do you actually leave when you solo?",
+          "options": [
+            "Loads - space is my whole thing",
+            "Some, mostly to breathe",
+            "Almost none, I run eighth notes",
+            "I've genuinely never thought about it"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "POV: you leave a gap and the band actually answers.",
+          "script": "POV: you leave a gap and the band actually answers.\n\nWatch. I play a phrase - then I stop. Fully stop.\n\nThere. Snare answer, right in the hole.\n\nDo it again. Longer phrase this time, bigger gap.\n\nBigger answer. It's reading how long I left, and where in the form I left it.\n\nNow here's the same thing with a normal backing track. Phrase. Stop.\n\nNothing. It doesn't know I exist. Which is why so many of us play eighth notes forever - we've been trained that silence gets you nothing.\n\nLeave the hole. Let it get filled.",
+          "onScreenText": [
+            "play a phrase... then STOP",
+            "answered.",
+            "longer gap = bigger answer",
+            "now a normal backing track:",
+            "...nothing.",
+            "that's why you play eighth notes forever"
+          ],
+          "caption": "Silence should get you something. On a real gig it does.",
+          "hashtags": [
+            "#jazz",
+            "#callandresponse",
+            "#improvisation",
+            "#jazzpractice",
+            "#saxtok",
+            "#drums"
+          ],
+          "durationTarget": "0:25"
+        },
+        {
+          "platform": "reels",
+          "hook": "Leave a gap. The band fills it. That's the whole feature.",
+          "script": "Leave a gap. The band fills it. That's the whole feature, and it's the one that changed how I practise.\n\nHere's a normal phrase over a blues. Watch what I do at the end of it.\n\n(phrase, then two bars of silence)\n\nSnare and toms, right in the space. I didn't press anything. The mic heard me stop.\n\nAnd it's not just detecting silence - it's looking at where the gap lands in the form. Two bars of space across the turnaround gets a different answer than two bars in the middle of an A section, because those mean different things musically.\n\nWhy this matters for your playing: if you only ever practise against fixed tracks, you learn that space produces nothing. So you fill everything. Then you get on a gig with a good drummer, and the one thing that would make the music happen - shutting up for two bars - is the thing you've spent years training yourself out of.\n\nPlay a phrase. Stop. See what comes back.",
+          "onScreenText": [
+            "phrase... then two bars of nothing",
+            "answered in the hole",
+            "not just silence detection",
+            "it reads WHERE in the form",
+            "turnaround gap != mid-phrase gap",
+            "space should produce something"
+          ],
+          "caption": "Phrase-gap detection: it reads how long you stopped and where in the form you stopped, and answers accordingly. The habit it builds is the one that makes you sound like you're playing with people.",
+          "hashtags": [
+            "#jazz",
+            "#callandresponse",
+            "#improvisation",
+            "#jazzpractice",
+            "#playalong"
+          ],
+          "durationTarget": "0:40"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Call and response jazz practice - without another musician.",
+          "script": "Call and response jazz practice, without another musician in the room.\n\nNormally you can't do this alone. Call and response needs someone to respond, and a backing track plays straight through your silence.\n\nHere's how it works in Jam-a-Lot. The app reads your microphone and tracks four things: your volume, how many notes you're playing per bar, your pitch register, and the length of your phrase gaps.\n\nThat last one is the call-and-response engine. Play a phrase, stop, and it drops a fill in the space - sized to how long you left, and shaped by where the gap falls in the form.\n\nThere are five reaction levels, L0 to L4. At L0 it ignores you. At L4 it's answering nearly every phrase.\n\nYou can also trade full 4s and 8s with four drummer styles: Philly Joe, Elvin, Tony, and Max.\n\nBrowser-based. Three standards free, no signup.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "CALL AND RESPONSE JAZZ PRACTICE",
+            "no second musician needed",
+            "mic tracks: volume / density / register / gaps",
+            "leave a gap -> it fills it",
+            "5 reaction levels: L0 to L4",
+            "or trade full 4s and 8s"
+          ],
+          "caption": "Call and response jazz practice with no second player: leave a phrase gap and the band fills it, sized to the gap and placed in the form. Five reaction levels, three free standards.",
+          "hashtags": [
+            "#callandresponsejazz",
+            "#jazzpractice",
+            "#improvisation",
+            "#jazzbackingtrack",
+            "#jazzlesson"
+          ],
+          "durationTarget": "0:36"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "We've trained ourselves out of leaving space, and I think the tools did it",
+          "body": "An argument I'd like tested.\n\nListen to almost any student solo and count the rests. There aren't many. Eighth notes start at bar 1 and stop when the chorus does. Everyone knows this is a problem - every teacher says \"leave more space\" - and almost nobody actually does it, including people who know they should.\n\nMy theory is that it's a trained behaviour, and the training happened in the practice room.\n\nConsider what happens when you leave two bars of space against a backing track. Nothing. The bass keeps walking, the ride keeps going, the piano comps through it identically. Your silence has no consequence and produces no result. Do that for a few thousand hours and you learn, at a level below conscious thought, that stopping is dead air.\n\nNow consider what happens when you leave two bars with a good drummer. You get answered. The gap you left is the thing that caused the music. Do that a few hundred times and you learn the opposite lesson.\n\nMost of us have thousands of hours of the first and dozens of the second. Then we're surprised that our instinct is to fill.\n\nIf that's right, the fix isn't more discipline about resting. It's practising against something where resting has a consequence - a duo partner, a looper you actually respond to, playing along with a recording and only entering after the drummer does something, anything with a feedback loop.\n\nThe cheap version I used for years: play along with a record, but you're only allowed to play in response to something the drummer does. If Blakey doesn't say anything, you don't play. It's frustrating and it works.\n\nDisclosure: I build Jam-a-Lot, which detects phrase gaps off the mic and answers them, so this theory is extremely convenient for me. Judge it accordingly. Mods, remove if this crosses the line - no link here.\n\nDoes anyone disagree with the diagnosis? I'd be interested if there are players who came up without backing tracks at all and whether they leave more space.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, which detects phrase gaps off the mic and answers them, so this theory is extremely convenient for me. Judge it accordingly. Mods, remove if this crosses the line - no link here.",
+          "painPointAddressed": "Fixed backing tracks make silence consequence-free, training players to fill every bar and to distrust space.",
+          "subredditRules": "r/Jazz removes promotional posts; discussion posts from people with commercial interests must disclose and must be substantive on their own. No product links in titles or as post payload.",
+          "postingGuidance": "The free 'only play in response to the drummer' drill is what makes this a genuine post - make sure it's prominent. No URL. Weekday evening US Eastern. Engage seriously with anyone who says the diagnosis is wrong; being visibly persuadable is the whole reputation play here."
+        },
+        {
+          "venue": "r/jazzdrums",
+          "title": "How do you decide whether to answer a soloist's gap or leave it alone?",
+          "body": "Non-drummer here asking a drummer question, so tell me if I'm framing it wrong.\n\nWhen a soloist leaves space, sometimes the drummer fills it and it lifts the whole thing. Sometimes the drummer fills it and it steps on what was a deliberate silence. And sometimes leaving the gap completely empty is the strongest choice available.\n\nI've been trying to work out what the actual decision process is, and I suspect it's not one thing.\n\nCandidates I've come up with from listening:\n\nWhere in the form it falls. A gap across a turnaround reads as an invitation. The same gap in the middle of an A section often reads as the soloist thinking, and stepping on it is intrusive.\n\nWhether the phrase ended or stopped. A phrase that resolved and closed is asking for a response. A phrase that trailed off is not.\n\nIntensity trajectory. If the soloist has been building and then stops, the gap is loaded and wants a big answer. If they've been coming down, filling it works against them.\n\nHow recently you last answered. Answer every gap and you're a nuisance, which I think is the most common failure in beginner drummers and in every piece of software that's tried this.\n\nIs that roughly how you think about it, or is it more instinctive than that? And is there a rule of thumb you'd give to a student?\n\nDisclosure: my interest isn't purely academic. I build Jam-a-Lot, which includes an accompaniment engine that decides whether to answer a soloist's phrase gaps, so I'm effectively asking you to help me understand what good taste looks like here. Mods, remove if that's not welcome - I've left the link out.\n\nThe failure mode I keep hitting is the eager-drummer one: answer everything, and it becomes noise. Gating by form position helped a lot. Curious whether that matches how you'd describe your own instinct.",
+          "disclosure": "Disclosure: my interest isn't purely academic. I build Jam-a-Lot, which includes an accompaniment engine that decides whether to answer a soloist's phrase gaps, so I'm effectively asking you to help me understand what good taste looks like here. Mods, remove if that's not welcome - I've left the link out.",
+          "painPointAddressed": "Accompaniment that either never responds to space or responds to every gap indiscriminately, neither of which resembles playing with a drummer who has taste.",
+          "subredditRules": "r/jazzdrums has no promo thread and treats advertising harshly. A genuine craft question with disclosed affiliation is acceptable; a product demo is not. Keep the post shorter than an r/Jazz essay - this sub prefers direct questions.",
+          "postingGuidance": "Ask, don't tell - this post's entire value to the sub is that it flatters drummers' expertise honestly, and the answers will genuinely improve the product. No link. Post a weekday evening. Thank people specifically rather than generically, and do not argue with conflicting answers; conflicting answers are the real finding."
+        }
+      ]
+    },
+    {
+      "topicSlug": "piano-comping-voice-leading",
+      "youtubeCommunity": {
+        "post": "The fastest way to tell whether a play-along's piano was written by a musician or generated by a lookup table: watch the top note.\n\nTake a ii-V-I in C. Dm7, G7, Cmaj7. If the software transposes one shape up and down - same voicing, different root - the top voice jumps around and every chord sounds like a fresh event. Nothing connects.\n\nA pianist doesn't do that. They pick a top note and keep it, or move it by a step. Dm7 with C on top. G7 with B on top - one half step down. Cmaj7 with B still on top, now the seventh. One voice moved a half step across three chords, and suddenly the progression sounds like a line instead of three separate stabs.\n\nSame thing with the left hand. Rootless voicings, thumb and index carrying the third and seventh, and those two notes swap roles on the way to the V. That's the connector.\n\nI've been putting a lot of work into that specifically - two-hand comping where the voicings are chosen for the connection to the previous chord, not just for the chord symbol in isolation.\n\nPianists: what's the tell that gives away fake comping fastest for you?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "What gives away computer-generated piano comping first?",
+          "options": [
+            "Top voice jumping between chords",
+            "Same rhythm every bar",
+            "No dynamic response to the soloist",
+            "Voicings too wide / too low"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "This is how you spot fake piano comping in two seconds.",
+          "script": "This is how you spot fake piano comping in two seconds. Watch the top note.\n\nHere's what bad software does. Dm7, G7, Cmaj7 - and it's the same shape moved around. Listen to the top voice. It's jumping. Every chord sounds like a separate event.\n\nHere's what a pianist does. Dm7, C on top. G7 - the C moves down a half step to B. Cmaj7 - B stays.\n\nOne voice. One half step. Three chords.\n\nThat's voice leading, and it's the difference between a progression that sounds like a line and one that sounds like someone reading chord symbols.\n\nLeft hand's doing the same thing - third and seventh, swapping roles into the V.\n\nIf your play-along's piano jumps, it doesn't know what the last chord was.",
+          "onScreenText": [
+            "watch the TOP NOTE",
+            "bad: same shape, moved around",
+            "top voice jumps every chord",
+            "good: Dm7 C on top",
+            "G7 -> B (half step down)",
+            "Cmaj7 -> B stays. one voice."
+          ],
+          "caption": "Top voice jumping around = the software doesn't know what the previous chord was.",
+          "hashtags": [
+            "#jazzpiano",
+            "#voiceleading",
+            "#comping",
+            "#jazz",
+            "#pianotok",
+            "#musictheory"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "Two-hand comping where the voicings actually connect.",
+          "script": "Two-hand comping where the voicings actually connect. Here's what that means in practice.\n\nA ii-V-I in C. Dm7, G7, Cmaj7.\n\nThe lazy version picks a voicing per chord symbol, independently. Sounds like this. Correct notes. Completely disconnected - the top voice leaps, and each chord arrives out of nowhere.\n\nNow the version that considers what came before.\n\nDm7 with C in the top. Going to G7, that C drops a half step to B - which is the third of G7. Landing on Cmaj7, the B stays exactly where it is and becomes the major seventh.\n\nOne voice, one half step, three chords. The listener hears a line, not a sequence.\n\nLeft hand's doing its own version. Third and seventh in the left, and those two roles invert between the ii and the V - the seventh of Dm7 is C, which becomes the fourth resolving to the third of G7.\n\nThe reason this matters for a play-along: if the piano comps this way, your solo has something to lean against. If it jumps, you're soloing over furniture.",
+          "onScreenText": [
+            "ii-V-I in C: Dm7 G7 Cmaj7",
+            "lazy: each chord chosen alone",
+            "top voice leaps, nothing connects",
+            "Dm7: C on top",
+            "G7: C -> B (the 3rd)",
+            "Cmaj7: B stays = the maj 7"
+          ],
+          "caption": "Voice-leading connectors: each voicing is chosen for its relationship to the previous chord, not just for the symbol on the page. Two hands, rootless left hand, top voice moving by step.",
+          "hashtags": [
+            "#jazzpiano",
+            "#voiceleading",
+            "#jazzcomping",
+            "#pianolesson",
+            "#musictheory"
+          ],
+          "durationTarget": "0:47"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Jazz piano comping voice leading, explained on one ii-V-I.",
+          "script": "Jazz piano comping voice leading, explained on one ii-V-I.\n\nProgression: Dm7, G7, Cmaj7 in the key of C.\n\nRule one: pick your top note first, then build the voicing under it. Start with C on top of the Dm7 - that's the seventh.\n\nRule two: move the top voice by step or not at all. C moves down a half step to B for the G7, which is the third. Then B stays for the Cmaj7, where it's the major seventh.\n\nRule three: left hand plays rootless - just third and seventh - and those two notes trade places between the ii and the V. That's the tritone shifting a half step.\n\nRule four: no root in either hand if there's a bass player. You're doubling him and muddying the bottom.\n\nJam-a-Lot generates two-hand comping with those voice-leading connectors built in, and the piano responds to your mic input - it thins out when you play quietly.\n\nBrowser-based, three tunes free.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "JAZZ PIANO COMPING VOICE LEADING",
+            "Dm7 - G7 - Cmaj7",
+            "1. choose the top note first",
+            "2. move it by step, or not at all",
+            "3. LH rootless: 3rd + 7th, they trade",
+            "4. no roots - that's the bassist's job"
+          ],
+          "caption": "Jazz piano comping voice leading in four rules, on one ii-V-I. Practise against two-hand comping with real voice-leading connectors, free in the browser.",
+          "hashtags": [
+            "#jazzpianocomping",
+            "#voiceleading",
+            "#jazzpiano",
+            "#pianolesson",
+            "#jazztheory"
+          ],
+          "durationTarget": "0:41"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "The top-voice test: how to hear whether comping is connected or just correct",
+          "body": "A listening exercise I give people who say they can't hear the difference between good and bad comping.\n\nIgnore the chords. Follow only the top note of the piano voicings across a progression.\n\nIf the top note moves mostly by step - half steps and whole steps, occasionally staying put - you're hearing voice leading, and the progression will sound like a single line unfolding.\n\nIf the top note leaps around, jumping a fourth here and a sixth there, the voicings were chosen one at a time with no memory of what came before. All the notes are correct. Nothing connects.\n\nConcrete example on a ii-V-I in C. Dm7 with C on top. To get to G7, that C drops a half step to B, which is the third of G7. Landing on Cmaj7, the B doesn't move at all - it's now the major seventh. Three chords, one voice, one half step of total motion. Play it and then play three unconnected voicings of the same chords, and the difference is not subtle.\n\nThis is also, incidentally, the fastest way to evaluate a play-along app's piano. Software that transposes one voicing shape up and down by root will fail the top-voice test immediately, because it has no representation of \"the previous chord\". A lot of them fail it.\n\nFor players who don't play piano: this matters to you because connected comping gives your line something to lean against. When the top voice holds a common tone through a change, you can hang on it. When it leaps, every chord is a fresh problem.\n\nDisclosure: I build Jam-a-Lot, whose piano engine is built around exactly this - choosing each voicing relative to the previous one - so I'm arguing for something I've staked work on. Mods, remove if this reads as promotion; there's no link in here.\n\nPianists, I'd like to know: what's your actual rule for when to break the smooth voice leading deliberately? I know a leap in the top voice can be a strong effect, I just can't articulate when.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, whose piano engine is built around exactly this - choosing each voicing relative to the previous one - so I'm arguing for something I've staked work on. Mods, remove if this reads as promotion; there's no link in here.",
+          "painPointAddressed": "Generated piano comping that transposes one shape per chord symbol, producing correct but disconnected voicings with no voice-leading between chords.",
+          "subredditRules": "r/Jazz allows educational essays; promotion must be disclosed and secondary, with no link as the post's payload. Removals are quick for anything reading as an ad.",
+          "postingGuidance": "The listening exercise has to be usable on any recording - that's what makes this belong in a listening sub. No URL. Weekday evening. Invite pianists to correct you and let them; the thread is better if a pianist adds nuance you missed."
+        },
+        {
+          "venue": "JazzGuitar.be",
+          "title": "Drop 2 voice leading and what I learned from watching a pianist's top note",
+          "body": "An observation from a rehearsal that reorganised how I think about chord melody and comping, offered in case it is useful to others here.\n\nI spent a session sitting next to the pianist rather than across from him, which meant for the first time I could see his hands throughout. What struck me was not the voicings themselves but how little the top note moved. Across a whole chorus of a standard, the highest voice mostly stepped - a half step here, a whole step there, often nothing at all through two changes. The harmony moved a great deal. The melody line at the top of his voicings barely did.\n\nOn guitar, we have the vocabulary for this already in drop 2 and drop 3 forms, but I think many of us use them the wrong way round. I certainly did. I learned drop 2 shapes as chord grips, one per quality, and then moved the grip to whatever root was written. Correct notes, and the top voice leaping about, which is exactly what the pianist was not doing.\n\nThe reordering that helped: choose the top note first, then find the drop 2 inversion that puts it there.\n\nOn a ii-V-I in C, if I want C as the top voice of Dm7, that is the inversion with the seventh on top. Moving to G7, I want B on top - the third - which is a half step down and a different inversion. Landing on Cmaj7, the B stays put as the major seventh. The grips are all over the neck; the top line is nearly stationary.\n\nPractising it: take any standard, write out only the top note you intend for each chord, keeping it within a fourth of range for the whole tune, and then find the shapes afterwards. It is slow and it exposes how much of our comping is grip-driven.\n\nDisclosure: I build a play-along application called Jam-a-Lot, whose piano engine chooses voicings by their relationship to the previous chord rather than in isolation, so I have a commercial interest in this topic. Moderators, please remove this if it is not appropriate for the board.\n\nMy question to the more experienced players: do you plan the top line consciously when comping, or has it become automatic? And is there a point at which planning it becomes a constraint you should ignore?",
+          "disclosure": "Disclosure: I build a play-along application called Jam-a-Lot, whose piano engine chooses voicings by their relationship to the previous chord rather than in isolation, so I have a commercial interest in this topic. Moderators, please remove this if it is not appropriate for the board.",
+          "painPointAddressed": "Grip-driven comping and lookup-table software voicings both ignore the previous chord, so the top voice leaps and the harmony stops sounding like connected lines.",
+          "subredditRules": "JazzGuitar.be requires vendors to self-identify and keeps commercial material out of the technique boards. A first-person technique observation with a disclosed affiliation and a real question is the acceptable form; announcements are not.",
+          "postingGuidance": "Match the board's register - measured, first-person, no headers or bullet-heavy formatting beyond what reads naturally. No URL. Build post history in the chord-melody and comping threads first. Weekday posting. Expect a detailed reply from an experienced player and respond in kind rather than with thanks-only."
+        }
+      ]
+    },
+    {
+      "topicSlug": "transpose-any-key-instantly",
+      "youtubeCommunity": {
+        "post": "Singer calls the tune in Eb. You have it in F. Twenty seconds of dead air on the bandstand while somebody works it out.\n\nTransposition is one of those problems that's technically solved and practically still annoying, mostly because of how the solving is done.\n\nIf your play-along is recorded audio, transposing means pitch-shifting, and pitch-shifting means artifacts - that slightly glassy, phasey quality on the cymbals, the bass getting a weird texture, everything sounding a half-degree wrong. Push it more than a couple of semitones and it's obvious.\n\nIf the chart is symbolic, there's nothing to shift. The voicings get regenerated in the new key - and importantly, regenerated well, with the same voice-leading logic, not just the same shape moved up. A good voicing in F is not always the transposed version of a good voicing in C, because register matters. Move it up a fourth and the same shape can end up too high and thin.\n\nHorn players, this is your daily tax: everything's written in concert and you're reading in Bb or Eb. How do you handle it - transpose at sight, or keep separate charts?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "How do you deal with transposition day to day?",
+          "options": [
+            "Transpose at sight, always",
+            "Keep separate charts per key",
+            "App does it for me",
+            "I avoid tunes that need it"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Singer says 'can we do it in Eb?' Watch.",
+          "script": "Singer says \"can we do it in Eb?\"\n\nWatch.\n\nDone. Two seconds. And listen to it - no artifacts. Cymbals still sound like cymbals. The bass isn't doing that weird rubbery thing.\n\nHere's why. Nothing got pitch-shifted. It's not audio. The parts get regenerated in the new key.\n\nAnd it's not just the same shapes moved up. Listen to this piano voicing in C. Now in F - it's not the C voicing plus five semitones, because that would sit too high and go thin. It's revoiced for the register.\n\nTry that with a recorded stem app. Go on.\n\nAny key. Any of over a thousand tunes.",
+          "onScreenText": [
+            "'can we do it in Eb?'",
+            "*two seconds*",
+            "no pitch-shift = no artifacts",
+            "parts REGENERATE, not shift",
+            "and they get revoiced for register",
+            "any key, 1,000+ tunes"
+          ],
+          "caption": "The reason it sounds clean is that nothing got pitch-shifted. There's no audio to shift.",
+          "hashtags": [
+            "#jazz",
+            "#transpose",
+            "#jazzstandards",
+            "#backingtrack",
+            "#musicianlife",
+            "#singers"
+          ],
+          "durationTarget": "0:24"
+        },
+        {
+          "platform": "reels",
+          "hook": "Why transposed backing tracks sound slightly wrong.",
+          "script": "Why transposed backing tracks sound slightly wrong, and how to avoid it.\n\nIf the track is recorded audio, transposing means pitch-shifting the whole mix. Listen closely to a pitch-shifted track - the cymbals get glassy and phasey, the bass takes on a rubbery texture, and the whole thing sits a fraction off. Two semitones you might tolerate. A fourth and it's unmistakable.\n\nWhen the arrangement is symbolic rather than recorded, there's nothing to shift. The parts are regenerated in the new key.\n\nAnd here's the detail that matters more than people expect. Regenerating isn't the same as moving everything up. Watch this voicing in C. Now the same chord in F - if you just added five semitones, the top voice would be up here, thin and shrill and out of the range a pianist would actually use. So it gets revoiced down an octave and rebalanced, the way a player would.\n\nSame for the bass line, which has a real range, and the drums, which don't transpose at all and shouldn't be touched.\n\nAny key, any tempo, no artifacts, no re-render wait.",
+          "onScreenText": [
+            "recorded audio = pitch shifting",
+            "artifacts: glassy cymbals, rubbery bass",
+            "symbolic chart = nothing to shift",
+            "voicing in C...",
+            "...in F, revoiced for register",
+            "not just +5 semitones"
+          ],
+          "caption": "Pitch-shifted audio always tells on itself. Regenerating the parts in the new key means no artifacts - and the voicings get rebalanced for the register rather than just moved.",
+          "hashtags": [
+            "#jazz",
+            "#transposition",
+            "#jazzpiano",
+            "#backingtracks",
+            "#practiceroom"
+          ],
+          "durationTarget": "0:43"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Transpose any jazz standard to any key, instantly, no artifacts.",
+          "script": "Transpose any jazz standard to any key, instantly, with no audio artifacts. Here's how it works.\n\nThe problem with recorded backing tracks: transposing means pitch-shifting the audio, which adds artifacts. Cymbals go glassy, bass goes rubbery, and past a couple of semitones it's obvious.\n\nJam-a-Lot stores charts symbolically, so there's nothing to pitch-shift. Choose a key and the parts are regenerated - piano voicings, bass line, everything.\n\nTwo details that matter. First, voicings are rebalanced for register, not just moved up by interval, so nothing ends up too high and thin. Second, the voice-leading logic runs again in the new key, so the connections between chords stay smooth.\n\nUseful for: singers' keys, horn players reading concert charts, and practising a tune in all twelve.\n\nOver 1,000 standards in the catalog, plus text-to-chart if you want to type your own.\n\nBrowser-based, three tunes free.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "TRANSPOSE ANY STANDARD, ANY KEY",
+            "recorded audio = pitch-shift artifacts",
+            "symbolic chart = nothing to shift",
+            "voicings rebalanced for register",
+            "voice leading recalculated in the new key",
+            "1,000+ standards, 3 free"
+          ],
+          "caption": "Transpose any jazz standard to any key with no artifacts, because the parts are regenerated rather than pitch-shifted. 1,000+ standards, browser-based, three free.",
+          "hashtags": [
+            "#transposejazzstandard",
+            "#jazzstandards",
+            "#backingtrack",
+            "#jazzpractice",
+            "#anykey"
+          ],
+          "durationTarget": "0:37"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "TalkBass",
+          "title": "Practising standards in all twelve keys - what finally made it stick",
+          "body": "Long-time reader. Posting because the all-twelve-keys thing is advice everybody gives and almost nobody follows, and I think the reason is practical rather than motivational.\n\nThe standard advice is to take a tune and play it in all twelve keys. Sound advice. The obstacle is that if your practice material is recorded audio, you can't. You have the track in the key it was recorded in, and pitch-shifting it more than a couple of semitones sounds wrong enough to be distracting - the cymbals get that glassy quality and the low end goes strange, which for us is the worst possible place for it to go strange.\n\nSo people transpose one tune, do it twice, and quietly stop.\n\nWhat worked for me was reframing it. Instead of \"play this tune in twelve keys\", it's \"play this tune in the four keys where it's uncomfortable\". For most bass players the uncomfortable keys are the ones with lots of flats up top and the ones that put the tonic in an awkward spot on the neck. Blues in F is easy. Blues in Db forces you into positions you never choose voluntarily.\n\nThe specific thing I'd suggest: take a blues, and play it in Db, Gb, B, and E. Four keys, not twelve. Walk quarter notes only, no fills, no doubling back to comfortable fingerings. Ten minutes each. You'll find your line construction is much more position-dependent than you thought - you have shapes, not lines.\n\nThen check yourself: can you sing the root movement in Gb without playing it? If not, the shapes are doing the thinking.\n\nDisclosure: I build a browser play-along called Jam-a-Lot, which transposes without pitch-shifting because the charts are symbolic, so the \"you can't easily change key\" problem is one I have a commercial stake in. Mods, remove if that's not on. No link included.\n\nGenuinely curious what other bassists find are their four worst keys. Mine are Db, Gb, B and - embarrassingly - A.",
+          "disclosure": "Disclosure: I build a browser play-along called Jam-a-Lot, which transposes without pitch-shifting because the charts are symbolic, so the \"you can't easily change key\" problem is one I have a commercial stake in. Mods, remove if that's not on. No link included.",
+          "painPointAddressed": "Recorded backing tracks can't be meaningfully transposed without artifacts, so all-twelve-keys practice never actually happens.",
+          "subredditRules": "TalkBass has explicit rules against commercial posting by non-supporting members; vendors are expected to have a commercial membership to advertise, and undisclosed promotion is treated seriously. Ordinary members discussing their own product must disclose clearly and keep it incidental.",
+          "postingGuidance": "TalkBass regulars are long-tenured and will check post history, so build one before posting anything with a commercial angle - and consider whether a commercial membership is the honest route if you ever want to post about the product directly. Keep the bass content dominant: the four-keys drill and the neck-position observation are the reason this thread exists. No URL. Weekday posting, US daytime."
+        },
+        {
+          "venue": "r/ipadmusic",
+          "title": "Pitch-shifted play-alongs: how many semitones before you can hear it?",
+          "body": "A question about the audio side of play-along apps that I've never seen discussed directly here.\n\nMost stems-based practice apps offer transposition, implemented as pitch-shifting the rendered mix. My experience is that it's fine at one semitone, noticeable at two, and clearly degraded by three or four - the cymbals develop a glassy, phasey character first, then the bass texture goes rubbery, and eventually the whole mix has that slightly smeared quality.\n\nWhat I'd like to know from this sub, since a lot of you have better ears for processing artifacts than I do:\n\n1. Does the threshold vary much by algorithm? I assume modern elastique-style implementations do better than older ones, but I don't know how much better.\n\n2. Is anyone using an app that transposes stems and genuinely holds up at a fifth? That's the interval you need for horn transposition, so it's not an academic case.\n\n3. Does anyone actually care, or is this a thing only people who stare at spectrograms notice?\n\nFor context on my bias, and this is the disclosure part: I build a browser-based play-along called Jam-a-Lot, which sidesteps this entirely by storing charts symbolically and regenerating the parts in the new key rather than shifting audio. That's an easier problem, not a cleverer solution - I don't have recorded musicians to preserve, so I have nothing to damage. Mods, happy to remove this if it's too close to advertising.\n\nThe genuinely interesting tradeoff, and I'd like opinions on it: recorded stems sound better in their home key than anything generated. Generated parts survive transposition perfectly. Which side you want depends entirely on whether you change keys, and I suspect most people underestimate how often they do.",
+          "disclosure": "For context on my bias, and this is the disclosure part: I build a browser-based play-along called Jam-a-Lot, which sidesteps this entirely by storing charts symbolically and regenerating the parts in the new key rather than shifting audio. That's an easier problem, not a cleverer solution - I don't have recorded musicians to preserve, so I have nothing to damage. Mods, happy to remove this if it's too close to advertising.",
+          "painPointAddressed": "Pitch-shifting recorded stems introduces audible artifacts at the intervals players actually need, particularly horn transposition intervals.",
+          "subredditRules": "r/ipadmusic welcomes developers who identify themselves and discourages repeated launch posts or pure advertising. Technical discussion where a dev participates openly is normal here and generally well received.",
+          "postingGuidance": "Ask a real technical question you don't know the answer to and frame your own approach as the easier problem rather than the better one - this sub rewards that framing. No URL. Weekend morning posting. Stay in the thread answering; the sub judges devs on whether they hang around after posting."
+        }
+      ]
+    },
+    {
+      "topicSlug": "text-to-chart-editing",
+      "youtubeCommunity": {
+        "post": "The gap between \"I want to play this tune\" and actually playing it is where most practice sessions die.\n\nThink about what it usually takes. Find the chart. It's a PDF, or a photo of a page in a book, or a fake book you don't have. Load it into something. Discover the app doesn't have the tune. Search for a backing track on YouTube. It's in the wrong key and the wrong tempo. Twelve minutes gone and you haven't played a note.\n\nThe version I wanted: type it.\n\nDm7 G7 | Cmaj7 | Am7 D7 | Gmaj7\n\nThat's it. Bars separated, chord symbols as you'd write them on a napkin, playable in about twenty seconds. Then change anything - swap a chord, add bars, transpose, change the feel - and it updates live rather than re-rendering.\n\nThe case where this really earns its place is when you're working out someone else's tune, or your own. Nobody's play-along catalog has your bandmate's original. You can type it in the time it takes to describe it.\n\nWhat's the longest you've spent setting up to practise before actually practising?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "Getting a chart into a practice tool usually takes you...",
+          "options": [
+            "Under a minute",
+            "Five to ten minutes",
+            "So long I often give up",
+            "I just use whatever's already in the app"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Twenty seconds. Chart to playing. Timing it.",
+          "script": "Twenty seconds. Chart to playing. I'm timing it.\n\nStarting now. Dm7 G7, bar line. Cmaj7, bar line. Am7 D7, bar line. Gmaj7.\n\nHit play.\n\nEighteen seconds. There's a band playing my changes.\n\nNow watch this. I don't like bar 3 - change it. Live. No re-render, no loading bar.\n\nAdd two bars on the end for a tag. There.\n\nTranspose it down a fourth. Done, and nothing sounds pitch-shifted because nothing got pitch-shifted.\n\nCompare that to hunting for a PDF, finding the wrong key on YouTube, and giving up.",
+          "onScreenText": [
+            "chart to playing. timing it.",
+            "Dm7 G7 | Cmaj7 | Am7 D7 | Gmaj7",
+            "hit play - 18 seconds",
+            "change bar 3 - live, no re-render",
+            "add 2 bars for a tag",
+            "transpose down a 4th. no artifacts."
+          ],
+          "caption": "Type it like you'd write it on a napkin. That's the whole interface.",
+          "hashtags": [
+            "#jazz",
+            "#chordchart",
+            "#jazzstandards",
+            "#practiceroom",
+            "#musicianlife",
+            "#backingtrack"
+          ],
+          "durationTarget": "0:26"
+        },
+        {
+          "platform": "reels",
+          "hook": "Type a chord chart, get a band. Twenty seconds.",
+          "script": "Type a chord chart, get a band. Roughly twenty seconds, start to finish.\n\nHere's the syntax, and there isn't much of it. Chord symbols the way you'd write them by hand, vertical bar between bars. Dm7 G7, bar, Cmaj7, bar, Am7 D7, bar, Gmaj7.\n\nPlay.\n\nThat's a rhythm section on my changes. Two-hand piano with voice leading between the chords, walking bass, drums.\n\nThe thing that makes this worth it isn't the first entry, though. It's the editing.\n\nI want a tritone sub in bar 2 - retype it, and it's live on the next pass. No re-render, no export, no waiting.\n\nAdd a two-bar tag. Change the feel from swing to bossa. Change the key. Change the tempo. All of it live.\n\nThe case where it really matters: original tunes and things nobody's catalog has. If your bandmate sends you changes for a tune he wrote last week, you can be playing over them before you've finished reading the message.",
+          "onScreenText": [
+            "syntax: chords + | between bars",
+            "Dm7 G7 | Cmaj7 | Am7 D7 | Gmaj7",
+            "play - full rhythm section",
+            "edit bar 2 -> live next pass",
+            "add a tag / change the feel / new key",
+            "works for originals nobody has"
+          ],
+          "caption": "The first entry is fast. The editing is the real point - change a chord, add bars, switch the feel, transpose, all live rather than re-rendered.",
+          "hashtags": [
+            "#jazz",
+            "#chordcharts",
+            "#jazzstandards",
+            "#songwriting",
+            "#practiceroom"
+          ],
+          "durationTarget": "0:42"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Type a chord chart online and hear a band play it.",
+          "script": "Type a chord chart online and hear a band play it. Here's the whole process.\n\nOpen Jam-a-Lot in a browser. No install, no account for the free tunes.\n\nType your changes using ordinary chord symbols with a vertical bar between measures. For example: Dm7 G7, bar, Cmaj7, bar, Am7 D7, bar, Gmaj7.\n\nPress play. You get two-hand piano comping with voice leading, walking bass, and drums.\n\nThen edit anything. Change a chord and it updates live. Add or remove bars. Transpose to any key with no audio artifacts, because nothing is pitch-shifted. Switch between swing, bossa, and other feels.\n\nYou can also start from the catalog - over 1,000 standards - and edit from there if your version of the bridge is different from theirs.\n\nFree tunes without signup: Blues in F, Oleo, Mr. P.C.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "TYPE A CHORD CHART ONLINE",
+            "browser. no install, no account.",
+            "Dm7 G7 | Cmaj7 | Am7 D7 | Gmaj7",
+            "press play -> piano, bass, drums",
+            "edit live / transpose / change feel",
+            "or start from 1,000+ standards"
+          ],
+          "caption": "Type a chord chart online and hear a full rhythm section play it in about twenty seconds. Edit any bar live, transpose with no artifacts, or start from 1,000+ standards.",
+          "hashtags": [
+            "#chordchartonline",
+            "#chordcharts",
+            "#jazzbackingtrack",
+            "#jazzstandards",
+            "#musicapps"
+          ],
+          "durationTarget": "0:35"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "Setup friction is the real reason people don't practise, and I've been measuring mine",
+          "body": "I spent a month logging every practice session with two numbers: how long between deciding to practise and playing the first note, and how long the session lasted.\n\nThe correlation was uncomfortably strong. Sessions with under a minute of setup averaged well over half an hour. Sessions with more than five minutes of setup averaged under fifteen, and a meaningful chunk of them ended before I played anything - I'd sit down to practise, spend eight minutes finding a chart in the right key, get annoyed, and check my phone instead.\n\nThe setup steps that ate the most time, in order:\n\nFinding a usable chart. PDFs in the wrong key, photos of book pages, tunes not in any app I own.\nGetting the tune into a playable form. Entering chords in a slow UI, or hunting a backing track on video sites and getting the wrong tempo.\nReconciling my version with the available version. My session plays a different turnaround, so the track is wrong for the thing I'm actually preparing for.\n\nThings that actually reduced it:\n\nText entry beats any graphical chord editor by a wide margin. Typing chord symbols with bar lines takes seconds; clicking chords out of a palette takes minutes.\nLeaving the instrument out and the tool open in a tab.\nKeeping a personal chart file of the versions my band actually plays, so I never re-derive them.\n\nThe thing I'd suggest anyone try: time your setup once, honestly, with a stopwatch. Most people guess two minutes and it's seven.\n\nDisclosure: I build Jam-a-Lot, a browser play-along with text-to-chart entry, so \"setup friction matters\" is a claim that happens to flatter my own design decisions. Discount accordingly, and mods, remove if this is too self-serving. No link.\n\nCurious what other people's biggest setup tax is. I suspect for producers it's completely different - probably template loading rather than chart hunting.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser play-along with text-to-chart entry, so \"setup friction matters\" is a claim that happens to flatter my own design decisions. Discount accordingly, and mods, remove if this is too self-serving. No link.",
+          "painPointAddressed": "High time-to-first-note in practice tooling - chart hunting, slow chord entry, and versions that don't match how your band plays the tune.",
+          "subredditRules": "r/WeAreTheMusicMakers prohibits self-promotion outside its designated thread; process and craft posts are the accepted content. The post must be fully useful with every product reference removed.",
+          "postingGuidance": "The measurement framing is what makes this postable - actually do the logging before writing it. No URL. Mid-week posting. Reply with specifics when people share their own setup taxes rather than steering back to tools."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "How do you handle charts for original tunes your band is workshopping?",
+          "body": "A workflow question, because mine is bad and I assume someone here has solved it.\n\nSituation: our guitarist writes something, sends changes over text, and we're rehearsing it in four days. There's no chart anywhere, no backing track, nothing in any app's catalog. I want to spend those four days practising over the form rather than learning it in the rehearsal.\n\nWhat I've tried:\n\nWriting it out on paper and playing it unaccompanied. Fine for memorising the form, useless for getting comfortable improvising over it, because there's no harmonic reference and I end up reinforcing whatever I'd have played anyway.\n\nRecording myself comping a couple of choruses and soloing over that. Works, but the recording has my time and my harmonic choices baked in, and if I've misheard a chord I practise the misheard version for four days.\n\nEntering it in a chord-chart app. This is closest to right, but the entry UIs are usually a palette of chord buttons and it takes long enough that I don't bother for a tune we might drop.\n\nWhat I've settled on is plain text entry - chord symbols with bar lines, typed in a few seconds, playable immediately - which removes the \"is this tune worth the setup cost\" calculation entirely. When entry is free, you enter everything.\n\nDisclosure: I build one of these tools, Jam-a-Lot, so I'm describing a workflow I've optimised for and obviously believe in. Mods, pull it if it's over the line. No link in here.\n\nThe part I still don't have a good answer for: how do you version-control a tune that's still changing? Our guitarist has revised the bridge three times and I've got three files with unhelpful names. Does anyone actually handle this well?",
+          "disclosure": "Disclosure: I build one of these tools, Jam-a-Lot, so I'm describing a workflow I've optimised for and obviously believe in. Mods, pull it if it's over the line. No link in here.",
+          "painPointAddressed": "Original and workshopped tunes exist in no catalog, so there is no backing track to practise them against unless entry is nearly free.",
+          "subredditRules": "r/musicians removes promotional posts and repeated product mentions; workflow questions where the poster discloses a commercial interest are tolerated when the question is genuine and the post isn't a pitch.",
+          "postingGuidance": "Ending on an unsolved problem you actually have keeps this a question rather than a pitch - and the versioning question is real. No URL. Weekday morning. If commenters recommend competing tools, engage with them fairly rather than steering."
         }
       ]
     }

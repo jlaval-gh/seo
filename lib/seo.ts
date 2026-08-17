@@ -90,6 +90,17 @@ export interface SeoIssue {
 }
 
 /**
+ * Collapses punctuation and casing so keyword matching survives the way real
+ * prose renders a term — hyphens, possessives, and surrounding markup.
+ */
+export function normalizeForMatch(text: string): string {
+  return text
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+/**
  * On-page checks run against every post and surfaced in the dashboard, so a
  * regression in generated content is visible without reading 15 markdown files.
  */
@@ -149,18 +160,27 @@ export function auditPost(post: BlogPost): SeoIssue[] {
     issues.push({ severity: 'warning', field: 'headings', message: 'Fewer than 3 H2 sections.' });
   }
 
-  const kw = fm.primaryKeyword.toLowerCase();
+  const kw = normalizeForMatch(fm.primaryKeyword);
   if (kw) {
-    const firstChunk = body.slice(0, 800).toLowerCase();
-    if (!firstChunk.includes(kw)) {
+    // Match on normalized text so "Band-in-a-Box web alternative" satisfies the
+    // keyword "band in a box web alternative". Natural prose rarely reproduces
+    // a keyword verbatim, and search engines do not require it to.
+    const firstChunk = normalizeForMatch(body.slice(0, 900));
+    const kwTokens = kw.split(' ');
+    const phrasePresent = firstChunk.includes(kw);
+    const allTokensPresent = kwTokens.every((t) => firstChunk.includes(t));
+
+    if (!phrasePresent && !allTokensPresent) {
       issues.push({
         severity: 'warning',
         field: 'primaryKeyword',
         message: 'Primary keyword does not appear in the opening ~100 words.',
       });
     }
-    const occurrences = body.toLowerCase().split(kw).length - 1;
-    const density = post.actualWordCount ? (occurrences * kw.split(/\s+/).length) / post.actualWordCount : 0;
+
+    const normalizedBody = normalizeForMatch(body);
+    const occurrences = normalizedBody.split(kw).length - 1;
+    const density = post.actualWordCount ? (occurrences * kwTokens.length) / post.actualWordCount : 0;
     if (density > 0.03) {
       issues.push({
         severity: 'warning',

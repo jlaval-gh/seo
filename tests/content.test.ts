@@ -8,7 +8,7 @@ import {
   loadTopics,
 } from '../lib/content';
 import { buildCoverageReport } from '../lib/export';
-import { auditPost, articleSchema, faqSchema, softwareApplicationSchema } from '../lib/seo';
+import { auditPost, articleSchema, faqSchema, normalizeForMatch, softwareApplicationSchema } from '../lib/seo';
 
 describe('content loading', () => {
   const bundle = loadBundle();
@@ -203,6 +203,49 @@ describe('schema generation', () => {
     for (const p of loadPosts()) {
       expect(() => JSON.stringify(articleSchema(p))).not.toThrow();
     }
+  });
+});
+
+describe('keyword matching', () => {
+  it('collapses punctuation and casing', () => {
+    expect(normalizeForMatch('Band-in-a-Box Web Alternative')).toBe('band in a box web alternative');
+    expect(normalizeForMatch('  **iReal Pro**, really?  ')).toBe('ireal pro really');
+  });
+
+  it('accepts a hyphenated rendering of a spaced keyword', () => {
+    const post = {
+      frontmatter: {
+        ...loadPosts()[0].frontmatter,
+        primaryKeyword: 'band in a box web alternative',
+      },
+      body: '# Heading\n\nMost people looking for a Band-in-a-Box web alternative are not unhappy with the sound.',
+      html: '',
+      actualWordCount: 1500,
+    };
+    const issues = auditPost(post).filter((i) => i.message.includes('opening'));
+    expect(issues).toHaveLength(0);
+  });
+
+  it('accepts the keyword tokens appearing in a different order', () => {
+    const post = {
+      frontmatter: { ...loadPosts()[0].frontmatter, primaryKeyword: 'jamzone edit chord charts' },
+      body: '# Heading\n\nThe moment you want to edit chord charts in Jamzone you hit the medium itself.',
+      html: '',
+      actualWordCount: 1500,
+    };
+    const issues = auditPost(post).filter((i) => i.message.includes('opening'));
+    expect(issues).toHaveLength(0);
+  });
+
+  it('still flags a keyword that is genuinely absent from the opening', () => {
+    const post = {
+      frontmatter: { ...loadPosts()[0].frontmatter, primaryKeyword: 'walking bass practice track' },
+      body: '# Heading\n\nThis opening paragraph is about something else entirely and never mentions it.',
+      html: '',
+      actualWordCount: 1500,
+    };
+    const issues = auditPost(post).filter((i) => i.message.includes('opening'));
+    expect(issues).toHaveLength(1);
   });
 });
 

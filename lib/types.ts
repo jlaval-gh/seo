@@ -71,6 +71,13 @@ export interface PainPoint {
   source: string;
   competitor: string;
   jamalotAnswer: string;
+  /**
+   * How reliable the wording is. Page-level fetching was blocked during
+   * research, so some quotes came from search-result snippets rather than the
+   * source page. Anything not "verbatim" must be re-checked against the source
+   * before being quoted publicly.
+   */
+  quoteFidelity?: 'verbatim' | 'close-paraphrase' | string;
 }
 
 export interface ContentGap {
