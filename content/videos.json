@@ -2831,6 +2831,666 @@
           "title": "Try it"
         }
       ]
+    },
+    {
+      "slug": "drummer-avatars-explained",
+      "topicSlug": "drummer-avatars-explained",
+      "format": "long",
+      "intent": "utility",
+      "feature": "trading",
+      "priority": 1,
+      "primaryKeyword": "jazz drummer styles comparison",
+      "secondaryKeywords": [
+        "philly joe jones style",
+        "elvin jones triplets",
+        "tony williams broken time",
+        "max roach melodic drumming",
+        "jazz drummer comparison"
+      ],
+      "titles": {
+        "searchExact": "Jazz Drummer Styles Compared — Philly Joe vs Elvin vs Tony vs Max",
+        "browseCtr": [
+          "Same Tune, Four Different Drummers",
+          "Which Drummer Should You Practise With?",
+          "You Can Hear The Difference In 8 Bars"
+        ]
+      },
+      "description": {
+        "hook": "Same tune, same tempo, four drummers. The differences aren't subtle once you know what you're listening for.",
+        "body": "Picking a drummer isn't cosmetic — it changes what you can practise. This runs Blues in F at 160 four times over, once with each of the four drummer avatars, so you can hear the same eight bars treated four ways.\n\nPhilly Joe Jones: crisp, clean bebop comping, the rimshot 'Philly lick' punctuating phrase ends. The most supportive option if you're working on time — everything lands where you expect.\n\nElvin Jones: a rolling triplet undertow that implies 6/8 under the 4/4. Practising over Elvin teaches you to hold your own line against a strong cross-current.\n\nTony Williams: broken time, hi-hat on all four, an aggressive ride that pushes. This is the one that will expose whether you actually know the form, because the drums stop marking it for you.\n\nMax Roach: melodic and thematic, developing ideas on the snare and toms as though the kit were a horn. The best choice for trading, because he'll hand you material worth answering.\n\nAll four respond to your dynamics and phrasing — the difference is what they do with what they hear.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why this choice matters"
+          },
+          {
+            "time": "0:40",
+            "label": "Philly Joe — crisp bebop"
+          },
+          {
+            "time": "1:55",
+            "label": "Elvin — triplet undertow"
+          },
+          {
+            "time": "3:15",
+            "label": "Tony — broken time"
+          },
+          {
+            "time": "4:35",
+            "label": "Max — melodic and thematic"
+          },
+          {
+            "time": "5:50",
+            "label": "Same 8 bars, all four back to back"
+          },
+          {
+            "time": "6:45",
+            "label": "Which one for which problem"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try all four drummers",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written comparison",
+            "url": "https://jamalong.vercel.app/blog/drummer-avatars-explained"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzdrums",
+          "#phillyjoejones",
+          "#elvinjones",
+          "#tonywilliams",
+          "#maxroach",
+          "#jamalot"
+        ],
+        "full": "Same tune, same tempo, four drummers. The differences aren't subtle once you know what you're listening for.\n\nPicking a drummer isn't cosmetic — it changes what you can practise. This runs Blues in F at 160 four times over, once with each of the four drummer avatars, so you can hear the same eight bars treated four ways.\n\nPhilly Joe Jones: crisp, clean bebop comping, the rimshot 'Philly lick' punctuating phrase ends. The most supportive option if you're working on time — everything lands where you expect.\n\nElvin Jones: a rolling triplet undertow that implies 6/8 under the 4/4. Practising over Elvin teaches you to hold your own line against a strong cross-current.\n\nTony Williams: broken time, hi-hat on all four, an aggressive ride that pushes. This is the one that will expose whether you actually know the form, because the drums stop marking it for you.\n\nMax Roach: melodic and thematic, developing ideas on the snare and toms as though the kit were a horn. The best choice for trading, because he'll hand you material worth answering.\n\nAll four respond to your dynamics and phrasing — the difference is what they do with what they hear.\n\nCHAPTERS\n0:00 Why this choice matters\n0:40 Philly Joe — crisp bebop\n1:55 Elvin — triplet undertow\n3:15 Tony — broken time\n4:35 Max — melodic and thematic\n5:50 Same 8 bars, all four back to back\n6:45 Which one for which problem\n\nLINKS\nTry all four drummers: https://jamalong.vercel.app/\nWritten comparison: https://jamalong.vercel.app/blog/drummer-avatars-explained\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzdrums #phillyjoejones #elvinjones #tonywilliams #maxroach #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:20",
+        "beats": [
+          {
+            "t": "0:00-0:40",
+            "title": "Not a cosmetic choice",
+            "action": "Four avatar cards on screen; quick cuts of each playing two bars.",
+            "onScreen": "4 DRUMMERS · 1 TUNE",
+            "vo": "This isn't a skin. Changing the drummer changes what you're able to practise."
+          },
+          {
+            "t": "0:40-1:55",
+            "title": "Philly Joe",
+            "action": "Blues in F, 160, Philly Joe. Isolate the rimshot at phrase ends.",
+            "onScreen": "PHILLY JOE · CRISP · SUPPORTIVE",
+            "vo": "Clean bebop comping. That rimshot at the end of my phrase — that's the Philly lick. Everything lands where you expect it, which is exactly what you want when you're working on time."
+          },
+          {
+            "t": "1:55-3:15",
+            "title": "Elvin",
+            "action": "Same eight bars with Elvin. Overlay a triplet grid to show the 6/8 implication.",
+            "onScreen": "ELVIN · TRIPLET UNDERTOW",
+            "vo": "Now listen underneath. That rolling triplet feel implies six-eight against the four-four. Playing over this teaches you to hold your line against a current."
+          },
+          {
+            "t": "3:15-4:35",
+            "title": "Tony",
+            "action": "Same eight bars with Tony. Show hi-hat on all four; drop a section where the time breaks up.",
+            "onScreen": "TONY · BROKEN TIME",
+            "vo": "Hi-hat on all four, ride pushing hard, and then the time breaks up. Notice the drums have stopped marking the form for you. If you don't know where you are, this is where you'll find out."
+          },
+          {
+            "t": "4:35-5:50",
+            "title": "Max",
+            "action": "Same eight bars with Max; highlight a thematic snare idea developing across bars.",
+            "onScreen": "MAX · MELODIC · THEMATIC",
+            "vo": "Max treats the kit like a horn. That snare figure develops across four bars — it's an idea, not a pattern. Which makes him the one to trade with, because he hands you something worth answering."
+          },
+          {
+            "t": "5:50-6:45",
+            "title": "Back to back",
+            "action": "Same eight bars, four times, cut tight, labels on screen.",
+            "onScreen": "SAME 8 BARS ×4",
+            "vo": "Same eight bars, four ways, back to back. Once you've heard it like this you can't unhear it."
+          },
+          {
+            "t": "6:45-7:20",
+            "title": "Which for which",
+            "action": "Summary card mapping drummer to practice goal.",
+            "onScreen": "PICK BY PROBLEM",
+            "vo": "Time problem, Philly Joe. Independence, Elvin. Form, Tony. Trading, Max."
+          }
+        ]
+      },
+      "script": "Choosing a drummer here isn't a cosmetic thing. It changes what you're actually able to practise. Let me show you the same eight bars of Blues in F at one sixty, four times over.\n\nPhilly Joe Jones first. Crisp, clean bebop comping. Listen at the end of my phrase — that rimshot. That's the Philly lick, and it's punctuation. Everything lands where you expect it to land, which sounds like a small thing until you're trying to fix your time. If your time is the problem, this is the drummer you want, because he's not going to introduce any ambiguity about where the beat is.\n\nElvin Jones. Same eight bars. Now listen underneath the ride — that rolling triplet feel, implying six-eight against the four-four. It's a cross-current. Practising over Elvin teaches you to hold your own line while something strong is pulling in another direction, and that's a genuinely different skill from playing over a drummer who's staying out of your way.\n\nTony Williams. Hi-hat on all four, ride pushing hard, and then — there — the time breaks up. Notice what just happened: the drums stopped marking the form for you. Nobody is spelling out where bar nine is. If you don't actually know the form, and I mean know it rather than follow it, this is where you find out. That's uncomfortable and it's the fastest diagnostic in the app.\n\nMax Roach. Listen to that snare figure across the last four bars — it develops. It starts as an idea and it grows. Max treats the kit like a horn, thematically, which is exactly why he's the one to trade with. When you trade fours with a drummer who's just playing patterns, you're taking turns. When you trade with one who's playing ideas, you get handed material worth answering.\n\nHere they are back to back. Same eight bars, four ways.\n\n[four quick cuts]\n\nSo: pick by problem, not by preference. Working on time — Philly Joe. Working on independence and holding a line — Elvin. Testing whether you really know the form — Tony. Trading and developing ideas — Max.\n\nAll four are listening to your dynamics and your phrasing. The difference is what each of them does with what they hear.",
+      "cta": "All four drummers are in the app — try the same eight bars yourself at jamalong.vercel.app.",
+      "tags": [
+        "jazz drummers",
+        "philly joe jones",
+        "elvin jones",
+        "tony williams",
+        "max roach",
+        "jazz drumming styles",
+        "trading fours",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why this choice matters"
+        },
+        {
+          "time": "0:40",
+          "title": "Philly Joe — crisp bebop"
+        },
+        {
+          "time": "1:55",
+          "title": "Elvin — triplet undertow"
+        },
+        {
+          "time": "3:15",
+          "title": "Tony — broken time"
+        },
+        {
+          "time": "4:35",
+          "title": "Max — melodic and thematic"
+        },
+        {
+          "time": "5:50",
+          "title": "Same 8 bars, all four back to back"
+        },
+        {
+          "time": "6:45",
+          "title": "Which one for which problem"
+        }
+      ]
+    },
+    {
+      "slug": "dynamics-tracking-demo",
+      "topicSlug": "dynamics-tracking-demo",
+      "format": "short",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 1,
+      "primaryKeyword": "backing track that follows dynamics",
+      "secondaryKeywords": [
+        "dynamic backing track",
+        "responsive rhythm section",
+        "backing track volume follows you"
+      ],
+      "titles": {
+        "searchExact": "A Backing Track That Follows Your Dynamics",
+        "browseCtr": [
+          "I Played Softer. Watch The Band.",
+          "Try Doing This With A Fixed Track",
+          "The Band Came Down With Me"
+        ]
+      },
+      "description": {
+        "hook": "Play softer. Watch what the band does.",
+        "body": "Every fixed backing track has one volume: the one it was recorded at. Which means the moment you want to play quietly, you're not shaping a performance — you're just getting quieter underneath something that isn't listening.\n\nThe microphone here is tracking how hard you're playing. Come down and the band comes down with you. Build and it builds back.\n\nFree to try in the browser.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Full volume"
+          },
+          {
+            "time": "0:10",
+            "label": "Coming down"
+          },
+          {
+            "time": "0:22",
+            "label": "Building back"
+          },
+          {
+            "time": "0:33",
+            "label": "Try it"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try it free",
+            "url": "https://jamalong.vercel.app/"
+          }
+        ],
+        "hashtags": [
+          "#jazzpractice",
+          "#dynamics",
+          "#backingtrack",
+          "#jazzshorts",
+          "#musictech",
+          "#jamalot"
+        ],
+        "full": "Play softer. Watch what the band does.\n\nEvery fixed backing track has one volume: the one it was recorded at. Which means the moment you want to play quietly, you're not shaping a performance — you're just getting quieter underneath something that isn't listening.\n\nThe microphone here is tracking how hard you're playing. Come down and the band comes down with you. Build and it builds back.\n\nFree to try in the browser: https://jamalong.vercel.app/\n\n#jazzpractice #dynamics #backingtrack #jazzshorts #musictech #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:38",
+        "beats": [
+          {
+            "t": "0:00-0:10",
+            "title": "Loud",
+            "action": "Playing at full volume, band at full density. Level meter visible.",
+            "onScreen": "PLAYING FULL",
+            "vo": "Normal volume. Band's right there with me."
+          },
+          {
+            "t": "0:10-0:22",
+            "title": "Down",
+            "action": "Line drops to a whisper. Band audibly and visibly drops — meter follows.",
+            "onScreen": "NOW WATCH",
+            "vo": "Now I come down. And so do they. Nobody touched a fader."
+          },
+          {
+            "t": "0:22-0:33",
+            "title": "Back up",
+            "action": "Build back to full; band rises with it.",
+            "onScreen": "AND BACK UP",
+            "vo": "Build it back. It comes with me."
+          },
+          {
+            "t": "0:33-0:38",
+            "title": "CTA",
+            "action": "URL card.",
+            "onScreen": "FREE IN BROWSER",
+            "vo": "Free, in your browser."
+          }
+        ]
+      },
+      "script": "Normal volume first. Band's right there with me.\n\n[plays at full]\n\nNow watch. I'm going to come down.\n\n[line drops to a whisper — the band drops with it]\n\nThat's it. That's the whole thing. Nobody touched a fader, I didn't automate anything. The mic heard me get quieter and the band got quieter.\n\nAnd back up.\n\n[builds; band rises]\n\nHere's why it matters. A fixed backing track has exactly one volume — the one it was recorded at. So when you decide to play a quiet chorus, you're not shaping a performance. You're just getting smaller underneath something that isn't listening to you.\n\nFree in your browser.",
+      "cta": "Free in the browser, no signup — jamalong.vercel.app.",
+      "tags": [
+        "dynamics",
+        "backing track",
+        "jazz practice",
+        "responsive accompaniment",
+        "jazz shorts",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Full volume"
+        },
+        {
+          "time": "0:10",
+          "title": "Coming down"
+        },
+        {
+          "time": "0:22",
+          "title": "Building back"
+        },
+        {
+          "time": "0:33",
+          "title": "Try it"
+        }
+      ]
+    },
+    {
+      "slug": "motif-catching",
+      "topicSlug": "motif-catching",
+      "format": "short",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 1,
+      "primaryKeyword": "ai jazz accompaniment",
+      "secondaryKeywords": [
+        "ai backing band",
+        "interactive accompaniment",
+        "band that responds to you"
+      ],
+      "titles": {
+        "searchExact": "AI Jazz Accompaniment That Catches Your Motif",
+        "browseCtr": [
+          "The Band Caught My Lick",
+          "I Played It Twice. It Answered.",
+          "Wait — Did It Just Copy Me?"
+        ]
+      },
+      "description": {
+        "hook": "I played a three-note figure twice. The band picked it up.",
+        "body": "Motif catching is the part that surprises people. Play a short figure, repeat it, and the rhythm section registers it as an idea rather than as notes — then answers it.\n\nThis is what separates an accompaniment that's listening from one that's playing back. A fixed recording cannot do this, because the take was finished before you arrived.\n\nFree in the browser.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The figure"
+          },
+          {
+            "time": "0:09",
+            "label": "Playing it again"
+          },
+          {
+            "time": "0:20",
+            "label": "The answer"
+          },
+          {
+            "time": "0:34",
+            "label": "Try it"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try it free",
+            "url": "https://jamalong.vercel.app/"
+          }
+        ],
+        "hashtags": [
+          "#aimusic",
+          "#jazzpractice",
+          "#improvisation",
+          "#jazzshorts",
+          "#musictech",
+          "#jamalot"
+        ],
+        "full": "I played a three-note figure twice. The band picked it up.\n\nMotif catching is the part that surprises people. Play a short figure, repeat it, and the rhythm section registers it as an idea rather than as notes — then answers it.\n\nThis is what separates an accompaniment that's listening from one that's playing back. A fixed recording cannot do this, because the take was finished before you arrived.\n\nFree in the browser: https://jamalong.vercel.app/\n\n#aimusic #jazzpractice #improvisation #jazzshorts #musictech #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:40",
+        "beats": [
+          {
+            "t": "0:00-0:09",
+            "title": "Play the figure",
+            "action": "Short three-note figure over a Blues in F vamp. Notation of the figure appears.",
+            "onScreen": "THREE NOTES",
+            "vo": "Three notes. That's the whole idea."
+          },
+          {
+            "t": "0:09-0:20",
+            "title": "Repeat it",
+            "action": "Play the same figure again, displaced by a beat.",
+            "onScreen": "AGAIN",
+            "vo": "Now again, so it registers as an idea and not an accident."
+          },
+          {
+            "t": "0:20-0:34",
+            "title": "The answer",
+            "action": "Drums answer with the rhythm of the figure. Overlay matching the rhythm to the notation.",
+            "onScreen": "IT ANSWERED",
+            "vo": "There. That's my rhythm coming back at me from the kit."
+          },
+          {
+            "t": "0:34-0:40",
+            "title": "CTA",
+            "action": "URL card.",
+            "onScreen": "FREE IN BROWSER",
+            "vo": "Try it yourself. Free."
+          }
+        ]
+      },
+      "script": "Three notes. That's the entire idea.\n\n[plays a short three-note figure]\n\nNow I'll play it again, slightly displaced, so it registers as something deliberate rather than as an accident.\n\n[plays the figure again]\n\nListen.\n\n[drums answer with the figure's rhythm]\n\nThat's my rhythm coming back at me off the kit. Not a fill it had queued up — the shape I just played.\n\nThis is the bit that a recording fundamentally cannot do, and it's not a knock on recordings. The take was finished before you sat down. It can be excellent and it still can't hear you.\n\nFree in your browser.",
+      "cta": "Free in the browser — play a figure twice and see what comes back. jamalong.vercel.app",
+      "tags": [
+        "ai jazz",
+        "motif",
+        "interactive accompaniment",
+        "jazz practice",
+        "improvisation",
+        "jazz shorts",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The figure"
+        },
+        {
+          "time": "0:09",
+          "title": "Playing it again"
+        },
+        {
+          "time": "0:20",
+          "title": "The answer"
+        },
+        {
+          "time": "0:34",
+          "title": "Try it"
+        }
+      ]
+    },
+    {
+      "slug": "bass-walking-practice",
+      "topicSlug": "bass-walking-practice",
+      "format": "short",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 2,
+      "primaryKeyword": "walking bass practice track",
+      "secondaryKeywords": [
+        "walking bass line practice",
+        "bass play along jazz",
+        "practice walking bass with drums"
+      ],
+      "titles": {
+        "searchExact": "Walking Bass Practice Track That Reacts To You",
+        "browseCtr": [
+          "Mute The Bass. Take The Chair.",
+          "Walking A Line Against A Real Drummer",
+          "Bassists: This One's For You"
+        ]
+      },
+      "description": {
+        "hook": "Mute the bass, take the chair, and walk a line against a drummer who's actually listening.",
+        "body": "Most play-alongs give bassists a bad deal: either the recorded bass is in the way, or you mute it and lose the interaction along with it.\n\nHere the bass drops out and everything else stays live. The drums are still tracking your onset density and where your phrases land, so a walking line that pushes gets met, and one that sits back gets space.\n\nBlues in F, 150. Free in guest mode.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Muting the bass"
+          },
+          {
+            "time": "0:08",
+            "label": "Walking against Philly Joe"
+          },
+          {
+            "time": "0:24",
+            "label": "Pushing and being met"
+          },
+          {
+            "time": "0:36",
+            "label": "Try it"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try it free",
+            "url": "https://jamalong.vercel.app/"
+          }
+        ],
+        "hashtags": [
+          "#walkingbass",
+          "#jazzbass",
+          "#uprightbass",
+          "#bassplayalong",
+          "#jazzshorts",
+          "#jamalot"
+        ],
+        "full": "Mute the bass, take the chair, and walk a line against a drummer who's actually listening.\n\nMost play-alongs give bassists a bad deal: either the recorded bass is in the way, or you mute it and lose the interaction along with it.\n\nHere the bass drops out and everything else stays live. The drums are still tracking your onset density and where your phrases land, so a walking line that pushes gets met, and one that sits back gets space.\n\nBlues in F, 150. Free in guest mode: https://jamalong.vercel.app/\n\n#walkingbass #jazzbass #uprightbass #bassplayalong #jazzshorts #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:42",
+        "beats": [
+          {
+            "t": "0:00-0:08",
+            "title": "Mute the bass",
+            "action": "Screen record: bass channel muted in one tap. Chart on screen.",
+            "onScreen": "BASS: OFF",
+            "vo": "One tap. The chair's yours."
+          },
+          {
+            "t": "0:08-0:24",
+            "title": "Walk it",
+            "action": "Walking line over Blues in F at 150, Philly Joe on brushes.",
+            "onScreen": "BLUES IN F · 150",
+            "vo": "Blues in F, one fifty. Just me and the drums, and he's listening."
+          },
+          {
+            "t": "0:24-0:36",
+            "title": "Push",
+            "action": "Line pushes slightly ahead and gets busier; drums respond with more activity.",
+            "onScreen": "PUSH → HE MEETS IT",
+            "vo": "I lean forward and get busier — and he comes up to meet it."
+          },
+          {
+            "t": "0:36-0:42",
+            "title": "CTA",
+            "action": "URL card.",
+            "onScreen": "FREE IN GUEST MODE",
+            "vo": "Free in guest mode."
+          }
+        ]
+      },
+      "script": "One tap and the bass is out. The chair's yours.\n\nBlues in F, one fifty, Philly Joe on brushes. Just me and the drums.\n\n[walks a chorus]\n\nHere's the thing that's usually missing. On a normal play-along, muting the bass gets you the chair but it also gets you a drummer on tape who doesn't know you exist. He's playing the same thing whether you walk quarter notes or stop entirely.\n\nWatch what happens if I lean forward and get busier.\n\n[line pushes, gets denser — drums respond with more activity]\n\nHe came up to meet it. That's onset density being tracked — how much I'm playing, and where my phrases are landing.\n\nFree in guest mode.",
+      "cta": "Mute the bass and take the chair — free in guest mode at jamalong.vercel.app.",
+      "tags": [
+        "walking bass",
+        "jazz bass",
+        "upright bass",
+        "bass practice",
+        "play along",
+        "jazz shorts",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Muting the bass"
+        },
+        {
+          "time": "0:08",
+          "title": "Walking against Philly Joe"
+        },
+        {
+          "time": "0:24",
+          "title": "Pushing and being met"
+        },
+        {
+          "time": "0:36",
+          "title": "Try it"
+        }
+      ]
+    },
+    {
+      "slug": "free-jazz-play-along-browser",
+      "topicSlug": "free-jazz-play-along-browser",
+      "format": "short",
+      "intent": "utility",
+      "feature": "lightweight",
+      "priority": 1,
+      "primaryKeyword": "free jazz play along online",
+      "secondaryKeywords": [
+        "free jazz backing tracks",
+        "jazz play along no signup",
+        "browser jazz play along"
+      ],
+      "titles": {
+        "searchExact": "Free Jazz Play Along Online — 3 Tunes, No Signup",
+        "browseCtr": [
+          "No Signup. No Install. Just Play.",
+          "3 Free Standards In Your Browser",
+          "From Link To Playing In 10 Seconds"
+        ]
+      },
+      "description": {
+        "hook": "Open a link, pick a tune, play. No account, no download, no 100GB library.",
+        "body": "Three standards are free in guest mode with no signup at all: Blues in F, Oleo and Mr. P.C. Open the page and you're playing.\n\nThe whole thing runs in the browser and stays under 500MB on device — which is the difference between practising on whatever machine you're near and only practising at the desk where you installed something.\n\nEverything else works in guest mode too: transposition, tempo, drummer choice, and the listening band.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Open the link"
+          },
+          {
+            "time": "0:07",
+            "label": "Pick a tune"
+          },
+          {
+            "time": "0:16",
+            "label": "Playing"
+          },
+          {
+            "time": "0:30",
+            "label": "What's included free"
+          }
+        ],
+        "links": [
+          {
+            "label": "Start playing",
+            "url": "https://jamalong.vercel.app/"
+          }
+        ],
+        "hashtags": [
+          "#freejazz",
+          "#playalong",
+          "#jazzpractice",
+          "#backingtrack",
+          "#jazzshorts",
+          "#jamalot"
+        ],
+        "full": "Open a link, pick a tune, play. No account, no download, no 100GB library.\n\nThree standards are free in guest mode with no signup at all: Blues in F, Oleo and Mr. P.C. Open the page and you're playing.\n\nThe whole thing runs in the browser and stays under 500MB on device — which is the difference between practising on whatever machine you're near and only practising at the desk where you installed something.\n\nEverything else works in guest mode too: transposition, tempo, drummer choice, and the listening band.\n\nStart playing: https://jamalong.vercel.app/\n\n#freejazz #playalong #jazzpractice #backingtrack #jazzshorts #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:36",
+        "beats": [
+          {
+            "t": "0:00-0:07",
+            "title": "Open it",
+            "action": "Screen record: typing the URL, page loads. Timer counting in the corner.",
+            "onScreen": "NO SIGNUP",
+            "vo": "No account. No installer. Just the page."
+          },
+          {
+            "t": "0:07-0:16",
+            "title": "Pick a tune",
+            "action": "Three tune cards: Blues in F, Oleo, Mr. P.C. Tap one.",
+            "onScreen": "3 FREE STANDARDS",
+            "vo": "Blues in F, Oleo, Mr. P.C. Pick one."
+          },
+          {
+            "t": "0:16-0:30",
+            "title": "Play",
+            "action": "Counting in and playing, timer stops at ~10s from load.",
+            "onScreen": "10 SECONDS",
+            "vo": "Ten seconds from a link to actually playing."
+          },
+          {
+            "t": "0:30-0:36",
+            "title": "What's free",
+            "action": "Card listing transposition, tempo, drummers, listening band.",
+            "onScreen": "ALL OF IT, FREE",
+            "vo": "Transposition, tempo, drummers, the listening band. All of it."
+          }
+        ]
+      },
+      "script": "No account. No installer. No hundred-gigabyte library to download first. Just the page.\n\n[page loads]\n\nThree standards free in guest mode — Blues in F, Oleo, Mr. P.C. Pick one.\n\n[selects, counts in, plays]\n\nThat's about ten seconds from opening a link to actually playing.\n\nAnd this isn't a crippled demo. Transposition works. Tempo works. You can pick your drummer. The listening band is on — the mic's tracking your dynamics and your phrasing the same as it would with an account.\n\nThe whole thing stays under five hundred megabytes on device, which sounds like a technical detail and isn't. It's the difference between practising wherever you happen to be and only practising at the one desk where you installed something.\n\nLink's below.",
+      "cta": "Three free standards, no signup, in your browser — jamalong.vercel.app.",
+      "tags": [
+        "free jazz play along",
+        "jazz backing track",
+        "no signup",
+        "browser app",
+        "jazz practice",
+        "jazz shorts",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Open the link"
+        },
+        {
+          "time": "0:07",
+          "title": "Pick a tune"
+        },
+        {
+          "time": "0:16",
+          "title": "Playing"
+        },
+        {
+          "time": "0:30",
+          "title": "What's included free"
+        }
+      ]
     }
   ]
 }
