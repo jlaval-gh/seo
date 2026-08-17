@@ -26,7 +26,8 @@ export default function ThumbnailsPage() {
         <h1 className="text-3xl font-bold tracking-tight text-slate-100">Thumbnail studio</h1>
         <p className="mt-2 max-w-3xl text-sm leading-6 text-slate-400">
           {thumbs.prompts.length} prompts across {thumbs.templates.length} templates. Refine a prompt and
-          re-generate against the Nano Banana endpoint, or export the prompt text for use elsewhere.
+          re-generate against the Nano Banana endpoint, or copy the self-contained Gemini prompt from any
+          topic (below the prompt editor) to generate it for free in the Gemini app instead.
         </p>
       </section>
 
@@ -99,6 +100,7 @@ export default function ThumbnailsPage() {
         templates={thumbs.templates}
         titleBySlug={titleBySlug}
         liveMode={hasApiKey()}
+        designSystem={thumbs.designSystem}
       />
     </div>
   );

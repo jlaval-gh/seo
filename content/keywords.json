@@ -1686,7 +1686,7 @@
       "url": "https://www.jjazzlab.org/en/",
       "positioning": "Free and open-source backing-track generator that automatically creates accompaniment for any song, explicitly marketed as a lightweight alternative to Band-in-a-Box and consistently recommended as the leading free option on alternatives aggregators. Desktop (Java) across Windows, Mac and Linux, aimed at hobbyists unwilling to pay premium prices.",
       "weaknesses": [
-        "MIDI-based, so it inherits the same robotic-sound criticism levelled at iReal Pro",
+        "MIDI-based, so it inherits the same robotic, doesn't-swing criticism levelled at iReal Pro",
         "Desktop install required — lightweight relative to Band-in-a-Box's 170GB, but still not zero-friction",
         "Dated, developer-oriented interface with a meaningful setup burden (soundfonts, plugins)",
         "No interactivity or microphone input",

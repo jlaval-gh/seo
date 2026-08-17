@@ -128,14 +128,19 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
   const h = portrait ? 1280 : 720;
   const mid = w / 2;
 
-  const palette = params.palette?.length ? params.palette : [];
-  const cold = palette[0] ?? '#5c6b80';
-  const coldDeep = '#2b323d';
-  const warm = palette[1] ?? '#f59027';
-  const warmDeep = '#8c3d0d';
-  // The badge is fixed brand amber rather than a palette slot: prompt palettes
-  // are not ordered consistently, and a dark badge defeats its purpose.
-  const badgeColor = '#ffd08a';
+  // Defaults mirror the live app's actual CSS custom properties
+  // (--bg #14161a, --accent #3b82f6) rather than an invented scheme, so the
+  // mock layout reads as the same brand even before a real image is rendered.
+  // Palette arrays run cold-to-warm with an occasional white/black accent at
+  // the ends, so ignore those and take the first/last of what remains.
+  const palette = (params.palette ?? []).filter((c) => !/^#(fff|000|111214)/i.test(c));
+  const cold = palette[0] ?? '#22262d';
+  const coldDeep = '#14161a';
+  const warm = palette[palette.length - 1] ?? '#3b82f6';
+  const warmDeep = '#1d4ed8';
+  // The badge is a fixed brand pastel rather than a palette slot: prompt
+  // palettes are not ordered consistently, and a dark badge defeats its purpose.
+  const badgeColor = '#93c5fd';
 
   // Deterministic pseudo-random from the seed drives the figure placement so a
   // given prompt always renders identically.
@@ -158,10 +163,11 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
     gridLines.push(`<line x1="0" y1="${y}" x2="${mid}" y2="${y}" stroke="#8fa3bf" stroke-opacity="0.18" stroke-width="2"/>`);
   }
 
-  // Left: rigid metronome. Right: three stylized players with warm rim light.
-  // Skin tones vary deliberately, matching the channel's casting policy.
+  // Left: rigid metronome. Right: three stylized players in the brand's
+  // electric-blue rim light. Skin tones vary deliberately, matching the
+  // channel's casting policy.
   const skinTones = ['#8d5524', '#c68642', '#f1c27d'];
-  const shirtTones = ['#b9541b', '#e0a458', '#8a3d12'];
+  const shirtTones = ['#1d4ed8', '#3b82f6', '#1e3a8a'];
   const figures: string[] = [];
   for (let i = 0; i < 3; i += 1) {
     const cx = mid + (w - mid) * (0.22 + i * 0.28) + (rand() - 0.5) * 10;
@@ -178,8 +184,8 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
                  L ${(cx - shoulderW * 0.78).toFixed(1)} ${(figureBaseY - torsoH).toFixed(1)}
                  Q ${cx.toFixed(1)} ${(figureBaseY - torsoH - 16 * scale).toFixed(1)} ${(cx + shoulderW * 0.78).toFixed(1)} ${(figureBaseY - torsoH).toFixed(1)}
                  L ${(cx + shoulderW).toFixed(1)} ${figureBaseY.toFixed(1)} Z"
-              fill="${shirtTones[i]}" stroke="#3a1a08" stroke-width="${(2.5 * scale).toFixed(1)}"/>
-        <circle cx="${cx.toFixed(1)}" cy="${headY.toFixed(1)}" r="${headR.toFixed(1)}" fill="${skinTones[i]}" stroke="#3a1a08" stroke-width="${(2.5 * scale).toFixed(1)}"/>
+              fill="${shirtTones[i]}" stroke="#14161a" stroke-width="${(2.5 * scale).toFixed(1)}"/>
+        <circle cx="${cx.toFixed(1)}" cy="${headY.toFixed(1)}" r="${headR.toFixed(1)}" fill="${skinTones[i]}" stroke="#14161a" stroke-width="${(2.5 * scale).toFixed(1)}"/>
         <path d="M ${(cx - shoulderW * 0.7).toFixed(1)} ${(figureBaseY - torsoH * 0.72).toFixed(1)}
                  q ${(shoulderW * 0.7).toFixed(1)} ${(30 * scale).toFixed(1)} ${(shoulderW * 1.4).toFixed(1)} 0"
               fill="none" stroke="${skinTones[i]}" stroke-width="${(11 * scale).toFixed(1)}" stroke-linecap="round"/>

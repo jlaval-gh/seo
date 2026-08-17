@@ -1,8 +1,9 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import type { ThumbnailPrompt, ThumbnailTemplate } from '@/lib/types';
+import type { ThumbnailPrompt, ThumbnailsFile, ThumbnailTemplate } from '@/lib/types';
 import { CopyButton } from '@/components/CopyButton';
+import { buildGeminiPrompt } from '@/lib/gemini-prompt';
 
 interface GenState {
   status: 'idle' | 'running' | 'done' | 'error';
@@ -19,11 +20,13 @@ export function ThumbnailStudio({
   templates,
   titleBySlug,
   liveMode,
+  designSystem,
 }: {
   prompts: ThumbnailPrompt[];
   templates: ThumbnailTemplate[];
   titleBySlug: Record<string, string>;
   liveMode: boolean;
+  designSystem: ThumbnailsFile['designSystem'];
 }) {
   const [selectedSlug, setSelectedSlug] = useState(prompts[0]?.topicSlug ?? '');
   const [query, setQuery] = useState('');
@@ -339,6 +342,23 @@ export function ThumbnailStudio({
               <CopyButton text={current.negativePrompt} label="Copy negative" />
               <CopyButton text={JSON.stringify(current, null, 2)} label="Copy JSON" />
             </div>
+          </div>
+
+          {/* ---------------------------------------------- Gemini alternative */}
+          <div className="card space-y-3 border-cold-500/30 bg-cold-600/10">
+            <div>
+              <div className="label mb-0">Generate with Gemini instead (no API cost)</div>
+              <p className="mt-1 text-xs leading-5 text-slate-400">
+                Copies one self-contained prompt — brand style guide, this scene, exact caption/badge text,
+                palette and negative prompt all folded together — so you can paste it straight into the Gemini
+                web app or mobile app under your own subscription instead of spending Nano Banana API credits.
+              </p>
+            </div>
+            <CopyButton
+              text={buildGeminiPrompt(current, designSystem)}
+              label="Copy self-contained Gemini prompt"
+              className="btn-primary"
+            />
           </div>
 
           {/* --------------------------------------------------------- meta */}
