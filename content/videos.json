@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-17T07:37:59.477Z",
+  "generatedAt": "2026-08-17T07:42:07.616Z",
   "videos": [
     {
       "slug": "backing-track-that-listens",
@@ -1224,6 +1224,943 @@
         {
           "time": "6:20",
           "title": "Full chorus, no talking"
+        }
+      ]
+    },
+    {
+      "slug": "solo-over-2-5-1",
+      "topicSlug": "solo-over-2-5-1",
+      "format": "long",
+      "intent": "education",
+      "feature": "education",
+      "priority": 1,
+      "primaryKeyword": "how to solo over 2 5 1",
+      "secondaryKeywords": [
+        "ii V I soloing",
+        "guide tones jazz",
+        "jazz improvisation lesson",
+        "2 5 1 practice track",
+        "stop running patterns jazz",
+        "bebop line construction"
+      ],
+      "titles": {
+        "searchExact": "How To Solo Over A 2-5-1 Without Running Patterns",
+        "browseCtr": [
+          "Your 2-5-1 Licks All Sound The Same. Here's Why.",
+          "Stop Practicing 2-5-1s Like Scales",
+          "Two Notes Fix Your 2-5-1 Playing"
+        ]
+      },
+      "description": {
+        "hook": "If every ii-V-I you play comes out sounding like the same exercise, the problem isn't your vocabulary — it's that you're playing chords in a row instead of one line through three of them.",
+        "body": "This lesson is about building a line across a ii-V-I instead of stacking three separate ideas end to end. We work in C: Dm7, G7, Cmaj7. The whole thing rests on two notes per chord — the third and the seventh. On Dm7 that's F and C. On G7 it's B and F. On Cmaj7 it's E and B. Notice what happens between the ii and the V: the F stays put and the C drops a half step to B. Two chords, one voice moving. That's the skeleton, and everything else is decoration hung on it.\n\nWe go through five stages: hold the guide tones as whole notes, connect them with a scale step, add one chromatic approach note, displace the resolution to land on the and of four, and finally take the line through all twelve keys. At each stage the Jam-a-Lot band is playing behind you with two-hand piano comping and real voice-leading connectors, so you can hear your line against a piano that's moving the same voices you are.\n\nThe practical advantage over a static loop: turn the listening band up and it responds to what you're doing. Play sparse and it gives you room; leave a two-bar gap at the end of a chorus and you get an answer instead of a metronome. Because the chart is editable text you can build a ii-V-I loop in any key, stretch each chord to two bars while you're learning, then tighten it back to one.\n\nThe drill at the end is the one that actually moves the needle: resolve to the third of the one chord, not the root, on every single pass.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why your 2-5-1s all sound the same"
+          },
+          {
+            "time": "0:50",
+            "label": "Guide tones: the third and the seventh"
+          },
+          {
+            "time": "1:45",
+            "label": "Dm7 to G7 — the half step that does the work"
+          },
+          {
+            "time": "2:40",
+            "label": "Stage 1 & 2 — whole notes, then step connection"
+          },
+          {
+            "time": "3:35",
+            "label": "Stage 3 — one chromatic approach note"
+          },
+          {
+            "time": "4:30",
+            "label": "Stage 4 — displace the resolution"
+          },
+          {
+            "time": "5:20",
+            "label": "Stage 5 — around the keys"
+          },
+          {
+            "time": "6:10",
+            "label": "Build the loop and set the listening band"
+          },
+          {
+            "time": "6:45",
+            "label": "The one-week assignment"
+          }
+        ],
+        "links": [
+          {
+            "label": "Build a 2-5-1 loop free",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzimprovisation",
+          "#jazzlesson",
+          "#guidetones",
+          "#jazzpractice",
+          "#playalong",
+          "#jamalot"
+        ],
+        "full": "If every ii-V-I you play comes out sounding like the same exercise, the problem isn't your vocabulary — it's that you're playing chords in a row instead of one line through three of them.\n\nThis lesson is about building a line across a ii-V-I instead of stacking three separate ideas end to end. We work in C: Dm7, G7, Cmaj7. The whole thing rests on two notes per chord — the third and the seventh. On Dm7 that's F and C. On G7 it's B and F. On Cmaj7 it's E and B. Notice what happens between the ii and the V: the F stays put and the C drops a half step to B. Two chords, one voice moving. That's the skeleton, and everything else is decoration hung on it.\n\nWe go through five stages: hold the guide tones as whole notes, connect them with a scale step, add one chromatic approach note, displace the resolution to land on the and of four, and finally take the line through all twelve keys. At each stage the Jam-a-Lot band is playing behind you with two-hand piano comping and real voice-leading connectors, so you can hear your line against a piano that's moving the same voices you are.\n\nThe practical advantage over a static loop: turn the listening band up and it responds to what you're doing. Play sparse and it gives you room; leave a two-bar gap at the end of a chorus and you get an answer instead of a metronome. Because the chart is editable text you can build a ii-V-I loop in any key, stretch each chord to two bars while you're learning, then tighten it back to one.\n\nThe drill at the end is the one that actually moves the needle: resolve to the third of the one chord, not the root, on every single pass.\n\nCHAPTERS\n0:00 Why your 2-5-1s all sound the same\n0:50 Guide tones: the third and the seventh\n1:45 Dm7 to G7 — the half step that does the work\n2:40 Stage 1 & 2 — whole notes, then step connection\n3:35 Stage 3 — one chromatic approach note\n4:30 Stage 4 — displace the resolution\n5:20 Stage 5 — around the keys\n6:10 Build the loop and set the listening band\n6:45 The one-week assignment\n\nLINKS\nBuild a 2-5-1 loop free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazzimprovisation #jazzlesson #guidetones #jazzpractice #playalong #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:00",
+        "beats": [
+          {
+            "t": "0:00-0:50",
+            "title": "The pattern trap",
+            "action": "Player rips a textbook bebop ii-V-I lick three times in a row, faster each time, then stops and looks at the camera.",
+            "onScreen": "Same lick. Different key. Still the same lick.",
+            "vo": "That's a pattern. It's fine. It's also the only thing some of us play, and you can hear it a mile off."
+          },
+          {
+            "t": "0:50-1:45",
+            "title": "Guide tones",
+            "action": "Notation on screen: Dm7 with F and C circled, G7 with B and F circled, Cmaj7 with E and B circled. Piano plays only those notes.",
+            "onScreen": "Dm7: F–C · G7: B–F · Cmaj7: E–B",
+            "vo": "Two notes per chord. The third and the seventh. That's the sound of the progression — everything else is trim."
+          },
+          {
+            "t": "1:45-2:40",
+            "title": "The half step",
+            "action": "Animate the voice motion: F holds, C moves down to B. Slow playback of the piano's voice-leading connector doing exactly that.",
+            "onScreen": "C → B. That's the whole move.",
+            "vo": "Going from the two to the five, the F just sits there and the C drops a half step. One voice moves. The piano is doing that behind you right now."
+          },
+          {
+            "t": "2:40-3:35",
+            "title": "Stages 1 and 2",
+            "action": "Play the guide tones as whole notes over the loop. Then connect them with one scale step each. Chart looping Dm7 G7 Cmaj7 on screen.",
+            "onScreen": "Whole notes → add one step",
+            "vo": "Stage one, whole notes only. Boring on purpose. Stage two, one scale step to get from each guide tone to the next."
+          },
+          {
+            "t": "3:35-4:30",
+            "title": "Stage 3 — chromatic approach",
+            "action": "Same line with a single chromatic note approaching the B from below (Bb-B) and the E from above (F-E). Notation highlights the added note.",
+            "onScreen": "One chromatic note. Not four.",
+            "vo": "Now one chromatic approach per chord. One. The bebop sound is mostly this — target notes with a leaning tone in front of them."
+          },
+          {
+            "t": "4:30-5:20",
+            "title": "Stage 4 — displacement",
+            "action": "Play the same content but land the resolution on the and of four of the G7 bar instead of the downbeat. Grid overlay showing the shifted landing.",
+            "onScreen": "Land early. Land late. Never on 1.",
+            "vo": "Same notes, different landing. Resolve on the and of four and suddenly it stops sounding like an exercise."
+          },
+          {
+            "t": "5:20-6:10",
+            "title": "Stage 5 — twelve keys",
+            "action": "Edit the text chart to cycle ii-V-I down in whole steps or around the cycle. Play through several keys at 100 BPM.",
+            "onScreen": "Type it once. Cycle it.",
+            "vo": "Type the cycle into the chart and let it move for you. Slow tempo, and the rule is you don't get to think — if you have to think, it's too fast."
+          },
+          {
+            "t": "6:10-6:45",
+            "title": "Set the band up",
+            "action": "Show the loop builder, tempo, and the L0-L4 listening selector. Demonstrate a two-bar gap getting answered.",
+            "onScreen": "Listening band on L3",
+            "vo": "Put the listening band on three. Leave a gap at the end of a pass and it answers you, which stops the loop feeling like a treadmill."
+          },
+          {
+            "t": "6:45-7:00",
+            "title": "The assignment",
+            "action": "To camera, then app link.",
+            "onScreen": "Resolve to the 3rd. Every time.",
+            "vo": "One week: every pass resolves to the third of the one chord, never the root. That's it. Come back and tell me what changed."
+          }
+        ]
+      },
+      "script": "NARRATION BED — lesson, teacher voice, plays constantly.\n\n[0:00]\n(plays a stock bebop ii-V-I lick three times, transposed)\n\"That's a pattern. Nothing wrong with patterns — but if that's what comes out every time you see a two-five-one, everybody in the room can hear the exercise you learned it from.\"\n(beat)\n\"The problem isn't your vocabulary. It's that you're treating a two-five-one like three chords in a row instead of one line moving through them.\"\n\n[0:50]\n\"Two notes per chord. That's it. The third and the seventh.\"\n(plays them)\n\"D minor seven: F and C. G seven: B and F. C major seven: E and B. Play only those and you can already hear the progression. Everything else is trim.\"\n\n[1:45]\n\"Now watch the move between the two and the five. The F sits still. The C drops a half step to B. One voice moves and the chord changes.\"\n(plays it slowly)\n\"That half step is the whole progression. The piano behind me is doing exactly that — that's what the voice-leading connectors are for. Your line and the comping are moving the same voice.\"\n\n[2:40]\n\"Stage one: whole notes only, guide tones, over the loop. It's boring and it's supposed to be.\"\n(plays)\n\"Stage two: connect them with one scale step. Just get from F to B by way of something.\"\n(plays)\n\n[3:35]\n\"Stage three: one chromatic approach note per chord. One. Not four.\"\n(plays: B-flat into B, F into E)\n\"That's most of what bebop actually is — target notes with a leaning tone in front of them, placed so they land where the chord changes.\"\n\n[4:30]\n\"Stage four, and this is where it stops sounding like homework. Same notes. Move the landing. Resolve on the and of four instead of the downbeat.\"\n(plays both versions back to back)\n\"Identical pitches. One sounds like an etude, one sounds like playing.\"\n\n[5:20]\n\"Stage five: twelve keys. Type the cycle into the chart once and let it move for you. One hundred beats per minute, and the rule is you don't get to think. If you have to think about the next key, drop the tempo.\"\n(plays through several keys)\n\n[6:10]\n\"Two settings that matter. Stretch each chord to two bars while you're learning it, then tighten to one. And put the listening band on level three so that when you leave a gap at the end of a pass, you get an answer instead of a treadmill.\"\n(plays, leaves a gap, drums answer)\n\n[6:45]\n\"Assignment for the week: every single pass resolves to the third of the one chord. Never the root. jamalong.vercel.app to build the loop. Tell me in the comments what it did to your lines.\"",
+      "cta": "Build a ii-V-I loop at jamalong.vercel.app and spend one week resolving to the third of the I chord — never the root. Comment what changed in your lines.",
+      "tags": [
+        "how to solo over 2 5 1",
+        "ii V I",
+        "guide tones",
+        "jazz improvisation lesson",
+        "bebop lines",
+        "jazz theory practice",
+        "chromatic approach notes",
+        "jazz practice track",
+        "improvisation exercises",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why your 2-5-1s all sound the same"
+        },
+        {
+          "time": "0:50",
+          "title": "Guide tones: the third and the seventh"
+        },
+        {
+          "time": "1:45",
+          "title": "Dm7 to G7 — the half step that does the work"
+        },
+        {
+          "time": "2:40",
+          "title": "Stage 1 & 2 — whole notes, then step connection"
+        },
+        {
+          "time": "3:35",
+          "title": "Stage 3 — one chromatic approach note"
+        },
+        {
+          "time": "4:30",
+          "title": "Stage 4 — displace the resolution"
+        },
+        {
+          "time": "5:20",
+          "title": "Stage 5 — around the keys"
+        },
+        {
+          "time": "6:10",
+          "title": "Build the loop and set the listening band"
+        },
+        {
+          "time": "6:45",
+          "title": "The one-week assignment"
+        }
+      ]
+    },
+    {
+      "slug": "bossa-nova-clave-practice",
+      "topicSlug": "bossa-nova-clave-practice",
+      "format": "long",
+      "intent": "education",
+      "feature": "latin",
+      "priority": 2,
+      "primaryKeyword": "bossa nova clave practice",
+      "secondaryKeywords": [
+        "clave exercises",
+        "bossa nova rhythm practice",
+        "latin jazz time feel",
+        "2-3 clave 3-2 clave",
+        "bossa nova guitar rhythm",
+        "improve your time feel"
+      ],
+      "titles": {
+        "searchExact": "Bossa Nova Clave Practice That Actually Fixes Your Time",
+        "browseCtr": [
+          "Your Bossa Is Rushing. The Clave Knows.",
+          "The Rhythm Drill Latin Players Don't Skip",
+          "Play Bossa Without Sounding Like A Tourist"
+        ]
+      },
+      "description": {
+        "hook": "Swing players usually rush bossa, because there's no ride cymbal telling you where you are. The clave will tell you — if you learn to hear it as a pattern instead of background texture.",
+        "body": "This is a rhythm session, not a harmony session. Clave is a two-bar pattern, and the whole ensemble orients to it. Get on the wrong side of it and everything you play feels slightly out of place, even when every note is technically correct. Most players coming from swing have never practiced the difference between playing with the clave and playing at the same time as the clave.\n\nWe use Jam-a-Lot's Latin engine, which anchors the feel to a real clave rather than pasting percussion over a swing groove, with authentic bossa comping in the piano. The drills go in order: clap the pattern alone, clap it against the band, play long tones with entrances placed on specific clave strokes, play a melody that only starts on the second half of the pattern, then take the clave out entirely and see whether your internal time survived.\n\nThat last drill is the honest one. When the percussion drops away, most people speed up within four bars. The band is still there underneath, so you find out exactly where your time lives.\n\nWe run this over Blue Bossa, which is a 16-bar form in C minor with the middle section modulating to D-flat major — short enough that you can feel the two-bar clave cycle against the form without getting lost. Tempos from 110 up to 170. Turn the listening band up and the ensemble will follow your dynamics, so you can practice the feel at a whisper, which is where time problems become obvious.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why swing players rush bossa"
+          },
+          {
+            "time": "0:45",
+            "label": "Clave as a two-bar pattern, not texture"
+          },
+          {
+            "time": "1:35",
+            "label": "Drill 1 — clap it alone, then against the band"
+          },
+          {
+            "time": "2:30",
+            "label": "Drill 2 — entrances on specific strokes"
+          },
+          {
+            "time": "3:25",
+            "label": "Drill 3 — start only on the second bar"
+          },
+          {
+            "time": "4:20",
+            "label": "Drill 4 — mute the percussion, keep the time"
+          },
+          {
+            "time": "5:15",
+            "label": "Running it over Blue Bossa"
+          },
+          {
+            "time": "6:05",
+            "label": "Playing it at a whisper"
+          },
+          {
+            "time": "6:40",
+            "label": "Your week of clave homework"
+          }
+        ],
+        "links": [
+          {
+            "label": "Practice with a real clave feel",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#bossanova",
+          "#clave",
+          "#latinjazz",
+          "#timefeel",
+          "#jazzpractice",
+          "#jamalot"
+        ],
+        "full": "Swing players usually rush bossa, because there's no ride cymbal telling you where you are. The clave will tell you — if you learn to hear it as a pattern instead of background texture.\n\nThis is a rhythm session, not a harmony session. Clave is a two-bar pattern, and the whole ensemble orients to it. Get on the wrong side of it and everything you play feels slightly out of place, even when every note is technically correct. Most players coming from swing have never practiced the difference between playing with the clave and playing at the same time as the clave.\n\nWe use Jam-a-Lot's Latin engine, which anchors the feel to a real clave rather than pasting percussion over a swing groove, with authentic bossa comping in the piano. The drills go in order: clap the pattern alone, clap it against the band, play long tones with entrances placed on specific clave strokes, play a melody that only starts on the second half of the pattern, then take the clave out entirely and see whether your internal time survived.\n\nThat last drill is the honest one. When the percussion drops away, most people speed up within four bars. The band is still there underneath, so you find out exactly where your time lives.\n\nWe run this over Blue Bossa, which is a 16-bar form in C minor with the middle section modulating to D-flat major — short enough that you can feel the two-bar clave cycle against the form without getting lost. Tempos from 110 up to 170. Turn the listening band up and the ensemble will follow your dynamics, so you can practice the feel at a whisper, which is where time problems become obvious.\n\nCHAPTERS\n0:00 Why swing players rush bossa\n0:45 Clave as a two-bar pattern, not texture\n1:35 Drill 1 — clap it alone, then against the band\n2:30 Drill 2 — entrances on specific strokes\n3:25 Drill 3 — start only on the second bar\n4:20 Drill 4 — mute the percussion, keep the time\n5:15 Running it over Blue Bossa\n6:05 Playing it at a whisper\n6:40 Your week of clave homework\n\nLINKS\nPractice with a real clave feel: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#bossanova #clave #latinjazz #timefeel #jazzpractice #jamalot"
+      },
+      "outline": {
+        "durationTarget": "6:55",
+        "beats": [
+          {
+            "t": "0:00-0:45",
+            "title": "The rush",
+            "action": "Player plays eight bars of a bossa melody against the track while a tempo drift readout climbs on screen. He winces.",
+            "onScreen": "Eight bars. Already ahead.",
+            "vo": "Eight bars in and I'm ahead of the band. Swing players do this constantly in bossa, because there's no ride cymbal holding your hand."
+          },
+          {
+            "t": "0:45-1:35",
+            "title": "Clave is a pattern",
+            "action": "Clave visualised as strokes on a two-bar grid, playing in isolation, then with the band entering around it.",
+            "onScreen": "Two bars. One cycle.",
+            "vo": "Clave is two bars long, and everybody in the band orients to it. It isn't background texture. It's the ruler."
+          },
+          {
+            "t": "1:35-2:30",
+            "title": "Drill 1 — clap it",
+            "action": "Player claps the pattern alone, then claps along with the band, then claps only the second bar while the band plays.",
+            "onScreen": "Clap it before you play it",
+            "vo": "Clap it on its own until it's boring. Then clap it against the band. If you can't clap it, you can't phrase against it."
+          },
+          {
+            "t": "2:30-3:25",
+            "title": "Drill 2 — placed entrances",
+            "action": "Long tones entering on specific strokes of the pattern, each entrance highlighted on the grid overlay.",
+            "onScreen": "One note. Placed on purpose.",
+            "vo": "One long note per two-bar cycle, and you choose exactly which stroke it lands on. Nothing else. This is the drill people skip."
+          },
+          {
+            "t": "3:25-4:20",
+            "title": "Drill 3 — second bar only",
+            "action": "Play a short melodic idea that always begins in bar two of the clave cycle. Show the cycle counter.",
+            "onScreen": "Start in bar 2. Every time.",
+            "vo": "Now every phrase starts in the second bar of the cycle. It'll feel wrong for about ten minutes and then it'll feel like the tune."
+          },
+          {
+            "t": "4:20-5:15",
+            "title": "Drill 4 — kill the clave",
+            "action": "Mute the percussion in the mix, band keeps playing. Player continues. Bring the clave back and reveal whether he drifted.",
+            "onScreen": "Clave off. Where are you now?",
+            "vo": "Take the clave out. Keep playing. Four bars later I bring it back, and either you're still sitting on it or you're not. No opinions, just evidence."
+          },
+          {
+            "t": "5:15-6:05",
+            "title": "Over Blue Bossa",
+            "action": "Full application over Blue Bossa at 140, chart on screen with the two-bar clave cycle marked against the 16-bar form.",
+            "onScreen": "Blue Bossa · 16 bars · Cm → Db",
+            "vo": "Sixteen bars, C minor, middle section up to D-flat major. Short form, so you can feel the clave cycle turning against it."
+          },
+          {
+            "t": "6:05-6:40",
+            "title": "At a whisper",
+            "action": "Turn the listening band up so the ensemble follows the dynamics down. Player plays extremely quietly and the time problems become audible.",
+            "onScreen": "Quiet exposes everything",
+            "vo": "Last one. Play it at a whisper and let the band come down with you. Loud covers bad time. Quiet does not."
+          },
+          {
+            "t": "6:40-6:55",
+            "title": "Homework and CTA",
+            "action": "To camera, app link on screen.",
+            "onScreen": "jamalong.vercel.app",
+            "vo": "Ten minutes a day of drill four. That's the whole prescription."
+          }
+        ]
+      },
+      "script": "NARRATION BED — rhythm-focused lesson.\n\n[0:00]\n(plays eight bars of bossa melody, drifting ahead)\n\"Hear that? I'm ahead. Eight bars in. And I've been playing thirty years.\"\n(beat)\n\"Swing players do this in bossa constantly, because there's no ride cymbal holding your hand. In swing the cymbal tells you where you are on every beat. In bossa nobody's telling you anything — you're supposed to know.\"\n\n[0:45]\n\"Here's the thing to get in your head: clave is two bars long. One cycle, two bars, and the entire band orients to it. It is not background percussion. It's the ruler everybody's measuring against, and if you're on the wrong side of it, every note you play is technically correct and rhythmically homeless.\"\n\n[1:35]\n\"Drill one. Clap it alone until it's boring.\"\n(claps)\n\"Now clap it against the band.\"\n(claps with track)\n\"If you can't clap it, you cannot phrase against it. That's not a moral judgment, it's just true.\"\n\n[2:30]\n\"Drill two. One long note per cycle, and you decide in advance which stroke it lands on. That's the whole exercise. One note, on purpose.\"\n(plays)\n\"This is the drill everybody skips because it's not fun, and it's the one that fixes the problem.\"\n\n[3:25]\n\"Drill three. Every phrase you play has to begin in the second bar of the cycle. Not the first.\"\n(plays)\n\"That'll feel wrong for about ten minutes. Then it'll start feeling like the tune, and that's the moment you actually hear the clave instead of hearing around it.\"\n\n[4:20]\n\"Drill four is the honest one. I'm going to mute the percussion. Band keeps playing, no clave.\"\n(plays four bars)\n\"And back in.\"\n(clave returns)\n\"Either I'm still sitting on it or I'm not. No opinions. Most people speed up inside four bars, and that's fine — now you know where your time actually lives.\"\n\n[5:15]\n\"Let's put it on a tune. Blue Bossa — sixteen bars, C minor, and the middle section goes up to D-flat major. Short form, so you can feel the two-bar clave cycle turning against it. One-forty.\"\n(plays a chorus)\n\n[6:05]\n\"Last thing. Turn the listening band up and play this at a whisper. The band comes down with you — that's the dynamics tracking. And quiet is where bad time shows up, because you can't hide behind volume.\"\n(plays very softly)\n\n[6:40]\n\"Ten minutes a day of drill four. That's the whole prescription. jamalong.vercel.app.\"",
+      "cta": "Mute the percussion, play four bars, and bring the clave back in — see whether you're still on it. Free at jamalong.vercel.app. Comment how many bars you lasted.",
+      "tags": [
+        "bossa nova clave practice",
+        "clave exercises",
+        "latin jazz rhythm",
+        "time feel practice",
+        "bossa nova backing track",
+        "blue bossa",
+        "jazz rhythm drills",
+        "improve your time",
+        "latin percussion practice",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why swing players rush bossa"
+        },
+        {
+          "time": "0:45",
+          "title": "Clave as a two-bar pattern, not texture"
+        },
+        {
+          "time": "1:35",
+          "title": "Drill 1 — clap it alone, then against the band"
+        },
+        {
+          "time": "2:30",
+          "title": "Drill 2 — entrances on specific strokes"
+        },
+        {
+          "time": "3:25",
+          "title": "Drill 3 — start only on the second bar"
+        },
+        {
+          "time": "4:20",
+          "title": "Drill 4 — mute the percussion, keep the time"
+        },
+        {
+          "time": "5:15",
+          "title": "Running it over Blue Bossa"
+        },
+        {
+          "time": "6:05",
+          "title": "Playing it at a whisper"
+        },
+        {
+          "time": "6:40",
+          "title": "Your week of clave homework"
+        }
+      ]
+    },
+    {
+      "slug": "call-and-response-fills",
+      "topicSlug": "call-and-response-fills",
+      "format": "short",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 1,
+      "primaryKeyword": "call and response jazz practice",
+      "secondaryKeywords": [
+        "leave space when soloing",
+        "jazz phrasing practice",
+        "drummer fills backing track",
+        "interactive play along",
+        "jazz call and response"
+      ],
+      "titles": {
+        "searchExact": "Call And Response Jazz Practice: Leave A Gap, Band Fills It",
+        "browseCtr": [
+          "I Stopped Playing. It Answered.",
+          "Leave A Hole. Watch What Happens.",
+          "Your Backing Track Would've Ignored That"
+        ]
+      },
+      "description": {
+        "hook": "I left two bars empty on purpose. The drums heard the gap and filled it — that's phrase-gap detection, not a timed loop.",
+        "body": "Jam-a-Lot's Real-Time Listening Band tracks where your phrases end. Stop playing and it puts something in the hole, sized to how long you left. It's the fastest way to learn to leave space, because the space stops being dead air.\n\nBlues in F is free in guest mode. Runs in your browser, nothing to install.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Leave a gap"
+          }
+        ],
+        "links": [
+          {
+            "label": "Free in your browser",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazz",
+          "#jazzpractice",
+          "#callandresponse",
+          "#playalong",
+          "#shorts",
+          "#jamalot"
+        ],
+        "full": "I left two bars empty on purpose. The drums heard the gap and filled it — that's phrase-gap detection, not a timed loop.\n\nJam-a-Lot's Real-Time Listening Band tracks where your phrases end. Stop playing and it puts something in the hole, sized to how long you left. It's the fastest way to learn to leave space, because the space stops being dead air.\n\nBlues in F is free in guest mode. Runs in your browser, nothing to install.\n\n0:00 Leave a gap\n\nPlay free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazz #jazzpractice #callandresponse #playalong #shorts #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:42",
+        "beats": [
+          {
+            "t": "0:00-0:06",
+            "title": "Hook",
+            "action": "Tight shot on the horn mid-phrase over Blues in F. Player cuts off abruptly. Hard silence for a beat, then the drums answer.",
+            "onScreen": "I stopped. It answered.",
+            "vo": "Watch what happens when I shut up."
+          },
+          {
+            "t": "0:06-0:16",
+            "title": "Short gap",
+            "action": "Play a one-bar phrase, leave one bar. Small fill lands. Counter overlay shows 1 BAR.",
+            "onScreen": "1 bar gap → 1 bar answer",
+            "vo": "One bar of space, one bar of answer."
+          },
+          {
+            "t": "0:16-0:28",
+            "title": "Long gap",
+            "action": "Play a two-bar phrase, leave a full four bars. Philly Joe takes the whole four with rimshot phrasing.",
+            "onScreen": "4 bars gap → he takes all 4",
+            "vo": "Give it four and he takes all four. It's sizing the answer to the hole."
+          },
+          {
+            "t": "0:28-0:36",
+            "title": "The contrast",
+            "action": "Same passage against a static play-along, which marches straight through the silence. Split screen.",
+            "onScreen": "Any other track: nothing.",
+            "vo": "Same gap, normal backing track. Nothing. It can't hear you."
+          },
+          {
+            "t": "0:36-0:42",
+            "title": "CTA",
+            "action": "App on a phone screen, guest mode, Blues in F card.",
+            "onScreen": "jamalong.vercel.app · free",
+            "vo": "Free in your browser. Go leave a gap."
+          }
+        ]
+      },
+      "script": "FULL SCRIPT — 42s vertical short.\n\n(0:00) \"Watch what happens when I shut up.\"\n(plays a phrase over Blues in F, cuts off — drums answer)\n\n(0:06) \"One bar of space —\"\n(plays one bar, leaves one bar, small fill lands)\n\"— one bar of answer.\"\n\n(0:16) \"Give it four —\"\n(plays two bars, leaves four; Philly Joe takes the whole four with rimshots)\n\"— and he takes all four. It's sizing the answer to the hole I left. That's phrase-gap detection, not a loop on a timer.\"\n\n(0:28) \"Here's the same gap on a normal backing track.\"\n(static track marches straight through the silence)\n\"Nothing. It literally cannot hear me.\"\n\n(0:36) \"Blues in F, free in your browser, no signup. Go leave a gap.\"",
+      "cta": "Open jamalong.vercel.app, play Blues in F, and leave a four-bar hole. Comment what the drummer did.",
+      "tags": [
+        "call and response jazz practice",
+        "jazz shorts",
+        "leave space soloing",
+        "interactive backing track",
+        "drum fills",
+        "blues in f",
+        "jazz practice",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Leave a gap"
+        }
+      ]
+    },
+    {
+      "slug": "piano-comping-voice-leading",
+      "topicSlug": "piano-comping-voice-leading",
+      "format": "long",
+      "intent": "education",
+      "feature": "piano",
+      "priority": 2,
+      "primaryKeyword": "jazz piano comping voice leading",
+      "secondaryKeywords": [
+        "two hand comping",
+        "rootless voicings",
+        "jazz piano voicings lesson",
+        "voice leading exercises",
+        "comping practice track",
+        "guide tone voicings"
+      ],
+      "titles": {
+        "searchExact": "Jazz Piano Comping With Real Voice Leading (Two Hands)",
+        "browseCtr": [
+          "Your Voicings Are Right. Your Motion Is Wrong.",
+          "Stop Jumping Between Chord Shapes",
+          "The Comping Detail Nobody Teaches First"
+        ]
+      },
+      "description": {
+        "hook": "Most people learn voicings as shapes and then jump between them. Voice leading is the opposite habit: you keep what you can, move what you must, usually by a half step.",
+        "body": "This lesson breaks down two-hand comping where the connectors between chords matter more than the chords themselves. We work through a ii-V-I in C — Dm7, G7, Cmaj7 — then over the full 12-bar blues in F, then over the first eight of Oleo, which is 32-bar AABA rhythm changes in Bb and moves fast enough that shape-jumping falls apart.\n\nThe core principle: identify the notes two adjacent chords share, hold them, and move the rest the shortest distance. On Dm7 to G7 the F is common to both and the C slides down to B. That single half step is what makes a progression sound connected rather than stacked. Do that consistently and your comping stops sounding like a chord chart being read out loud.\n\nJam-a-Lot's piano engine comps with two hands and voice-leading connectors, so you can use it as a reference instrument: mute your own playing, watch what the left and right hand are doing between chords, then play it yourself with the band underneath. The rhythm section is humanized rather than looped, so the comping rhythm changes chorus to chorus and you're not memorising one pattern.\n\nWe also cover density — when to drop to two-note shells, when the horn player needs you out of their register, and what happens when you turn the listening band on and it starts thinning the piano out as you get busier.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Shapes vs motion"
+          },
+          {
+            "time": "0:50",
+            "label": "Common tones: what to keep"
+          },
+          {
+            "time": "1:45",
+            "label": "Dm7 → G7 → Cmaj7 with connectors"
+          },
+          {
+            "time": "2:40",
+            "label": "Left hand / right hand division of labour"
+          },
+          {
+            "time": "3:35",
+            "label": "Voice leading through a blues in F"
+          },
+          {
+            "time": "4:30",
+            "label": "Rhythm changes: eight bars of Oleo"
+          },
+          {
+            "time": "5:25",
+            "label": "Density — when to play two notes"
+          },
+          {
+            "time": "6:15",
+            "label": "Comping for a soloist who's listening back"
+          },
+          {
+            "time": "6:50",
+            "label": "Practice order for the week"
+          }
+        ],
+        "links": [
+          {
+            "label": "Use the band as a reference",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzpiano",
+          "#comping",
+          "#voiceleading",
+          "#jazzlesson",
+          "#jazzpractice",
+          "#jamalot"
+        ],
+        "full": "Most people learn voicings as shapes and then jump between them. Voice leading is the opposite habit: you keep what you can, move what you must, usually by a half step.\n\nThis lesson breaks down two-hand comping where the connectors between chords matter more than the chords themselves. We work through a ii-V-I in C — Dm7, G7, Cmaj7 — then over the full 12-bar blues in F, then over the first eight of Oleo, which is 32-bar AABA rhythm changes in Bb and moves fast enough that shape-jumping falls apart.\n\nThe core principle: identify the notes two adjacent chords share, hold them, and move the rest the shortest distance. On Dm7 to G7 the F is common to both and the C slides down to B. That single half step is what makes a progression sound connected rather than stacked. Do that consistently and your comping stops sounding like a chord chart being read out loud.\n\nJam-a-Lot's piano engine comps with two hands and voice-leading connectors, so you can use it as a reference instrument: mute your own playing, watch what the left and right hand are doing between chords, then play it yourself with the band underneath. The rhythm section is humanized rather than looped, so the comping rhythm changes chorus to chorus and you're not memorising one pattern.\n\nWe also cover density — when to drop to two-note shells, when the horn player needs you out of their register, and what happens when you turn the listening band on and it starts thinning the piano out as you get busier.\n\nCHAPTERS\n0:00 Shapes vs motion\n0:50 Common tones: what to keep\n1:45 Dm7 → G7 → Cmaj7 with connectors\n2:40 Left hand / right hand division of labour\n3:35 Voice leading through a blues in F\n4:30 Rhythm changes: eight bars of Oleo\n5:25 Density — when to play two notes\n6:15 Comping for a soloist who's listening back\n6:50 Practice order for the week\n\nLINKS\nUse the band as a reference: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazzpiano #comping #voiceleading #jazzlesson #jazzpractice #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:05",
+        "beats": [
+          {
+            "t": "0:00-0:50",
+            "title": "The jump",
+            "action": "Overhead piano shot. Play a ii-V-I as three disconnected block shapes, hands leaping. Then play it with connectors, hands barely moving.",
+            "onScreen": "Same chords. Different hands.",
+            "vo": "Same three chords twice. First time my hands travel a foot. Second time they barely move. Only one of those sounds like music."
+          },
+          {
+            "t": "0:50-1:45",
+            "title": "Common tones",
+            "action": "Notation overlay for Dm7 and G7 with the shared F highlighted and the C-to-B motion animated.",
+            "onScreen": "Keep the F. Drop the C to B.",
+            "vo": "Look at what these two chords share. The F is in both. So you keep it. The C drops a half step to B and you've changed chord with one finger."
+          },
+          {
+            "t": "1:45-2:40",
+            "title": "The full ii-V-I",
+            "action": "Play Dm7 G7 Cmaj7 slowly with connectors, then in time with the band. Split view: hands and notation.",
+            "onScreen": "Dm7 → G7 → Cmaj7",
+            "vo": "Now into the one chord. The B is already sitting there from the G seven, so it stays, and the F resolves down to E. Two half steps, whole progression."
+          },
+          {
+            "t": "2:40-3:35",
+            "title": "Hand division",
+            "action": "Isolate left hand (root/seventh shells or rootless lower structure), then right hand (upper voices), then together over the band.",
+            "onScreen": "LH anchors · RH moves",
+            "vo": "The left hand anchors, the right hand does the moving. If both hands are jumping, nobody's holding the ground."
+          },
+          {
+            "t": "3:35-4:30",
+            "title": "Through a blues in F",
+            "action": "Full 12-bar blues in F with the piano voicings shown as they move. Highlight the F7 to Bb7 move and the turnaround.",
+            "onScreen": "Blues in F · 12 bars",
+            "vo": "Twelve bars in F. Watch the move to the four chord in bar five — that's a half step in the inner voice, not a whole new grip."
+          },
+          {
+            "t": "4:30-5:25",
+            "title": "Oleo, first eight",
+            "action": "Rhythm changes A section at 200 BPM, camera on the hands. Show that shape-jumping cannot survive the tempo.",
+            "onScreen": "Oleo · rhythm changes in Bb · 200",
+            "vo": "Rhythm changes in B-flat at two hundred. The chords go by two per bar. If you're jumping shapes here you will simply not make it."
+          },
+          {
+            "t": "5:25-6:15",
+            "title": "Density",
+            "action": "Play the same eight bars with full two-hand voicings, then with two-note shells. Meter shows the difference in busyness.",
+            "onScreen": "Two notes is a real choice",
+            "vo": "Two notes — third and seventh — is not a beginner move. It's what you play when there's a horn in the room and you want them to be heard."
+          },
+          {
+            "t": "6:15-6:50",
+            "title": "Comping with a listening band",
+            "action": "Turn the listening band on. Play busy and dense; the ensemble thins. Play sparse; it opens up.",
+            "onScreen": "It thins out when you get busy",
+            "vo": "With the listening band on, when I get dense it backs off, which is exactly what a good rhythm section does and exactly what a loop never will."
+          },
+          {
+            "t": "6:50-7:05",
+            "title": "Practice order",
+            "action": "To camera with a three-line list, then app link.",
+            "onScreen": "1 Slow · 2 Common tones only · 3 In time",
+            "vo": "Slow, out of time, common tones only. Then add rhythm. Then add the band."
+          }
+        ]
+      },
+      "script": "NARRATION BED — piano lesson, overhead camera, plays constantly.\n\n[0:00]\n(plays ii-V-I as three disconnected block shapes)\n\"That's three chords. Correct notes, and my hands travelled about a foot.\"\n(plays it again with connectors)\n\"Same three chords. My hands barely moved. That's voice leading, and it's the difference between comping and reading a chord chart out loud.\"\n\n[0:50]\n\"The whole method is one question: what do these two chords already share? D minor seven and G seven both have an F in them. So you keep the F. Then you look for the shortest move for everything else — the C drops a half step to B. You've changed chords with one finger.\"\n\n[1:45]\n\"Into the one chord: the B is already sitting there from the G seven, so it stays. The F resolves down to E. Two half steps and you've been through the entire progression.\"\n(plays slowly, then in time with the band)\n\n[2:40]\n\"Division of labour. Left hand anchors — root and seventh, or a rootless lower structure if the bass is covering the root, which it is here. Right hand does the moving. If both hands are jumping around, nobody's holding the ground and the whole thing floats.\"\n\n[3:35]\n\"Let's put it on a blues in F. Twelve bars.\"\n(plays a chorus)\n\"Watch bar five going to the four chord. That's a half step in an inner voice, not a whole new grip. Same at the turnaround.\"\n\n[4:30]\n\"Now the test. Oleo — thirty-two bars, AABA, rhythm changes in B-flat — and we're at two hundred. Chords go by two to a bar.\"\n(plays the first eight)\n\"If you're jumping between shapes at this tempo, you're not going to make it to the bridge. Voice leading isn't a refinement here, it's the only thing that's physically possible.\"\n\n[5:25]\n\"Density. Here's the same eight bars full, two hands.\"\n(plays)\n\"And here it is with two notes — third and seventh.\"\n(plays)\n\"That's not a beginner move. That's what you play when there's a horn in the room and you want them to be audible. Knowing when to play two notes is most of being a good comper.\"\n\n[6:15]\n\"Last thing. Turn the listening band on and it responds to your density. When I get busy —\"\n(plays dense)\n\"— it thins out underneath me. When I lay back —\"\n(plays sparse)\n\"— it opens up. That's what a rhythm section does. A loop never will.\"\n\n[6:50]\n\"Practice order for the week: slow and out of time, common tones only. Then add rhythm. Then add the band. jamalong.vercel.app if you want a piano to check yourself against.\"",
+      "cta": "Mute yourself, listen to the app's piano move between two chords, then play the same connection. Free at jamalong.vercel.app — comment which progression trips your hands up.",
+      "tags": [
+        "jazz piano comping voice leading",
+        "two hand comping",
+        "jazz piano lesson",
+        "voice leading",
+        "rootless voicings",
+        "comping practice",
+        "rhythm changes piano",
+        "blues in f piano",
+        "jazz piano practice",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Shapes vs motion"
+        },
+        {
+          "time": "0:50",
+          "title": "Common tones: what to keep"
+        },
+        {
+          "time": "1:45",
+          "title": "Dm7 → G7 → Cmaj7 with connectors"
+        },
+        {
+          "time": "2:40",
+          "title": "Left hand / right hand division of labour"
+        },
+        {
+          "time": "3:35",
+          "title": "Voice leading through a blues in F"
+        },
+        {
+          "time": "4:30",
+          "title": "Rhythm changes: eight bars of Oleo"
+        },
+        {
+          "time": "5:25",
+          "title": "Density — when to play two notes"
+        },
+        {
+          "time": "6:15",
+          "title": "Comping for a soloist who's listening back"
+        },
+        {
+          "time": "6:50",
+          "title": "Practice order for the week"
+        }
+      ]
+    },
+    {
+      "slug": "transpose-any-key-instantly",
+      "topicSlug": "transpose-any-key-instantly",
+      "format": "short",
+      "intent": "utility",
+      "feature": "transposition",
+      "priority": 2,
+      "primaryKeyword": "transpose jazz standard any key",
+      "secondaryKeywords": [
+        "transpose backing track",
+        "any key play along",
+        "practice in 12 keys",
+        "no time stretch artifacts",
+        "transpose for singer"
+      ],
+      "titles": {
+        "searchExact": "Transpose Any Jazz Standard To Any Key Instantly",
+        "browseCtr": [
+          "Every Key. No Robot Voice.",
+          "Singers Change Keys. Now You Can Too.",
+          "This Is Why Pitch-Shifted Tracks Sound Awful"
+        ]
+      },
+      "description": {
+        "hook": "Pitch-shifting a recorded backing track smears it. Generating the band in the new key doesn't — because there's nothing to stretch.",
+        "body": "Jam-a-Lot transposes a chart to any key with no time-stretch artifacts, because the rhythm section is generated rather than pre-rendered audio. Same tempo, same feel, clean sound, whatever key the singer just called.\n\nIt also makes twelve-key practice actually practical: same tune, move it a half step, play it again. Free in guest mode in your browser.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Change the key"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try it free",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazz",
+          "#playalong",
+          "#transpose",
+          "#jazzpractice",
+          "#shorts",
+          "#jamalot"
+        ],
+        "full": "Pitch-shifting a recorded backing track smears it. Generating the band in the new key doesn't — because there's nothing to stretch.\n\nJam-a-Lot transposes a chart to any key with no time-stretch artifacts, because the rhythm section is generated rather than pre-rendered audio. Same tempo, same feel, clean sound, whatever key the singer just called.\n\nIt also makes twelve-key practice actually practical: same tune, move it a half step, play it again. Free in guest mode in your browser.\n\n0:00 Change the key\n\nTry it free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazz #playalong #transpose #jazzpractice #shorts #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:38",
+        "beats": [
+          {
+            "t": "0:00-0:07",
+            "title": "The singer moment",
+            "action": "Phone screen, gig scenario. Text overlay of a singer saying she does it in E-flat. Player winces.",
+            "onScreen": "\"Can we do it in E-flat?\"",
+            "vo": "Four words that used to end the conversation."
+          },
+          {
+            "t": "0:07-0:18",
+            "title": "The old way sounds bad",
+            "action": "Play a pitch-shifted stem track up three semitones. Audible smear and metallic artifacts. Spectrogram showing the mess.",
+            "onScreen": "Pitch-shifted audio",
+            "vo": "Shift a recording three semitones and it goes metallic. That's a stretched waveform, and everybody can hear it."
+          },
+          {
+            "t": "0:18-0:30",
+            "title": "Generated in the new key",
+            "action": "Screen recording: key selector moves through several keys, one bar of playback each, clean every time.",
+            "onScreen": "Any key. Nothing to stretch.",
+            "vo": "Here the band gets generated in the new key. Nothing is being stretched, so there's nothing to smear."
+          },
+          {
+            "t": "0:30-0:38",
+            "title": "Twelve keys CTA",
+            "action": "Rapid cycle through twelve keys with a bar in each, then app link.",
+            "onScreen": "jamalong.vercel.app · free",
+            "vo": "Which also makes twelve-key practice actually doable. Free in your browser."
+          }
+        ]
+      },
+      "script": "FULL SCRIPT — 38s vertical short.\n\n(0:00) \"Can we do it in E-flat?\"\n(beat, look at camera)\n\"Four words that used to end the conversation.\"\n\n(0:07) \"Here's a normal backing track shifted up three semitones.\"\n(plays — audible metallic smear)\n\"That's a stretched waveform. Everybody in the room can hear it.\"\n\n(0:18) \"Here's the same tune in Jam-a-Lot.\"\n(cycles keys, one bar each, clean)\n\"The band gets generated in the new key. Nothing's being stretched, so there's nothing to smear. Same tempo, same feel.\"\n\n(0:30) \"Which also means twelve-key practice is finally something you'd actually do — move it a half step, play it again.\"\n(cycles all twelve fast)\n\"Free in your browser. jamalong.vercel.app.\"",
+      "cta": "Take one tune you only know in one key and play it up a half step at jamalong.vercel.app. Comment which key broke you.",
+      "tags": [
+        "transpose jazz standard any key",
+        "transpose backing track",
+        "twelve keys practice",
+        "jazz shorts",
+        "play along app",
+        "no artifacts transposition",
+        "jazz practice",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Change the key"
+        }
+      ]
+    },
+    {
+      "slug": "text-to-chart-editing",
+      "topicSlug": "text-to-chart-editing",
+      "format": "short",
+      "intent": "utility",
+      "feature": "chart-editing",
+      "priority": 2,
+      "primaryKeyword": "type chord chart online",
+      "secondaryKeywords": [
+        "make a chord chart fast",
+        "custom play along chart",
+        "chord chart editor browser",
+        "type changes get a band",
+        "jazz chart software"
+      ],
+      "titles": {
+        "searchExact": "Type A Chord Chart Online And Hear A Band In 20 Seconds",
+        "browseCtr": [
+          "Typed It. Played It. 20 Seconds.",
+          "No Grid, No Wizard, Just Type The Changes",
+          "Fastest Chart-To-Band I've Used"
+        ]
+      },
+      "description": {
+        "hook": "Type the changes as plain text, hit play, and a two-hand piano, walking bass and live drummer are playing your chart. No grid editor, no wizard.",
+        "body": "Chart entry in Jam-a-Lot is text. Write the bars, hit play, adjust the tempo, done. That means the tune your teacher wrote out on a napkin can be a working play-along before your coffee gets cold — and so can your reharm, your practice skeleton, or the version your band actually plays.\n\nRuns in the browser, under 500MB on device, three free tunes in guest mode.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Type it"
+          }
+        ],
+        "links": [
+          {
+            "label": "Type a chart free",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazz",
+          "#chordchart",
+          "#jazzpractice",
+          "#playalong",
+          "#shorts",
+          "#jamalot"
+        ],
+        "full": "Type the changes as plain text, hit play, and a two-hand piano, walking bass and live drummer are playing your chart. No grid editor, no wizard.\n\nChart entry in Jam-a-Lot is text. Write the bars, hit play, adjust the tempo, done. That means the tune your teacher wrote out on a napkin can be a working play-along before your coffee gets cold — and so can your reharm, your practice skeleton, or the version your band actually plays.\n\nRuns in the browser, under 500MB on device, three free tunes in guest mode.\n\n0:00 Type it\n\nType a chart free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazz #chordchart #jazzpractice #playalong #shorts #jamalot"
+      },
+      "outline": {
+        "durationTarget": "0:35",
+        "beats": [
+          {
+            "t": "0:00-0:06",
+            "title": "The napkin",
+            "action": "Handwritten changes on a scrap of paper propped against a laptop. Timer appears in the corner at 0.",
+            "onScreen": "Teacher wrote this out. Timer starts now.",
+            "vo": "My teacher wrote this out on the back of a receipt. Let's get a band playing it."
+          },
+          {
+            "t": "0:06-0:20",
+            "title": "Typing",
+            "action": "Screen recording of the changes being typed as plain text, bars appearing. Timer running visibly.",
+            "onScreen": "Just type the bars",
+            "vo": "No grid, no bar dialog, no style wizard. You type the changes the way you'd write them."
+          },
+          {
+            "t": "0:20-0:29",
+            "title": "Play",
+            "action": "Hit play. Full band comes in — piano, bass, drums. Timer stops around 20 seconds.",
+            "onScreen": "20 seconds",
+            "vo": "Twenty seconds. Two-hand piano, walking bass, real drummer."
+          },
+          {
+            "t": "0:29-0:35",
+            "title": "CTA",
+            "action": "Player picks up the horn and plays over his own chart. App URL on screen.",
+            "onScreen": "jamalong.vercel.app · free",
+            "vo": "And now it's mine. Free in your browser."
+          }
+        ]
+      },
+      "script": "FULL SCRIPT — 35s vertical short.\n\n(0:00) \"My teacher wrote this out on the back of a receipt. Let's get a band playing it. Timer starts now.\"\n\n(0:06) (typing on screen)\n\"No grid editor. No bar dialog. No style wizard. You type the changes the way you'd write them on paper.\"\n\n(0:20) (hits play, band enters)\n\"Twenty seconds. Two-hand piano with real voice leading, walking bass, live drummer.\"\n\n(0:29) (picks up horn, plays four bars over it)\n\"And now it's mine. Free in your browser — jamalong.vercel.app.\"",
+      "cta": "Type in the changes to a tune you're learning right now and play a chorus over it. Free at jamalong.vercel.app.",
+      "tags": [
+        "type chord chart online",
+        "chord chart editor",
+        "custom backing track",
+        "jazz shorts",
+        "play along app",
+        "make a play along",
+        "jazz practice",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Type it"
         }
       ]
     }
