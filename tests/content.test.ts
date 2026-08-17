@@ -97,6 +97,31 @@ describe('content loading', () => {
         expect(count).toBeLessThanOrEqual(coverage.totalTopics);
       }
     });
+
+    it('scopes the blog denominator to topics that plan a post', () => {
+      const planned = bundle.topics.topics.filter((t) => t.blogPlanned !== false).length;
+      expect(coverage.expectedByAsset.post).toBe(planned);
+      expect(coverage.expectedByAsset.video).toBe(coverage.totalTopics);
+    });
+
+    it('does not report an unplanned blog post as missing', () => {
+      const unplanned = new Set(
+        bundle.topics.topics.filter((t) => t.blogPlanned === false).map((t) => t.slug),
+      );
+      for (const m of coverage.missing) {
+        if (unplanned.has(m.slug)) expect(m.missing).not.toContain('post');
+      }
+    });
+
+    it('lists every out-of-scope topic', () => {
+      const unplanned = bundle.topics.topics.filter((t) => t.blogPlanned === false).map((t) => t.slug);
+      expect(coverage.blogOutOfScope.sort()).toEqual(unplanned.sort());
+    });
+
+    it('reports full coverage across all four asset types', () => {
+      expect(coverage.missing).toEqual([]);
+      expect(coverage.complete).toBe(coverage.totalTopics);
+    });
   });
 });
 

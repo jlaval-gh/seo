@@ -252,25 +252,38 @@ export interface CoverageReport {
   totalTopics: number;
   complete: number;
   byAsset: Record<string, number>;
+  /** Denominator per asset — blog posts are scoped to a subset of topics. */
+  expectedByAsset: Record<string, number>;
   missing: { slug: string; missing: string[] }[];
+  /** Topics deliberately excluded from blog coverage. Not outstanding work. */
+  blogOutOfScope: string[];
 }
 
 export function buildCoverageReport(rollups: TopicRollup[]): CoverageReport {
   const byAsset = { video: 0, social: 0, thumbnail: 0, post: 0 };
+  const expectedByAsset = { video: 0, social: 0, thumbnail: 0, post: 0 };
   const missing: { slug: string; missing: string[] }[] = [];
+  const blogOutOfScope: string[] = [];
   let complete = 0;
 
   for (const r of rollups) {
+    // A topic is only expected to have a post when the spine says so.
+    const blogPlanned = r.topic.blogPlanned !== false;
+    if (!blogPlanned) blogOutOfScope.push(r.topic.slug);
+
     const gaps: string[] = [];
     (Object.keys(byAsset) as (keyof typeof byAsset)[]).forEach((key) => {
+      const expected = key === 'post' ? blogPlanned : true;
+      if (expected) expectedByAsset[key] += 1;
       if (r.coverage[key]) byAsset[key] += 1;
-      else gaps.push(key);
+      else if (expected) gaps.push(key);
     });
+
     if (!gaps.length) complete += 1;
     else missing.push({ slug: r.topic.slug, missing: gaps });
   }
 
-  return { totalTopics: rollups.length, complete, byAsset, missing };
+  return { totalTopics: rollups.length, complete, byAsset, expectedByAsset, missing, blogOutOfScope };
 }
 
 /** Raw markdown for a single post, used by the per-post download button. */

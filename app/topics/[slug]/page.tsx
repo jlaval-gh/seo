@@ -48,8 +48,17 @@ export default function TopicPage({ params }: { params: { slug: string } }) {
           <div key={label} className={`card ${asset ? 'border-emerald-500/30' : 'border-dashed'}`}>
             <div className="text-xs font-semibold uppercase tracking-wide text-slate-500">{label}</div>
             <div className={`mt-2 text-sm font-bold ${asset ? 'text-emerald-300' : 'text-slate-600'}`}>
-              {asset ? 'Generated' : 'Not generated'}
+              {asset
+                ? 'Generated'
+                : label === 'Blog post' && topic.blogPlanned === false
+                  ? 'Not scoped'
+                  : 'Not generated'}
             </div>
+            {!asset && label === 'Blog post' && topic.blogPlanned === false ? (
+              <p className="mt-1 text-[11px] leading-4 text-slate-600">
+                Short-form topic — a long-form post would be padding.
+              </p>
+            ) : null}
             {asset ? (
               <Link href={href} className="mt-2 inline-block text-xs text-warm-300 hover:underline">
                 Open →

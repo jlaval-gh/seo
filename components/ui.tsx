@@ -65,28 +65,38 @@ export function Meter({ value, max = 100, tone = 'warm' }: { value: number; max?
 
 export function CoverageDots({
   coverage,
+  blogPlanned = true,
 }: {
   coverage: { video: boolean; social: boolean; thumbnail: boolean; post: boolean };
+  /** When false, a missing blog post is a scoping decision rather than a gap. */
+  blogPlanned?: boolean;
 }) {
-  const items: [string, boolean][] = [
-    ['V', coverage.video],
-    ['S', coverage.social],
-    ['T', coverage.thumbnail],
-    ['B', coverage.post],
+  const items: { letter: string; has: boolean; label: string; inScope: boolean }[] = [
+    { letter: 'V', has: coverage.video, label: 'Video package', inScope: true },
+    { letter: 'S', has: coverage.social, label: 'Social pack', inScope: true },
+    { letter: 'T', has: coverage.thumbnail, label: 'Thumbnail prompt', inScope: true },
+    { letter: 'B', has: coverage.post, label: 'Blog post', inScope: blogPlanned },
   ];
+
   return (
     <div className="flex gap-1">
-      {items.map(([letter, has]) => (
-        <span
-          key={letter}
-          title={`${letter}: ${has ? 'generated' : 'missing'}`}
-          className={`flex h-5 w-5 items-center justify-center rounded text-[10px] font-bold ${
-            has ? 'bg-emerald-500/20 text-emerald-300' : 'bg-ink-700 text-slate-600'
-          }`}
-        >
-          {letter}
-        </span>
-      ))}
+      {items.map(({ letter, has, label, inScope }) => {
+        const state = has ? 'generated' : inScope ? 'missing' : 'not scoped — short-form topic';
+        const className = has
+          ? 'bg-emerald-500/20 text-emerald-300'
+          : inScope
+            ? 'bg-red-500/20 text-red-300'
+            : 'bg-ink-800 text-slate-700';
+        return (
+          <span
+            key={letter}
+            title={`${label}: ${state}`}
+            className={`flex h-5 w-5 items-center justify-center rounded text-[10px] font-bold ${className}`}
+          >
+            {has || inScope ? letter : '–'}
+          </span>
+        );
+      })}
     </div>
   );
 }

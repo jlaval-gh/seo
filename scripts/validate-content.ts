@@ -31,9 +31,16 @@ function main(): void {
   console.log(`  Topics            ${coverage.totalTopics}`);
   console.log(`  Fully covered     ${coverage.complete}`);
   for (const [asset, count] of Object.entries(coverage.byAsset)) {
-    const flag = count === coverage.totalTopics ? `${GREEN}✓${RESET}` : `${YELLOW}!${RESET}`;
-    console.log(`  ${asset.padEnd(17)} ${count}/${coverage.totalTopics} ${flag}`);
-    if (count !== coverage.totalTopics) warnings += 1;
+    const expected = coverage.expectedByAsset[asset] ?? coverage.totalTopics;
+    const flag = count >= expected ? `${GREEN}✓${RESET}` : `${YELLOW}!${RESET}`;
+    const scoped = expected !== coverage.totalTopics ? ` ${DIM}(scoped)${RESET}` : '';
+    console.log(`  ${asset.padEnd(17)} ${count}/${expected} ${flag}${scoped}`);
+    if (count < expected) warnings += 1;
+  }
+  if (coverage.blogOutOfScope.length) {
+    console.log(
+      `  ${DIM}${coverage.blogOutOfScope.length} topics intentionally have no blog post (short-form plays)${RESET}`,
+    );
   }
 
   if (coverage.missing.length) {

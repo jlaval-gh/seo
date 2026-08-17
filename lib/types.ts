@@ -27,6 +27,12 @@ export interface Topic {
   format: VideoFormat;
   feature: string;
   priority: number;
+  /**
+   * Whether this topic is scoped for a long-form blog post. Short-form video
+   * and social plays are deliberately excluded — a missing post on one of those
+   * is a decision, not outstanding work. Defaults to true when absent.
+   */
+  blogPlanned?: boolean;
 }
 
 export interface TopicsFile {

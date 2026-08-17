@@ -44,7 +44,7 @@ export default function OverviewPage() {
         <Stat
           label="Blog words"
           value={totalWords.toLocaleString()}
-          sub={`${bundle.posts.length} posts`}
+          sub={`${bundle.posts.length} posts · ${coverage.blogOutOfScope.length} topics not scoped`}
           tone={shortPosts > 0 ? 'warn' : 'good'}
         />
         <Stat label="Short-form scripts" value={shortFormCount} sub="TikTok / Reels / Shorts" />
@@ -59,7 +59,7 @@ export default function OverviewPage() {
       </section>
 
       <section>
-        <SectionTitle sub="V = video package · S = social pack · T = thumbnail prompt · B = blog post">
+        <SectionTitle sub="V = video package · S = social pack · T = thumbnail prompt · B = blog post. A dash means that asset is deliberately not scoped for the topic.">
           Coverage matrix
         </SectionTitle>
         <div className="table-wrap">
@@ -89,7 +89,7 @@ export default function OverviewPage() {
                   </td>
                   <td className="px-4 py-3 text-slate-400">{r.topic.primaryKeyword}</td>
                   <td className="px-4 py-3">
-                    <CoverageDots coverage={r.coverage} />
+                    <CoverageDots coverage={r.coverage} blogPlanned={r.topic.blogPlanned !== false} />
                   </td>
                   <td className="px-4 py-3 text-right">
                     <Link className="text-xs font-medium text-warm-300 hover:underline" href={`/topics/${r.topic.slug}`}>

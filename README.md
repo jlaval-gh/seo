@@ -21,7 +21,7 @@ immediately.
 
 ```bash
 npm run build            # production build
-npm test                 # 79 tests
+npm test                 # 87 tests
 npm run typecheck        # tsc --noEmit
 npm run validate:content # coverage + on-page SEO audit; exits non-zero on errors
 ```
@@ -47,6 +47,16 @@ content/topics.json ──┬── keywords.json      research, clusters, gaps,
 
 Renaming a slug in `topics.json` orphans every dependent asset. The test suite catches this:
 `tests/assets.test.ts` asserts that no asset references a slug outside the spine.
+
+### Coverage scoping
+
+Video packages, social packs and thumbnail prompts cover all 24 topics. Blog posts cover 15.
+That is a deliberate scope, not an unfinished run: each topic carries a `blogPlanned` flag, and
+the nine topics set to `false` are short-form video and social plays (a 40-second Shorts demo of
+motif catching, the transposition demo, the free-tier pitch) where a 1,200-word article would be
+padding rather than content. The coverage report scopes the blog denominator accordingly, and the
+dashboard renders those as a dash rather than a gap. Flip `blogPlanned` to `true` on any of them
+and it immediately shows as outstanding work.
 
 ---
 

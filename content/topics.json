@@ -7,7 +7,11 @@
     "appUrl": "https://jamalong.vercel.app/",
     "youtubeChannel": "https://www.youtube.com/@jamalot-jazz",
     "channelHandle": "@jamalot-jazz",
-    "demoTunes": ["Blues in F", "Oleo", "Mr. P.C."]
+    "demoTunes": [
+      "Blues in F",
+      "Oleo",
+      "Mr. P.C."
+    ]
   },
   "intents": {
     "utility": "High-Utility Practice — user wants a backing track / practice tool right now.",
@@ -22,7 +26,8 @@
       "primaryKeyword": "interactive jazz play along",
       "format": "long",
       "feature": "listening-band",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "trading-fours-drummer",
@@ -31,7 +36,8 @@
       "primaryKeyword": "practice trading 4s",
       "format": "long",
       "feature": "trading",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "ireal-pro-alternative",
@@ -40,7 +46,8 @@
       "primaryKeyword": "ireal pro alternative",
       "format": "long",
       "feature": "realism",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "band-in-a-box-web-alternative",
@@ -49,7 +56,8 @@
       "primaryKeyword": "band in a box web alternative",
       "format": "long",
       "feature": "lightweight",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "jamzone-edit-chord-charts",
@@ -58,7 +66,8 @@
       "primaryKeyword": "jamzone edit chord charts",
       "format": "long",
       "feature": "chart-editing",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": true
     },
     {
       "slug": "blue-bossa-backing-track",
@@ -67,7 +76,8 @@
       "primaryKeyword": "blue bossa backing track with drums",
       "format": "long",
       "feature": "latin",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "solo-over-2-5-1",
@@ -76,7 +86,8 @@
       "primaryKeyword": "how to solo over 2 5 1",
       "format": "long",
       "feature": "education",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "bossa-nova-clave-practice",
@@ -85,7 +96,8 @@
       "primaryKeyword": "bossa nova clave practice",
       "format": "long",
       "feature": "latin",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": true
     },
     {
       "slug": "call-and-response-fills",
@@ -94,7 +106,8 @@
       "primaryKeyword": "call and response jazz practice",
       "format": "short",
       "feature": "listening-band",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": false
     },
     {
       "slug": "piano-comping-voice-leading",
@@ -103,7 +116,8 @@
       "primaryKeyword": "jazz piano comping voice leading",
       "format": "long",
       "feature": "piano",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": true
     },
     {
       "slug": "transpose-any-key-instantly",
@@ -112,7 +126,8 @@
       "primaryKeyword": "transpose jazz standard any key",
       "format": "short",
       "feature": "transposition",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": false
     },
     {
       "slug": "text-to-chart-editing",
@@ -121,7 +136,8 @@
       "primaryKeyword": "type chord chart online",
       "format": "short",
       "feature": "chart-editing",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": false
     },
     {
       "slug": "improvisation-timing-drills",
@@ -130,7 +146,8 @@
       "primaryKeyword": "jazz improvisation timing drills",
       "format": "long",
       "feature": "education",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": true
     },
     {
       "slug": "rhythm-changes-oleo",
@@ -139,7 +156,8 @@
       "primaryKeyword": "rhythm changes backing track",
       "format": "long",
       "feature": "catalog",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "blues-in-f-beginner",
@@ -148,7 +166,8 @@
       "primaryKeyword": "jazz blues in f backing track",
       "format": "long",
       "feature": "catalog",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "mr-pc-minor-blues",
@@ -157,7 +176,8 @@
       "primaryKeyword": "mr pc backing track",
       "format": "short",
       "feature": "catalog",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": false
     },
     {
       "slug": "drummer-avatars-explained",
@@ -166,7 +186,8 @@
       "primaryKeyword": "jazz drummer styles comparison",
       "format": "long",
       "feature": "trading",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "dynamics-tracking-demo",
@@ -175,7 +196,8 @@
       "primaryKeyword": "backing track that follows dynamics",
       "format": "short",
       "feature": "listening-band",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": false
     },
     {
       "slug": "motif-catching",
@@ -184,7 +206,8 @@
       "primaryKeyword": "ai jazz accompaniment",
       "format": "short",
       "feature": "listening-band",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": false
     },
     {
       "slug": "montuno-voicings",
@@ -193,7 +216,8 @@
       "primaryKeyword": "montuno piano voicings practice",
       "format": "long",
       "feature": "latin",
-      "priority": 3
+      "priority": 3,
+      "blogPlanned": false
     },
     {
       "slug": "practice-without-a-band",
@@ -202,7 +226,8 @@
       "primaryKeyword": "how to practice jazz without a band",
       "format": "long",
       "feature": "education",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     },
     {
       "slug": "guitar-comping-along",
@@ -211,7 +236,8 @@
       "primaryKeyword": "jazz guitar backing track interactive",
       "format": "long",
       "feature": "listening-band",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": false
     },
     {
       "slug": "bass-walking-practice",
@@ -220,7 +246,8 @@
       "primaryKeyword": "walking bass practice track",
       "format": "short",
       "feature": "listening-band",
-      "priority": 2
+      "priority": 2,
+      "blogPlanned": false
     },
     {
       "slug": "free-jazz-play-along-browser",
@@ -229,7 +256,9 @@
       "primaryKeyword": "free jazz play along online",
       "format": "short",
       "feature": "lightweight",
-      "priority": 1
+      "priority": 1,
+      "blogPlanned": true
     }
-  ]
+  ],
+  "blogPolicy": "Long-form posts are scoped to topics with genuine search depth — comparison pillars, tune walkthroughs and technique explainers. Topics marked blogPlanned:false are short-form video and social plays where a 1,200-word article would be padding; they are intentionally excluded from blog coverage rather than outstanding work."
 }

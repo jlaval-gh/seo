@@ -2094,6 +2094,208 @@
       ]
     },
     {
+      "topicSlug": "practice-without-a-band",
+      "youtubeCommunity": {
+        "post": "For everyone practising alone right now — and that's most of us, most of the time.\n\nThere are four things a band gives you that a metronome can't: it responds to your dynamics, it fills the space when you stop, it answers when you trade, and it pulls against you so you have to hold your own part.\n\nThe risk of practising alone isn't that you don't improve. It's that you get very good at habits that only reveal themselves when you finally sit in — playing continuously because silence feels like failure, ignoring dynamics because nothing responds to them, and knowing tunes as sequences rather than as forms.\n\nI'd genuinely like to hear what people do about this. What's your best workaround?",
+        "poll": {
+          "question": "Practising alone: what do you miss most?",
+          "options": [
+            "Someone responding to dynamics",
+            "Trading / call and response",
+            "Being pulled against",
+            "The social part, honestly"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Practising alone teaches you things you'll have to unlearn.",
+          "script": "Practising alone teaches you things you'll have to unlearn. Here's mine.\n\n[plays a chorus, continuously, at one volume]\n\nI never stopped. I never changed volume.\n\nAnd nothing punished me for either, so after a few hundred hours I stopped noticing I was doing it.\n\nThat's the actual risk. Not that you don't improve — that you get really good at habits that only show up when you finally play with people.",
+          "onScreenText": [
+            "practising alone",
+            "builds habits",
+            "I never stopped playing",
+            "I never changed volume",
+            "nothing punished me"
+          ],
+          "caption": "The risk isn't not improving. It's improving at the wrong things. #jazzpractice #practicealone #musicianlife",
+          "hashtags": [
+            "#jazzpractice",
+            "#practicealone",
+            "#musicianlife",
+            "#jazz",
+            "#practicetips"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "Four things a metronome can't do.",
+          "script": "Four things a metronome can't do.\n\nIt can't respond to your dynamics. So you stop having any.\n\nIt can't fill the space when you stop. So you never stop.\n\nIt can't answer you. So you only ever practise monologue, never conversation.\n\nAnd it can't pull against you. So you never learn to hold your own line under pressure.\n\nIt gives you a pulse. That's real and worth having. It's also all it gives you, and we build entire practice routines as though it were enough.",
+          "onScreenText": [
+            "4 THINGS A CLICK CAN'T DO",
+            "1 · respond to dynamics",
+            "2 · fill your silence",
+            "3 · answer you",
+            "4 · pull against you"
+          ],
+          "caption": "A metronome gives you a pulse. We build whole routines pretending that's enough 🎷 #practice #jazz #metronome #musicians",
+          "hashtags": [
+            "#practice",
+            "#jazz",
+            "#metronome",
+            "#musicians",
+            "#practiceroutine"
+          ],
+          "durationTarget": "0:33"
+        },
+        {
+          "platform": "shorts",
+          "hook": "How to practice jazz without a band.",
+          "script": "How to practice jazz without a band — four fixes for what you're missing.\n\nOne: leave space on purpose. Play four bars and stop. Do it twenty times until silence stops feeling like failure.\n\nTwo: trade, don't just solo. Soloing over a track is a monologue no matter how good the track is.\n\nThree: treat dynamics as a real parameter. Play a deliberately quiet chorus — quiet as a choice, not because you're unsure.\n\nFour: test the form instead of following it. Remove the cues that mark it and see if you still know where bar nine is.\n\nAnd the honest bit: this doesn't replace playing with people. Reading a room, adjusting to a singer, negotiating an ending — go and do that when you can.",
+          "onScreenText": [
+            "PRACTISING WITHOUT A BAND",
+            "1 · leave space on purpose",
+            "2 · trade, don't solo",
+            "3 · dynamics as a parameter",
+            "4 · test the form"
+          ],
+          "caption": "How to practice jazz without a band: four fixes for what solo practice quietly leaves out — space, trading, dynamics and form retention. #jazzpractice #practicingalone #jazzeducation #improvisation",
+          "hashtags": [
+            "#jazzpractice",
+            "#practicingalone",
+            "#jazzeducation",
+            "#improvisation",
+            "#jazzroutine"
+          ],
+          "durationTarget": "0:43"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "What solo practice quietly teaches you, and what it can't be fixed with",
+          "body": "Written for anyone in the position of wanting to play jazz and not having people to play it with, which describes a lot of us for long stretches.\n\nThe thing I wish someone had told me earlier is that practising alone isn't neutral. It doesn't just fail to teach certain things — it actively reinforces their opposites.\n\nThree specific ones I caught in myself:\n\n**Playing continuously.** Nothing fills your silence, so silence feels like dead air, so you fill it. After enough hours that's not a choice any more, it's a reflex. It took a long time to undo.\n\n**Flat dynamics.** Nothing responds when you play quietly, so playing quietly produces no musical result, so you stop. Your dynamic range narrows to about one notch and you don't notice, because nothing ever asked for more.\n\n**Knowing tunes as sequences rather than forms.** When the bass and drums always mark the form, you can follow it indefinitely without ever holding it. You find out which one you've been doing the first time the cues disappear.\n\nWhat's helped, in rough order of usefulness:\n\n1. Playing with actual people, even badly, even once a month. Nothing substitutes for this and I want to say so plainly.\n2. Recording myself. Brutal, and the only honest feedback available alone.\n3. Deliberately practising phrase *endings* — choosing where a line stops, not just where it starts.\n4. Removing my own cues on purpose: playing a form without comping, or over just a hi-hat, to find out whether I actually know it.\n\nThe fourth one is the closest thing to a real fix I've found, because it at least simulates the pressure.\n\nWhat I'd like from this thread: what else works? Especially from people who went through a long stretch without a band and came out the other side without the habits above.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along with a rhythm section that responds to mic input, so I obviously think this problem is worth solving and stand to gain if you agree. Everything in the numbered list is free and none of it involves my app — number one is still the real answer.",
+          "painPointAddressed": "Solo practice actively reinforces continuous playing, flat dynamics and form-following, which only surface as problems when playing with others.",
+          "subredditRules": "r/Jazz restricts self-promotion and prefers substantive discussion. A disclosure at the end is accepted when the post is genuinely useful without it.",
+          "postingGuidance": "Ranking 'play with actual people' first is essential — it's true, and a post like this is dishonest without it. Do not link. Engage with people describing long isolated stretches."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "Isolation practice: which habits does it build, across instruments?",
+          "body": "Cross-instrument question, because I suspect the answers differ more than we assume.\n\nMost of us practise alone the overwhelming majority of the time. Practising alone isn't just an absence of ensemble practice — it shapes what you get good at, and some of what it builds has to be unlearned later.\n\nFrom my side (horn/jazz) the three I've caught are: playing continuously because silence feels like failure; a dynamic range that's narrowed to almost nothing because nothing responds to volume; and knowing material as a sequence rather than as a form, which only surfaces when the usual cues vanish.\n\nWhat I'm curious about is how this differs by instrument and genre:\n\n- **Drummers** presumably don't get the silence problem in the same way, but I'd guess isolation practice does something to how you support a soloist, since there's no soloist to support.\n- **Singers** — I'd imagine breathing and phrasing decisions get strange without accompaniment that breathes with you?\n- **Classical players** work from scores, so form retention is a non-issue, but I wonder if ensemble listening suffers in a different way.\n- **Producers and electronic musicians** — is there an equivalent, where working alone in a DAW builds habits that don't survive contact with a room?\n\nI'm interested in the specific habits, not general 'play with people more' advice, which is obviously correct and which everyone already knows.\n\nWhat does isolation build in you, and what did you have to undo?",
+          "disclosure": "Disclosure: I build a practice tool (Jam-a-Lot) aimed at part of this problem, so I'm not neutral about whether it's real. I'm asking because the cross-instrument answers would genuinely change how I think about it, and most of what I'd learn isn't something a product can fix.",
+          "painPointAddressed": "Isolation practice builds instrument-specific bad habits that players don't recognise until they play with others.",
+          "subredditRules": "r/musicians permits disclosed developer participation and removes advertising. Cross-instrument questions perform well and attract varied expertise.",
+          "postingGuidance": "Explicitly ruling out 'play with people more' as an answer is what makes the thread useful. Reply to each instrument group individually rather than with a single summary."
+        }
+      ]
+    },
+    {
+      "topicSlug": "guitar-comping-along",
+      "youtubeCommunity": {
+        "post": "Guitarists: when did you last get feedback on your comping volume?\n\nNot from a bandleader's raised eyebrow — from your practice.\n\nComping volume is the single thing guitar players get complained about most, and it's essentially impossible to practise alone, because a backing track never flinches. You can comp far too loud for an hour and nothing in the room registers a complaint.\n\nWhich means the one aspect of comping that gets us in trouble is the one we get zero reps on.",
+        "poll": {
+          "question": "Guitarists — what's the hardest part of comping for you?",
+          "options": [
+            "Volume and balance",
+            "Rhythmic placement",
+            "Voicing choice / register",
+            "Knowing when to lay out"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "You're comping into a void and it's making you worse.",
+          "script": "You're comping into a void and it's quietly making you worse.\n\n[comps over a static track, plays something pointed]\n\nThat should have got a reaction. It got nothing.\n\nComping is a reactive skill. That's the whole job — responding to the soloist, to the drummer, to what happened two bars ago.\n\nPractising it against something that cannot react is like rehearsing a conversation with a recording.",
+          "onScreenText": [
+            "comping into a void",
+            "that should've got a reaction",
+            "…nothing",
+            "comping is REACTIVE",
+            "you can't rehearse it alone"
+          ],
+          "caption": "Comping is a reactive skill practised against something that can't react. #jazzguitar #comping #guitarpractice",
+          "hashtags": [
+            "#jazzguitar",
+            "#comping",
+            "#guitarpractice",
+            "#jazz",
+            "#guitarist"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "Guitarists get the worst deal from play-alongs.",
+          "script": "Guitarists get the worst deal from play-alongs and it's a specific one.\n\nEither there's a recorded comping guitar already sitting in your frequency range and your rhythmic space — so you're fighting it.\n\nOr you mute it. And now the chair's yours, but the drummer's on tape and doesn't know you exist.\n\nHere the guitar drops out and everything else stays live.\n\n[plays a sparse stab into a phrase gap; drums acknowledge it]\n\nThat stab landed in a hole and got answered. On a recording that's just a chord sitting in a gap.",
+          "onScreenText": [
+            "guitarists: the worst deal",
+            "fight the recorded guitar…",
+            "…or mute it, lose everything",
+            "guitar out, band LIVE",
+            "that stab got answered"
+          ],
+          "caption": "Muting a part shouldn't mean muting the interaction 🎸 #jazzguitar #comping #backingtrack #guitar",
+          "hashtags": [
+            "#jazzguitar",
+            "#comping",
+            "#backingtrack",
+            "#guitar",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:33"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Interactive jazz guitar backing track for comping practice.",
+          "script": "Interactive jazz guitar backing track — comping practice where something actually reacts.\n\nThe guitar chair is empty and everything else stays live. The drums track your onset density and where your phrases land.\n\nThree settings worth practising. One: four to the bar, Freddie Green territory, Blues in F at 150 — the job is time and nothing else.\n\nTwo: sparse rootless stabs. Land one in a phrase gap and it gets acknowledged.\n\nThree: the bridge of a rhythm changes at 200, where every guitarist's instinct is to overplay. Pare it back and hear the difference.\n\nAnd then comping dynamics — the thing guitarists get complained about most, and the one thing a fixed track can never teach you, because it never flinches.",
+          "onScreenText": [
+            "JAZZ GUITAR COMPING",
+            "guitar chair: empty",
+            "1 · four to the bar",
+            "2 · sparse stabs in the gaps",
+            "3 · the bridge at 200"
+          ],
+          "caption": "Interactive jazz guitar backing track: empty guitar chair, live rhythm section that responds to your comping density, placement and volume. #jazzguitar #comping #guitarbackingtrack #freddiegreen",
+          "hashtags": [
+            "#jazzguitar",
+            "#comping",
+            "#guitarbackingtrack",
+            "#freddiegreen",
+            "#jazzguitarist"
+          ],
+          "durationTarget": "0:42"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "JazzGuitar.be",
+          "title": "Comping volume: the one thing we are told about most and practise least",
+          "body": "An observation that I suspect will be familiar to most members here.\n\nOf all the criticisms a guitarist receives on a bandstand, volume in a comping role must be the most common. Too loud behind a soloist, too present in the wrong register, not laying out when the piano is already covering the harmony.\n\nAnd yet it is the aspect of comping we get essentially no practice at, for a structural reason: nothing in the practice room objects. A backing track does not flinch. You can comp at an unreasonable volume for an hour and receive no signal at all, and so the calibration that would normally develop through feedback simply never develops.\n\nThe related difficulty, specific to us more than to other instruments, is that the standard play-along leaves a guitarist with two poor options. Either a recorded comping guitar occupies the register and rhythmic space you intend to use, and you spend the session in competition with it, or you remove it and lose the ensemble interaction along with it — leaving you comping against a drummer who will play identically whether you are supporting the soloist thoughtfully or trampling them.\n\nWhat I have found partially effective, offered in case it is useful:\n\n- Recording the session and listening back specifically for balance rather than for notes. Tedious, and the only honest feedback available alone.\n- Practising with a recording of a soloist rather than a full track, which at least gives something whose presence you must accommodate.\n- Deliberately practising laying out. Choosing bars in which to play nothing at all, which is a decision most of us never rehearse.\n\nThe third is the one I would recommend most and the one I neglected for the longest.\n\nI would be interested to hear how more experienced members here developed their balance, and in particular whether it came from anything other than being told about it repeatedly on gigs.",
+          "disclosure": "For the sake of transparency: I am the developer of Jam-a-Lot, a browser-based play-along with a rhythm section that responds to microphone input, so I have a commercial interest in the argument that comping requires something responsive. The three suggestions above require nothing of the kind. Moderators, please move or remove this if it is better suited to the commercial section.",
+          "painPointAddressed": "Comping volume and balance are the most common criticisms of guitarists and receive no practice, because backing tracks never register a complaint.",
+          "subredditRules": "JazzGuitar.be has an older, formal membership and a low tolerance for commercial posting; vendors must identify themselves and product plugs belong in the designated commercial area.",
+          "postingGuidance": "Match the board's measured register and avoid contractions-heavy casual writing. No product link in the body. Read and reply to the older members who answer — they carry weight here."
+        },
+        {
+          "venue": "r/Guitar",
+          "title": "Practising laying out — the comping skill nobody drills",
+          "body": "Something that improved my playing in a band context more than any voicing work, and which I'd never once practised deliberately.\n\nLaying out. Choosing to play nothing.\n\nThe reasoning: comping is reactive. You're responding to the soloist's density, to what the pianist is covering, to whether the tune is building or settling. A large part of doing that well is knowing when the answer is 'nothing'.\n\nAnd we never practise it, because alone there's no cost to playing. Nothing gets muddy, nobody's frequency range gets crowded, no soloist gets buried. So we practise a version of comping in which playing is always free, and then wonder why we overplay with people.\n\nThe drill, such as it is: put on a recording of someone soloing. Comp behind it, and mark out specific bars in advance where you will play absolutely nothing. Not fewer notes — nothing. Four bars out of every twelve is a reasonable starting ratio.\n\nIt is deeply uncomfortable for the first few minutes. Then it starts to sound better, and you notice how much of what you were playing was filling rather than supporting.\n\nThe second thing that helped: practising against a soloist recording rather than a full backing track, because at least there's a real density to accommodate. A full track gives you nothing to respond to — every part is already committed and none of it cares what you do.\n\nCurious what other people do about overplaying specifically. It seems to be the default failure mode for guitarists and I've never seen it addressed as a drill rather than as advice.",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot) with a rhythm section that responds to what you play, so 'you need something responsive to comp against' is a convenient position for me. The lay-out drill above needs a recording of a soloist and nothing else.",
+          "painPointAddressed": "Guitarists never practise laying out because solo practice imposes no cost for playing, so overplaying becomes the default in ensemble settings.",
+          "subredditRules": "r/Guitar removes undisclosed self-promotion and posts that exist mainly to drive a click. Drill-based educational posts are welcome when complete in themselves.",
+          "postingGuidance": "The drill must be specific enough to do today — the four-bars-in-twelve ratio is the useful part. Keep the whole thing link-free."
+        }
+      ]
+    },
+    {
       "topicSlug": "bass-walking-practice",
       "youtubeCommunity": {
         "post": "Bassists — how do you practise walking lines at home?\n\nGenuine question, because I think you get the worst deal of anyone from play-alongs. Either the recorded bass is sitting exactly where you want to be, or you mute it and lose the interaction along with it.\n\nSo you end up walking against a drummer on tape who plays identically whether you're laying it back, pushing, or have stopped entirely.\n\nInterested in what people have worked out. Drummerless tracks? Just a metronome? Recording yourself and playing against it?",
