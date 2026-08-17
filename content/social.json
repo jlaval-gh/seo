@@ -1890,6 +1890,208 @@
           "postingGuidance": "Genuinely engage with any alternatives suggested, including competitors — the post is only honest if you'd actually use a better answer. Do not link your own thing in the body."
         }
       ]
+    },
+    {
+      "topicSlug": "motif-catching",
+      "youtubeCommunity": {
+        "post": "Something I've been thinking about since a rehearsal last month.\n\nThe difference between a rhythm section that's accompanying you and one that's actually playing with you is mostly about whether they treat what you play as notes or as ideas.\n\nA drummer who hears you play a three-note figure twice and picks it up has understood something. A drummer who plays a great fill in the same spot has not — the fill was going to happen regardless.\n\nBoth can sound good. Only one is a conversation.\n\nWhat's the best example you've had of a rhythm section catching something you played?",
+        "poll": {
+          "question": "Has a rhythm section ever caught one of your motifs mid-solo?",
+          "options": [
+            "Yes — best feeling in music",
+            "Once or twice",
+            "Not that I noticed",
+            "I've never played with one that could"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "I played three notes twice. Watch what came back.",
+          "script": "I played three notes. Twice.\n\n[plays a short figure, then again]\n\nListen.\n\n[drums answer with the figure's rhythm]\n\nThat's my rhythm coming back at me off the kit.\n\nNot a fill it had queued up. The shape I just played.\n\nThat's the difference between accompaniment and conversation.",
+          "onScreenText": [
+            "3 NOTES",
+            "played twice",
+            "…listen",
+            "THAT'S MY RHYTHM",
+            "conversation, not accompaniment"
+          ],
+          "caption": "Motif catching — play a figure twice and the band registers it as an idea 🥁 #jazz #aimusic #improvisation #musictech",
+          "hashtags": [
+            "#jazz",
+            "#aimusic",
+            "#improvisation",
+            "#musictech",
+            "#jazzdrums"
+          ],
+          "durationTarget": "0:24"
+        },
+        {
+          "platform": "reels",
+          "hook": "The take was finished before you sat down.",
+          "script": "Here's the thing a recording fundamentally cannot do, and it's not a criticism of recordings.\n\nThe take was finished before you sat down. It can be a beautiful performance by great musicians and it still cannot hear you.\n\nSo when you develop an idea — play a figure, repeat it, build on it — nothing acknowledges that anything happened.\n\n[plays a figure twice; drums answer it]\n\nThat's the shape I just played, coming back.\n\nDeveloping motifs is most of what improvising actually is. Hard to practise it alone when nothing's listening.",
+          "onScreenText": [
+            "the take was finished",
+            "before you sat down",
+            "it can't hear you",
+            "…this one did",
+            "motif development ≠ solo practice"
+          ],
+          "caption": "You can't practise call and response against something that already finished playing 🎷 #improvisation #jazz #motif #practice",
+          "hashtags": [
+            "#improvisation",
+            "#jazz",
+            "#motif",
+            "#practice",
+            "#jazzmusician"
+          ],
+          "durationTarget": "0:34"
+        },
+        {
+          "platform": "shorts",
+          "hook": "AI jazz accompaniment that catches your motif.",
+          "script": "AI jazz accompaniment that actually catches your motif — here's what that means in practice.\n\nI play a three-note figure. Then I play it again, slightly displaced, so it registers as deliberate rather than accidental.\n\nThe rhythm section picks up the rhythm of that figure and answers it.\n\nThat's motif catching. The mic is tracking pitch register and onset density, so a repeated shape reads as an idea rather than as notes.\n\nWhy it matters: developing a motif is most of what improvising is, and it's the hardest thing to practise alone, because a recording can't acknowledge that you did anything.\n\nFree in the browser.",
+          "onScreenText": [
+            "AI JAZZ ACCOMPANIMENT",
+            "play a figure · repeat it",
+            "it registers as an IDEA",
+            "the answer uses your rhythm",
+            "free in browser"
+          ],
+          "caption": "AI jazz accompaniment with motif catching: play a figure twice and the rhythm section answers with your shape. Free in the browser, no signup. #aijazz #improvisation #motifdevelopment #jazzpractice",
+          "hashtags": [
+            "#aijazz",
+            "#improvisation",
+            "#motifdevelopment",
+            "#jazzpractice",
+            "#interactivemusic"
+          ],
+          "durationTarget": "0:40"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "Motif development is most of improvising and the hardest thing to practise alone",
+          "body": "A gap in solo practice I've never solved properly, and I'd like to know how others handle it.\n\nMost of what makes a solo sound like a statement rather than a run of vocabulary is motif development. You play a short idea. You repeat it, displaced. You invert it, extend it, hand it to someone else, take it back. That's the architecture.\n\nAnd it is almost impossible to practise alone in a way that resembles doing it for real, because half of motif development is social. You play an idea and the rhythm section registers it — the drummer starts referencing your rhythm, the pianist voices around your shape. That response is what tells you the idea landed, and it's also what feeds the next thing you play.\n\nAgainst a recording, none of that exists. You can play a beautiful motif and develop it across sixteen bars, and the accompaniment behaves precisely as it would have if you'd played scales. Which means you can practise the mechanics of development without ever practising the thing that makes development *work*.\n\nWhat I've tried:\n\n- Recording myself and listening back. Useful for evaluating, useless in the moment.\n- Practising with another person even when neither of us is a rhythm section. Better than nothing.\n- Singing the response I wish I was getting. Feels ridiculous, occasionally works.\n\nNone of these are good. Has anyone got something better? I'm particularly interested in whether teachers have a drill for this, because it feels like a fundamental skill that gets taught almost entirely by osmosis on bandstands.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along whose rhythm section responds to repeated figures, so I have a commercial interest in people agreeing this gap exists. I've deliberately kept the attempted solutions above to things anyone can do for free, and I'd genuinely like better answers than mine.",
+          "painPointAddressed": "Motif development depends on the rhythm section responding, so it cannot be meaningfully practised against a fixed recording.",
+          "subredditRules": "r/Jazz restricts self-promotion and favours substantive discussion. Closing disclosures are accepted when the post is a real question with real content.",
+          "postingGuidance": "The list of things you've already tried is what makes this credible — keep it honest, including the ones that didn't work. No links in the body."
+        },
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "Call and response is a two-person skill. How do you practise it alone?",
+          "body": "Cross-genre question, since this isn't only a jazz problem.\n\nCall and response — playing an idea and having something answer it — is fundamental across an enormous amount of music. Blues, jazz, gospel, funk, a lot of West African music, plenty of rock.\n\nAnd essentially all of us practise alone, against something that cannot respond.\n\nThe consequence I notice in myself: I'm much better at generating material than at leaving room for a response and then reacting to what comes back. Which makes sense, because I've spent thousands of hours doing the first thing and almost none doing the second.\n\nThings that have partially worked for me:\n\n- Loop pedal. You can answer yourself, which teaches the shape of the interaction even if the response is your own.\n- Playing to a recording and deliberately leaving gaps where a response *should* go, then imagining it. Weak, but it at least builds the instinct to leave space.\n- Duo practice with anyone, on any instrument, at any level.\n\nThe loop pedal one is the best of these and it's still fundamentally you talking to yourself.\n\nWhat do people here actually do? Interested in answers from outside jazz especially — I suspect other traditions have solved this better, because plenty of them treat call and response as the primary structure rather than an ornament.",
+          "disclosure": "Disclosure: I make a play-along app (Jam-a-Lot) that answers phrase gaps, so I'm not neutral here. The three approaches above are all free and none of them involve it. Mods, pull this if it's too close to the line.",
+          "painPointAddressed": "Call and response is inherently interactive and there is no good solo-practice substitute, so players over-develop generating and under-develop responding.",
+          "subredditRules": "r/WeAreTheMusicMakers requires disclosed affiliation and removes posts that function primarily as advertising. Cross-genre discussion questions do well.",
+          "postingGuidance": "Explicitly invite non-jazz answers — it makes the question genuine and gets better replies. Follow up on loop-pedal suggestions with real detail."
+        }
+      ]
+    },
+    {
+      "topicSlug": "bass-walking-practice",
+      "youtubeCommunity": {
+        "post": "Bassists — how do you practise walking lines at home?\n\nGenuine question, because I think you get the worst deal of anyone from play-alongs. Either the recorded bass is sitting exactly where you want to be, or you mute it and lose the interaction along with it.\n\nSo you end up walking against a drummer on tape who plays identically whether you're laying it back, pushing, or have stopped entirely.\n\nInterested in what people have worked out. Drummerless tracks? Just a metronome? Recording yourself and playing against it?",
+        "poll": {
+          "question": "Bassists: what do you walk against at home?",
+          "options": [
+            "Metronome only",
+            "Play-along with bass muted",
+            "Records",
+            "Nothing — I don't practise walking alone"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Bassists get the worst deal from play-alongs.",
+          "script": "Bassists get the worst deal from play-alongs and nobody talks about it.\n\nOption one: there's a recorded bass sitting exactly where you want to be. You're fighting it.\n\nOption two: mute it. Now you've got the chair — but the drummer's on tape. He plays the same thing whether you're walking quarters or you stopped four bars ago.\n\nHere the bass drops out and everything else stays live.\n\n[walks a line; drums respond as it gets busier]\n\nI got busier and he came up to meet it.",
+          "onScreenText": [
+            "BASSISTS GET A RAW DEAL",
+            "fight the recorded bass…",
+            "…or mute it and lose everything",
+            "bass out, band still LIVE",
+            "he met me"
+          ],
+          "caption": "Mute the bass and keep the interaction. #bass #jazzbass #walkingbass #uprightbass",
+          "hashtags": [
+            "#bass",
+            "#jazzbass",
+            "#walkingbass",
+            "#uprightbass",
+            "#bassplayer"
+          ],
+          "durationTarget": "0:29"
+        },
+        {
+          "platform": "reels",
+          "hook": "Walking a line against a drummer who's actually listening.",
+          "script": "Walking a line against a drummer who's actually listening.\n\nBlues in F, 150, brushes. Bass chair's empty — it's mine.\n\n[walks a chorus]\n\nNow watch what happens when I lean forward and get busier.\n\n[line pushes and densifies; drums respond]\n\nHe came up with me. That's onset density being tracked — how much I'm playing and where the phrases land.\n\nOn a recording he'd be doing exactly the same thing he was doing eight bars ago.",
+          "onScreenText": [
+            "BLUES IN F · 150",
+            "bass chair = yours",
+            "watch when I push",
+            "he came up to meet it",
+            "a recording wouldn't"
+          ],
+          "caption": "Walking bass practice where the drummer actually responds to what you play 🎻 #walkingbass #jazzbass #basspractice",
+          "hashtags": [
+            "#walkingbass",
+            "#jazzbass",
+            "#basspractice",
+            "#doublebass",
+            "#jazz"
+          ],
+          "durationTarget": "0:32"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Walking bass practice track that reacts to you.",
+          "script": "Walking bass practice track that actually reacts to what you play.\n\nOne tap mutes the bass and everything else stays live — that's the part that's usually missing. On most play-alongs, muting a part mutes the interaction with it.\n\nBlues in F at 150, Philly Joe on brushes.\n\nThe drums are tracking onset density and where your phrases land. So a line that pushes gets met with more activity, and a line that sits back gets given space.\n\nThat's feedback you can't get from a metronome or from a fixed recording.\n\nFree in guest mode, no signup.",
+          "onScreenText": [
+            "WALKING BASS PRACTICE",
+            "one tap: bass OFF",
+            "everything else stays LIVE",
+            "push → the drums meet you",
+            "free · no signup"
+          ],
+          "caption": "Walking bass practice track: mute the bass, keep the live interaction, and get a drummer who responds to your density and phrasing. Free in guest mode. #walkingbass #bassplayalong #jazzbass #basspractice",
+          "hashtags": [
+            "#walkingbass",
+            "#bassplayalong",
+            "#jazzbass",
+            "#basspractice",
+            "#uprightbass"
+          ],
+          "durationTarget": "0:38"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "TalkBass",
+          "title": "How are you practising walking lines at home, realistically?",
+          "body": "Interested in what people actually do rather than what we all agree we should do.\n\nThe problem as I see it: walking is a reactive job. You're responding to the drummer, to the soloist's density, to whether the tune is building or settling. Almost none of that can be practised against a metronome, which gives you a pulse and nothing else.\n\nPlay-alongs ought to help and mostly don't, for a reason specific to us. Either there's a recorded bass occupying exactly the register and role you want, so you're fighting it, or you mute it and you're left walking against a drummer on tape who is going to play identically whether you're laying it back, driving, or have stopped entirely. The interaction goes out with the bass track.\n\nWhat I've settled on, none of it great:\n\n- Records with the bass panned out where that's possible. Works occasionally, depends entirely on the mix.\n- Drum-only loops. Solves the fighting problem, not the reaction problem.\n- Recording a chorus of myself soloing, then walking behind it. Genuinely useful for learning to respond to a soloist's density, and a hassle to set up every time.\n\nThat third one is the best thing I've found and I do it far less often than I should because of the friction.\n\nWhat's working for people here? Particularly interested in anyone who's found a way to practise responding to a soloist rather than just keeping time, since that's the half of the job that solo practice tends to skip entirely.",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot) where you can drop the bass and keep a responsive rhythm section, so I'm obviously an interested party. The three approaches above are what I actually did before that existed and they're all free. Mods, remove if this is out of bounds.",
+          "painPointAddressed": "Bassists must either fight a recorded bass or mute it and lose all interaction, leaving no way to practise the reactive half of the job.",
+          "subredditRules": "TalkBass is a long-established forum with a commercial member policy — vendors are expected to identify themselves and generally to hold a supporting membership before promoting. Genuine discussion from disclosed builders is usually tolerated.",
+          "postingGuidance": "Check TalkBass's commercial member requirements before posting; if in doubt, contact a moderator first. Keep it a question. Bassists respond well to specifics about register and mix — be concrete."
+        },
+        {
+          "venue": "r/Bass",
+          "title": "The half of walking that solo practice never touches",
+          "body": "Something I only understood after a few years of gigging.\n\nWalking has two halves. There's the construction half — chord tones, approach notes, chromatic connection, making bar lines land. That half is very practisable alone and it's what almost all the material out there teaches.\n\nThen there's the reactive half. How much you play when the soloist thins out. When to stop implying the harmony because the pianist is already doing it. Whether to push into a chorus or hold back. Whether the drummer just did something you should acknowledge.\n\nThat second half is most of what makes a bassist pleasant to play with, and essentially none of us practise it, because you cannot practise reacting to something that does not act.\n\nA metronome gives you a pulse. A recording gives you a fixed performance that will do exactly the same thing whether you play brilliantly or stop entirely. Neither can teach you the reactive half.\n\nThe best free workaround I've found is recording a chorus of yourself soloing — badly is fine — and then walking behind it. Suddenly there's density to respond to, phrases that end in specific places, moments where you should get out of the way. It's clunky to set up and it's still the most useful twenty minutes I've spent on this.\n\nWondering what else people do. And whether teachers here address this explicitly or whether it's another thing we all just absorb on gigs and then can't articulate.",
+          "disclosure": "Disclosure: I'm building a play-along with a responsive rhythm section (Jam-a-Lot), so I'd obviously like people to agree the reactive half matters. The record-yourself trick above costs nothing and is what I'd suggest first regardless.",
+          "painPointAddressed": "Almost all bass pedagogy addresses line construction, while the reactive half of the job goes unpractised because solo practice offers nothing to react to.",
+          "subredditRules": "r/Bass allows educational discussion but removes undisclosed promotion. Posts should stand on their own without requiring a click.",
+          "postingGuidance": "The record-yourself-soloing tip is the load-bearing part — make sure it's specific enough to actually try. Do not link anything."
+        }
+      ]
     }
   ]
 }
