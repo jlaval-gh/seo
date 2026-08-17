@@ -19,7 +19,7 @@ faq:
   - q: "What is the difference between 3-2 and 2-3 clave?"
     a: "Son clave is a two-bar pattern. One bar carries three strokes, the other carries two. In 3-2 the three-stroke bar comes first; in 2-3 the two-stroke bar comes first. The strokes themselves never change, only which bar you start counting from. Which orientation a tune uses is determined by the melody and the harmonic rhythm, not by preference."
   - q: "Is son clave the same as rumba clave?"
-    a: "No. They share the two-stroke side, and both start the three-stroke side on beat one. They differ on the last stroke of the three side: son clave places it on beat four, while rumba clave places it half a beat earlier, on the and of beat three in a two-bar 4/4 count. Substituting one for the other changes the style entirely."
+    a: "No. They share the two-stroke side, and both start the three-stroke side on beat one. They differ on the last stroke of the three side: son clave places it on beat four, while rumba clave delays it to the and of beat four in a two-bar 4/4 count. That delay is what gives rumba its rolling, less resolved feel. Substituting one for the other changes the style entirely."
   - q: "Does bossa nova actually use clave?"
     a: "Brazilian musicians generally do not use the Afro-Cuban clave concept the way Cuban musicians do, and many object to the term bossa clave. What is true is that bossa comping is organized around a repeating two-bar syncopated figure, and teaching that figure through son clave is a practical shortcut for players coming from a jazz background."
   - q: "Should bossa nova eighth notes be swung?"
@@ -57,7 +57,7 @@ Son clave is an Afro-Cuban rhythmic cell. It is a two-bar pattern in 4/4 with fi
 
 The three-stroke bar places strokes on **beat 1, the "and" of beat 2, and beat 4**. The two-stroke bar places strokes on **beat 2 and beat 3**. That is the whole pattern. When the three-stroke bar comes first, the orientation is called **3-2**. When the two-stroke bar comes first, it is **2-3**. Nothing about the strokes changes — only the starting point.
 
-Rumba clave is a different cell and should not be confused with it. Rumba shares the two-stroke side and also begins the three-stroke side on beat 1, but the third stroke of the three side lands half a beat earlier than in son clave — on the "and" of beat 3 rather than on beat 4. Small difference on paper, entirely different music.
+Rumba clave is a different cell and should not be confused with it. Rumba shares the two-stroke side and also begins the three-stroke side on beat 1, but the third stroke of the three side lands half a beat later than in son clave — on the "and" of beat 4 rather than on beat 4 itself. That delayed stroke is what gives rumba its rolling, unresolved push. Small difference on paper, entirely different music.
 
 Now the part most method books skip: **Brazilian music does not use clave the way Cuban music does.** Bossa nova grew out of samba and choro, and plenty of Brazilian musicians find the phrase "bossa clave" irritating and imported. What is true, and what makes the concept useful anyway, is that bossa comping is built on a repeating **two-bar** syncopated figure, and a jazz player who already knows son clave has a ready-made scaffold for internalizing that two-bar length. Use the scaffold, but do not go to Rio and tell anyone that bossa is in 3-2.
 
@@ -119,7 +119,7 @@ Son clave is a two-bar pattern. One bar carries three strokes, the other carries
 
 ### Is son clave the same as rumba clave?
 
-No. They share the two-stroke side, and both start the three-stroke side on beat one. They differ on the last stroke of the three side: son clave places it on beat four, while rumba clave places it half a beat earlier, on the and of beat three in a two-bar 4/4 count. Substituting one for the other changes the style entirely.
+No. They share the two-stroke side, and both start the three-stroke side on beat one. They differ on the last stroke of the three side: son clave places it on beat four, while rumba clave delays it to the and of beat four in a two-bar 4/4 count. That delay is what gives rumba its rolling, less resolved feel. Substituting one for the other changes the style entirely.
 
 ### Does bossa nova actually use clave?
 
