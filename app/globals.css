@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 antialiased;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-ink-700 bg-ink-900 p-5 shadow-lg shadow-black/30;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium;
+  }
+
+  .chip-utility {
+    @apply border-emerald-500/40 bg-emerald-500/10 text-emerald-300;
+  }
+
+  .chip-disruption {
+    @apply border-warm-400/40 bg-warm-400/10 text-warm-300;
+  }
+
+  .chip-education {
+    @apply border-sky-500/40 bg-sky-500/10 text-sky-300;
+  }
+
+  .chip-muted {
+    @apply border-ink-600 bg-ink-800 text-slate-400;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-ink-600 bg-ink-800 px-3.5 py-2
+           text-sm font-medium text-slate-200 transition hover:border-warm-500/60 hover:bg-ink-700
+           focus:outline-none focus:ring-2 focus:ring-warm-500/50 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-primary {
+    @apply border-warm-500 bg-warm-500 text-ink-950 hover:border-warm-400 hover:bg-warm-400;
+  }
+
+  .input {
+    @apply w-full rounded-lg border border-ink-600 bg-ink-950 px-3 py-2 text-sm text-slate-200
+           placeholder:text-slate-500 focus:border-warm-500/60 focus:outline-none focus:ring-1 focus:ring-warm-500/40;
+  }
+
+  .label {
+    @apply mb-1 block text-xs font-semibold uppercase tracking-wide text-slate-400;
+  }
+
+  .table-wrap {
+    @apply overflow-x-auto rounded-xl border border-ink-700;
+  }
+
+  .nav-link {
+    @apply rounded-lg px-3 py-2 text-sm font-medium text-slate-400 transition hover:bg-ink-800 hover:text-slate-100;
+  }
+
+  .nav-link-active {
+    @apply bg-ink-800 text-warm-300;
+  }
+}
+
+/* ---- rendered markdown ---- */
+.prose-jam {
+  @apply text-slate-300;
+}
+.prose-jam h1 {
+  @apply mb-4 mt-8 text-3xl font-bold text-slate-100;
+}
+.prose-jam h2 {
+  @apply mb-3 mt-8 border-b border-ink-700 pb-2 text-2xl font-semibold text-slate-100;
+}
+.prose-jam h3 {
+  @apply mb-2 mt-6 text-lg font-semibold text-warm-300;
+}
+.prose-jam p {
+  @apply my-4 leading-7;
+}
+.prose-jam ul {
+  @apply my-4 list-disc space-y-1 pl-6;
+}
+.prose-jam ol {
+  @apply my-4 list-decimal space-y-1 pl-6;
+}
+.prose-jam a {
+  @apply text-warm-300 underline underline-offset-2 hover:text-warm-200;
+}
+.prose-jam strong {
+  @apply font-semibold text-slate-100;
+}
+.prose-jam blockquote {
+  @apply my-4 border-l-4 border-warm-500/50 bg-ink-900 py-2 pl-4 italic text-slate-400;
+}
+.prose-jam code {
+  @apply rounded bg-ink-800 px-1.5 py-0.5 font-mono text-sm text-warm-200;
+}
+.prose-jam pre {
+  @apply my-4 overflow-x-auto rounded-lg border border-ink-700 bg-ink-950 p-4;
+}
+.prose-jam table {
+  @apply my-6 w-full border-collapse text-sm;
+}
+.prose-jam th {
+  @apply border border-ink-700 bg-ink-800 px-3 py-2 text-left font-semibold text-slate-200;
+}
+.prose-jam td {
+  @apply border border-ink-700 px-3 py-2 align-top;
+}
+.prose-jam hr {
+  @apply my-8 border-ink-700;
+}
+
+.yt-embed {
+  @apply relative my-6 h-0 overflow-hidden rounded-xl border border-ink-700;
+  padding-bottom: 56.25%;
+}
+.yt-embed iframe {
+  @apply absolute left-0 top-0 h-full w-full;
+}
+.yt-placeholder {
+  @apply my-6 rounded-xl border border-dashed border-ink-600 bg-ink-900 p-6 text-center text-sm text-slate-400;
+}

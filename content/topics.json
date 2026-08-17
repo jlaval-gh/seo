@@ -1,0 +1,235 @@
+{
+  "$schema": "./schema/topics.schema.json",
+  "generatedBy": "orchestrator",
+  "description": "Canonical topic spine for Jam-a-Lot content production. Every downstream asset (video package, social pack, thumbnail prompt, blog post) keys off the `slug` field defined here. Do not rename slugs without regenerating dependents.",
+  "product": {
+    "name": "Jam-a-Lot",
+    "appUrl": "https://jamalong.vercel.app/",
+    "youtubeChannel": "https://www.youtube.com/@jamalot-jazz",
+    "channelHandle": "@jamalot-jazz",
+    "demoTunes": ["Blues in F", "Oleo", "Mr. P.C."]
+  },
+  "intents": {
+    "utility": "High-Utility Practice — user wants a backing track / practice tool right now.",
+    "disruption": "Competitor Disruption — user is evaluating or frustrated with an incumbent.",
+    "education": "Technique & Educational — user wants to learn a concept or drill."
+  },
+  "topics": [
+    {
+      "slug": "backing-track-that-listens",
+      "workingTitle": "The Backing Track That Actually Listens To You",
+      "intent": "utility",
+      "primaryKeyword": "interactive jazz play along",
+      "format": "long",
+      "feature": "listening-band",
+      "priority": 1
+    },
+    {
+      "slug": "trading-fours-drummer",
+      "workingTitle": "Trading 4s With An AI Drummer That Answers Your Phrases",
+      "intent": "utility",
+      "primaryKeyword": "practice trading 4s",
+      "format": "long",
+      "feature": "trading",
+      "priority": 1
+    },
+    {
+      "slug": "ireal-pro-alternative",
+      "workingTitle": "iReal Pro Alternatives: Why The Robot Band Never Swings",
+      "intent": "disruption",
+      "primaryKeyword": "ireal pro alternative",
+      "format": "long",
+      "feature": "realism",
+      "priority": 1
+    },
+    {
+      "slug": "band-in-a-box-web-alternative",
+      "workingTitle": "Band-in-a-Box Web Alternative — No 100GB Install",
+      "intent": "disruption",
+      "primaryKeyword": "band in a box web alternative",
+      "format": "long",
+      "feature": "lightweight",
+      "priority": 1
+    },
+    {
+      "slug": "jamzone-edit-chord-charts",
+      "workingTitle": "Editing Chord Charts Jamzone Won't Let You Touch",
+      "intent": "disruption",
+      "primaryKeyword": "jamzone edit chord charts",
+      "format": "long",
+      "feature": "chart-editing",
+      "priority": 2
+    },
+    {
+      "slug": "blue-bossa-backing-track",
+      "workingTitle": "Blue Bossa Backing Track With Real Clave And Drums",
+      "intent": "utility",
+      "primaryKeyword": "blue bossa backing track with drums",
+      "format": "long",
+      "feature": "latin",
+      "priority": 1
+    },
+    {
+      "slug": "solo-over-2-5-1",
+      "workingTitle": "How To Solo Over A 2-5-1 (Without Running Patterns)",
+      "intent": "education",
+      "primaryKeyword": "how to solo over 2 5 1",
+      "format": "long",
+      "feature": "education",
+      "priority": 1
+    },
+    {
+      "slug": "bossa-nova-clave-practice",
+      "workingTitle": "Bossa Nova Clave Practice That Fixes Your Time",
+      "intent": "education",
+      "primaryKeyword": "bossa nova clave practice",
+      "format": "long",
+      "feature": "latin",
+      "priority": 2
+    },
+    {
+      "slug": "call-and-response-fills",
+      "workingTitle": "Leave A Gap — The Band Fills It (Call & Response)",
+      "intent": "utility",
+      "primaryKeyword": "call and response jazz practice",
+      "format": "short",
+      "feature": "listening-band",
+      "priority": 1
+    },
+    {
+      "slug": "piano-comping-voice-leading",
+      "workingTitle": "Two-Hand Comping With Real Voice Leading",
+      "intent": "education",
+      "primaryKeyword": "jazz piano comping voice leading",
+      "format": "long",
+      "feature": "piano",
+      "priority": 2
+    },
+    {
+      "slug": "transpose-any-key-instantly",
+      "workingTitle": "Transpose Any Standard Instantly — No Artifacts",
+      "intent": "utility",
+      "primaryKeyword": "transpose jazz standard any key",
+      "format": "short",
+      "feature": "transposition",
+      "priority": 2
+    },
+    {
+      "slug": "text-to-chart-editing",
+      "workingTitle": "Type A Chord Chart In 20 Seconds",
+      "intent": "utility",
+      "primaryKeyword": "type chord chart online",
+      "format": "short",
+      "feature": "chart-editing",
+      "priority": 2
+    },
+    {
+      "slug": "improvisation-timing-drills",
+      "workingTitle": "3 Timing Drills That Expose Your Weak Bar",
+      "intent": "education",
+      "primaryKeyword": "jazz improvisation timing drills",
+      "format": "long",
+      "feature": "education",
+      "priority": 2
+    },
+    {
+      "slug": "rhythm-changes-oleo",
+      "workingTitle": "Rhythm Changes At Tempo — Oleo Walkthrough",
+      "intent": "utility",
+      "primaryKeyword": "rhythm changes backing track",
+      "format": "long",
+      "feature": "catalog",
+      "priority": 1
+    },
+    {
+      "slug": "blues-in-f-beginner",
+      "workingTitle": "Your First Jazz Blues — Blues In F From Zero",
+      "intent": "education",
+      "primaryKeyword": "jazz blues in f backing track",
+      "format": "long",
+      "feature": "catalog",
+      "priority": 1
+    },
+    {
+      "slug": "mr-pc-minor-blues",
+      "workingTitle": "Mr. P.C. — Minor Blues At 280 BPM",
+      "intent": "utility",
+      "primaryKeyword": "mr pc backing track",
+      "format": "short",
+      "feature": "catalog",
+      "priority": 2
+    },
+    {
+      "slug": "drummer-avatars-explained",
+      "workingTitle": "Philly Joe vs Elvin vs Tony vs Max — Pick Your Drummer",
+      "intent": "utility",
+      "primaryKeyword": "jazz drummer styles comparison",
+      "format": "long",
+      "feature": "trading",
+      "priority": 1
+    },
+    {
+      "slug": "dynamics-tracking-demo",
+      "workingTitle": "Play Softer — Watch The Band Follow You Down",
+      "intent": "utility",
+      "primaryKeyword": "backing track that follows dynamics",
+      "format": "short",
+      "feature": "listening-band",
+      "priority": 1
+    },
+    {
+      "slug": "motif-catching",
+      "workingTitle": "The Band Caught My Lick (Motif Catching Demo)",
+      "intent": "utility",
+      "primaryKeyword": "ai jazz accompaniment",
+      "format": "short",
+      "feature": "listening-band",
+      "priority": 1
+    },
+    {
+      "slug": "montuno-voicings",
+      "workingTitle": "Authentic Montuno Voicings, Not Piano Mush",
+      "intent": "education",
+      "primaryKeyword": "montuno piano voicings practice",
+      "format": "long",
+      "feature": "latin",
+      "priority": 3
+    },
+    {
+      "slug": "practice-without-a-band",
+      "workingTitle": "How To Practice Jazz When You Have No Band",
+      "intent": "education",
+      "primaryKeyword": "how to practice jazz without a band",
+      "format": "long",
+      "feature": "education",
+      "priority": 1
+    },
+    {
+      "slug": "guitar-comping-along",
+      "workingTitle": "Guitarists: Stop Comping For A Metronome",
+      "intent": "utility",
+      "primaryKeyword": "jazz guitar backing track interactive",
+      "format": "long",
+      "feature": "listening-band",
+      "priority": 2
+    },
+    {
+      "slug": "bass-walking-practice",
+      "workingTitle": "Walk A Line Against A Band That Reacts",
+      "intent": "utility",
+      "primaryKeyword": "walking bass practice track",
+      "format": "short",
+      "feature": "listening-band",
+      "priority": 2
+    },
+    {
+      "slug": "free-jazz-play-along-browser",
+      "workingTitle": "3 Free Play-Alongs, No Signup, In Your Browser",
+      "intent": "utility",
+      "primaryKeyword": "free jazz play along online",
+      "format": "short",
+      "feature": "lightweight",
+      "priority": 1
+    }
+  ]
+}
