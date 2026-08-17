@@ -1486,6 +1486,208 @@
           "postingGuidance": "Frame as a question, not a lesson. Weekday evenings do well. Engage with replies about other tunes rather than steering back to any product."
         }
       ]
+    },
+    {
+      "topicSlug": "blues-in-f-beginner",
+      "youtubeCommunity": {
+        "post": "For anyone at the very start of this — what was the first jazz tune you learned properly?\n\nMine was a blues in F, and I still think it's the right answer for most people. Twelve bars, the changes teach you the ii-V motion you'll use forever, and you can play something genuinely musical on it inside a week.\n\nThe thing nobody told me early enough: you don't have to fill the bars. I spent my first year playing continuously because silence felt like failure. Learning to stop at the end of bar four and let something else happen did more for my playing than any lick I learned that year.",
+        "poll": {
+          "question": "What was your first jazz tune?",
+          "options": [
+            "A blues (any key)",
+            "Autumn Leaves",
+            "Take the A Train",
+            "Something else entirely"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Beginners: stop trying to fill every bar.",
+          "script": "Beginners — stop trying to fill every bar.\n\nHere's a solo over a blues in F. Three or four notes a bar. That's it.\n\nThat's a real solo. Space isn't the thing you do before you're good enough to fill it.\n\nAnd watch this. I'm going to stop.\n\n[stops — drums fill the gap]\n\nSomething filled it. Do that twenty times and silence stops feeling like failure and starts feeling like part of the phrase.",
+          "onScreenText": [
+            "STOP FILLING EVERY BAR",
+            "3-4 notes a bar",
+            "this IS the solo",
+            "now watch — I stop",
+            "…and it answers"
+          ],
+          "caption": "The most common beginner habit: playing continuously out of nerves. #jazz #beginnerjazz #jazzblues #practicetips",
+          "hashtags": [
+            "#jazz",
+            "#beginnerjazz",
+            "#jazzblues",
+            "#practicetips",
+            "#learnjazz"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "The twelve bars everything else is built on.",
+          "script": "The twelve bars everything else is built on.\n\nF7. B-flat seven — that's the quick change. Back to F7. C minor seven to F7.\n\nB-flat seven, B diminished — don't analyse that one, just hear that it wants to go back to F. F7. D7.\n\nG minor seven, C7 — there's your two-five. Then F7 D7, G minor seven C7, and round again.\n\nThat turnaround is the most transferable four bars in jazz. You'll meet it in a hundred tunes.",
+          "onScreenText": [
+            "12 BARS · BLUES IN F",
+            "F7 · Bb7 · F7 · Cm7-F7",
+            "Bb7 · Bdim7 · F7 · D7",
+            "Gm7 · C7 · F7-D7 · Gm7-C7",
+            "learn this turnaround"
+          ],
+          "caption": "Jazz blues in F, bar by bar. Learn these twelve and half the repertoire opens up 🎷 #jazzblues #jazztheory #bluesinf",
+          "hashtags": [
+            "#jazzblues",
+            "#jazztheory",
+            "#bluesinf",
+            "#jazzstandards",
+            "#musictheory"
+          ],
+          "durationTarget": "0:33"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Jazz blues in F backing track — your first jazz tune, explained.",
+          "script": "Jazz blues in F backing track — your first jazz tune.\n\nTwelve bars. F7, B-flat seven, F7, C minor seven to F7. Then B-flat seven, B diminished, F7, D7. Then G minor seven, C7, and the turnaround: F7 D7, G minor seven C7.\n\nStart at 100 BPM, not 160. Play three or four notes a bar — that's a real solo, not a warm-up.\n\nThen leave a gap at the end of bar four and let the drums answer it. That's how you learn call and response by feel instead of by instruction.\n\nBlues in F is free in guest mode, no account.",
+          "onScreenText": [
+            "JAZZ BLUES IN F",
+            "12 bars · the foundation",
+            "start at 100 BPM",
+            "3-4 notes a bar is fine",
+            "FREE · no signup"
+          ],
+          "caption": "Jazz blues in F backing track for beginners — full changes, starting tempo, and why leaving space matters more than licks. Free in guest mode. #jazzblues #beginnerjazz #backingtrack #bluesinf",
+          "hashtags": [
+            "#jazzblues",
+            "#beginnerjazz",
+            "#backingtrack",
+            "#bluesinf",
+            "#jazzforbeginners"
+          ],
+          "durationTarget": "0:39"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/musicians",
+          "title": "Teaching beginners: the space problem is bigger than the notes problem",
+          "body": "I've been teaching beginners on and off for a while and I've become convinced we get the order wrong.\n\nAlmost every new improviser plays continuously. Not because they have too much to say — the opposite. Silence feels like failure, like the moment where everyone realises you've run out. So they fill every bar, and because they're filling every bar they never develop phrasing, and because they never develop phrasing they sound like they're running exercises rather than playing music.\n\nWe respond to this by teaching more material. More scales, more licks, more substitutions. Which makes it worse, because now they have more to fill with.\n\nWhat's worked much better for me is making the silence do something. Have them play four bars and stop — and have something happen in the gap. A teacher playing a fill works. A drummer works. Anything that makes the space feel occupied rather than empty.\n\nAfter about twenty repetitions of that, something clicks and they stop panicking in the rests. I've had students make more progress in a fortnight of this than in six months of new vocabulary.\n\nThe related point: start them at 100 BPM, not 160. Fast tempos let a beginner hide behind momentum. Slow tempos expose the phrasing, which is the thing you're actually trying to build.\n\nInterested in what other teachers here do about this specifically. It feels like an under-discussed part of early jazz teaching.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along app with a rhythm section that answers phrase gaps — so the 'make the silence do something' idea is obviously self-serving coming from me. A teacher with a piano does the same job and costs nothing. Mods, remove if unwelcome.",
+          "painPointAddressed": "Beginners play continuously because silence feels like failure, and teachers respond by adding vocabulary, which compounds the problem.",
+          "subredditRules": "r/musicians allows discussion of tools when framed as genuine advice and requires disclosed affiliation. Posts that read as advertising are removed.",
+          "postingGuidance": "Frame from the teaching side, not the product side. Best posted when the sub is active midweek. Answer teaching questions in replies without redirecting to any tool."
+        },
+        {
+          "venue": "r/Guitar",
+          "title": "If you're moving from blues into jazz, learn a jazz blues in F first",
+          "body": "Posting this because I see the 'how do I get into jazz' question here regularly and the answers tend to send people to Autumn Leaves or a scale chart.\n\nIf you already play blues, the fastest bridge is a jazz blues, and F is the useful key because that's what horn players will call.\n\nThe changes: F7, Bb7, F7, Cm7-F7 / Bb7, Bdim7, F7, D7 / Gm7, C7, F7-D7, Gm7-C7.\n\nWhat's different from a straight blues, and why it matters for a guitarist:\n\n- Bar 2 goes to the four chord (the 'quick change'). Small thing, changes the whole character.\n- Bar 4 is a little ii-V setting up bar 5. This is your first ii-V and you'll use that motion forever.\n- Bar 6 is a diminished passing chord. Don't analyse it early on, just hear that it pulls back to F.\n- Bars 9-12 are a ii-V plus a turnaround. That turnaround shows up in an enormous number of standards, so learning it here pays off repeatedly.\n\nPractical advice from having got this wrong myself: start at 100 BPM. Everyone starts at 160 because that feels like jazz tempo, and at 160 you can hide behind momentum and never notice your phrasing is nonexistent. At 100 there is nowhere to go.\n\nAnd play less than you think. Three or four notes a bar over these changes, placed well, sounds far more like jazz than a stream of eighth notes from the F blues scale.\n\nHappy to expand on any of the changes if useful.",
+          "disclosure": "Disclosure: I make a play-along app called Jam-a-Lot, so treat my opinions about practice tools accordingly. Everything above works with any backing track, or with a friend on piano.",
+          "painPointAddressed": "Blues guitarists wanting to move into jazz get pointed at standards or scale charts rather than the form that bridges what they already know.",
+          "subredditRules": "r/Guitar removes undisclosed self-promotion and dislikes posts whose main purpose is a link. Educational content is welcome when the substance is in the post itself.",
+          "postingGuidance": "Keep the whole lesson inside the post so it stands alone with no link. Expect pushback on key choice — answer it musically (horn keys) rather than defensively."
+        }
+      ]
+    },
+    {
+      "topicSlug": "mr-pc-minor-blues",
+      "youtubeCommunity": {
+        "post": "Tempo confession thread.\n\nWhat's the fastest tune you can actually hold — not survive, hold — all the way through a chorus without losing the form?\n\nMr. P.C. is the usual benchmark for this and I think it's a fair one. Twelve bars of C minor is not harmonically demanding. At 280 the challenge stops being the changes and becomes purely whether you know where you are.\n\nBe honest. Nobody's checking.",
+        "poll": {
+          "question": "Fastest tempo you can genuinely hold a chorus at?",
+          "options": [
+            "Under 180",
+            "180–220",
+            "220–260",
+            "260+"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "280 BPM. Twelve bars. Nowhere to hide.",
+          "script": "280 BPM. Mr. P.C. Twelve bars of C minor.\n\nAt this tempo the changes aren't the hard part. Holding the form is.\n\nNow watch — I'm going to play less.\n\n[thins out to long notes]\n\nIt came down with me. That's the band tracking how much I'm actually playing.\n\nA fixed recording would still be shouting at me right now, and I'd be the one having to adjust.",
+          "onScreenText": [
+            "280 BPM",
+            "MR. P.C.",
+            "the form is the hard part",
+            "watch — I play less",
+            "it came down with me"
+          ],
+          "caption": "Coltrane's minor blues at 280 and the rhythm section still follows you down. #jazz #coltrane #minorblues #fasttempo",
+          "hashtags": [
+            "#jazz",
+            "#coltrane",
+            "#minorblues",
+            "#fasttempo",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:26"
+        },
+        {
+          "platform": "reels",
+          "hook": "Can you hold 280?",
+          "script": "Can you hold 280?\n\nNot survive it. Hold it. Know where bar nine is without counting.\n\nMr. P.C. Twelve bars, C minor, Coltrane's blues. The changes are simple on purpose — that's what makes it a tempo test rather than a harmony test.\n\nMost people can play fast. Fewer can play fast and still know exactly where they are on the form at bar eleven.\n\nThat's the whole exercise.",
+          "onScreenText": [
+            "CAN YOU HOLD 280?",
+            "not survive — HOLD",
+            "12 bars · C minor",
+            "the changes are simple on purpose",
+            "do you know where bar 9 is?"
+          ],
+          "caption": "Mr. P.C. is a form test disguised as a tempo test 🥁 Free in guest mode. #minorblues #coltrane #jazzstandards",
+          "hashtags": [
+            "#minorblues",
+            "#coltrane",
+            "#jazzstandards",
+            "#jazz",
+            "#practice"
+          ],
+          "durationTarget": "0:30"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Mr. P.C. backing track — minor blues at 280 BPM.",
+          "script": "Mr. P.C. backing track. Coltrane's minor blues, twelve bars in C minor, at 280.\n\nIt's a fast minor blues and the changes are deliberately simple, which is exactly what makes it useful. At this tempo you're not being tested on harmony — you're being tested on whether you actually know the form or you've just been following it.\n\nPractice tip: step up in twenty BPM increments and drop back twenty the moment it stops being clean. Grinding at a tempo you can't hold just rehearses the mistake at speed.\n\nMr. P.C. is one of three tunes free in guest mode. No signup.",
+          "onScreenText": [
+            "MR. P.C. · 280 BPM",
+            "12 bars · C minor",
+            "a FORM test, not a harmony test",
+            "step 20 BPM at a time",
+            "free in guest mode"
+          ],
+          "caption": "Mr. P.C. backing track at 280 BPM — Coltrane's minor blues in C minor. Free in guest mode, no signup. #mrpc #coltrane #minorblues #jazzbackingtrack",
+          "hashtags": [
+            "#mrpc",
+            "#coltrane",
+            "#minorblues",
+            "#jazzbackingtrack",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:37"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/jazzdrums",
+          "title": "Fast minor blues: at what point does the tempo stop being the variable?",
+          "body": "Something I keep running into and would value the perspective of people who spend more time behind the kit than I do.\n\nOn a fast minor blues — Mr. P.C. is the obvious reference — there's a tempo somewhere around 260 to 280 where the thing being tested stops being technique and starts being form retention. The changes are twelve bars of C minor, so there is essentially no harmonic load. And yet plenty of very capable players get to bar nine and you can hear them counting.\n\nMy question for drummers specifically: how much are you consciously marking the form at those tempos, and how much are you deliberately not marking it?\n\nI ask because the horn players I've talked to about this are split. Some want the drums spelling out the form clearly at speed. Others say that's a crutch and they'd rather the drums broke the time up and forced them to hold it themselves.\n\nAnd a related one: does the answer change between a rehearsal and a gig? I could see wanting the crutch on the stand and not wanting it in the practice room.\n\nGenuinely curious. This feels like one of those things where the drummers' view and the horn players' view have never actually been compared.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along with selectable drummer styles, so I have an obvious interest in how people answer this. I'm asking because the answers would change how I think about it, not to pitch anything.",
+          "painPointAddressed": "At very fast tempos on simple changes, the real difficulty is form retention, and players disagree about whether drums should mark the form or force independence.",
+          "subredditRules": "r/jazzdrums is a small, specialist community that values technical discussion and is quick to spot marketing. Self-promotion needs to be disclosed and secondary to a real question.",
+          "postingGuidance": "Ask something you actually want answered and be prepared to be told you're wrong. Do not link the product. Reply substantively to drummers who answer — this community rewards follow-up."
+        },
+        {
+          "venue": "r/Jazz",
+          "title": "Mr. P.C. is a form test wearing a tempo test's clothes",
+          "body": "A thought after spending a couple of weeks on this tune specifically.\n\nMr. P.C. is twelve bars of C minor. Harmonically it is about as undemanding as jazz repertoire gets — that's not a criticism, it's the design. Which means at 280 you are not being tested on your changes. You're being tested on whether you know the form or whether you've been following it.\n\nThose are very different things and most of us can't tell which one we're doing until the cues get removed. Follow the form and you're relying on the bass outlining it, the drums marking the top, the harmony telling you where you are. Hold the form and you'd still know where bar nine was if everyone else stopped.\n\nWhat I found useful was practising it with the drums breaking the time up rather than marking it. Deeply unpleasant for the first week. Then it stops being unpleasant, and that's the point at which you've actually learned it.\n\nThe other thing: step the tempo in twenty BPM increments and go back down twenty the moment it stops being clean. I spent years grinding at tempos I couldn't hold on the theory that it would eventually come. It didn't. I was just rehearsing the mistake at speed, and getting very good at a version of the tune where I was slightly lost.\n\nAnyone got a better diagnostic for 'do I actually know this form'? The only other one I've found is trying to sing the bass line while playing.",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot). The practice ideas above don't need it — a metronome and some discipline covers all of it.",
+          "painPointAddressed": "Players cannot tell whether they know a form or are merely following external cues until those cues are removed.",
+          "subredditRules": "r/Jazz limits self-promotion and prefers genuine discussion. Disclosed affiliation in a closing line is generally accepted when the post is substantive.",
+          "postingGuidance": "End with a real question so the thread has somewhere to go. Avoid product links entirely. Weekday evenings perform best."
+        }
+      ]
     }
   ]
 }
