@@ -28,6 +28,7 @@ const config: Config = {
           600: '#4d5f7a',
         },
         warm: {
+          200: '#ffe4b8',
           300: '#ffd08a',
           400: '#ffb454',
           500: '#f59027',

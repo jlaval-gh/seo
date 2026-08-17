@@ -1,0 +1,659 @@
+{
+  "generatedAt": "2026-08-17T07:39:12.818Z",
+  "voiceGuide": {
+    "tone": "A working jazz musician talking to other working musicians. Specific over sweeping: name the tune, the tempo, the bar where it falls apart. Dry humor is fine, hype is not. We describe what the app does and let the reader decide whether that solves their problem. Short sentences next to long ones. No exclamation-point stacking.",
+    "doList": [
+      "Name real tunes, real tempos, real bar numbers (the bridge of Oleo at 260, bar 9 of a Bb blues, the ii-V into the last A).",
+      "Describe drummer behaviour in drummer language: press rolls, triplet wash, hi-hat on all four, melodic tom answers.",
+      "Lead with the practice problem, then mention the tool only if it actually addresses that problem.",
+      "Use the signature short-form angle 'POV: your backing track actually listens to your phrases' as a hook family, varied per platform.",
+      "Say what the app cannot do when it is relevant. Honest limits build more trust than feature lists.",
+      "Tailor per platform: TikTok is raw and fast, Reels is musical and polished, Shorts is keyword-forward and searchable.",
+      "Point to the three free guest-mode tunes (Blues in F, Oleo, Mr. P.C.) as a way to test the claim rather than as a sales offer.",
+      "Disclose affiliation in every forum or community post, before the link, in plain language."
+    ],
+    "dontList": [
+      "No 'game-changer', 'dive in', 'unlock', 'revolutionize', 'level up', 'the future of practice', 'say goodbye to'.",
+      "No invented user counts, testimonials, review quotes, awards, download numbers, or press mentions.",
+      "No fake scarcity or urgency: no countdowns, no 'limited spots', no 'closing soon'.",
+      "No claims beyond the documented feature set (listening band L0-L4, trading 4s and 8s, two-hand comping and voice leading, clave and montuno voicings, text-to-chart editing, transposition, 1,000+ catalog standards, browser-based and under 500MB on device).",
+      "Never trash a competitor's users. Criticise the design tradeoff, not the person who bought it.",
+      "Never post as an anonymous happy customer. No sockpuppets, no 'I found this cool app' framing.",
+      "No walls of hashtags on Reels or Shorts, and no hashtag stuffing unrelated to the clip.",
+      "No emoji in forum posts. Sparing at most elsewhere."
+    ],
+    "disclosurePolicy": "Every post on a forum, subreddit, or third-party community carries a plain-language disclosure that I build Jam-a-Lot, placed in the post body itself and never only in a profile or a comment reply. The wording names the product and invites moderator removal, e.g. 'Disclosure: I build Jam-a-Lot, so I have an obvious bias here. Mods, remove this if it crosses the line.' The post must be worth reading with the link stripped out; if it is not, it does not get posted. Where a subreddit has a self-promotion ratio or a dedicated promo thread, we honour it and post there instead. We do not upvote our own threads from other accounts, do not seed comments, and do not post the same text to two venues on the same day."
+  },
+  "packs": [
+    {
+      "topicSlug": "backing-track-that-listens",
+      "youtubeCommunity": {
+        "post": "Question for the practice-room crowd.\n\nWhen you play with an actual rhythm section, most of what you learn has nothing to do with the changes. It is the drummer leaning in when you push, the piano thinning out to two notes when you play something quiet, the bass leaving a hole because you left one first. None of that survives a fixed audio file.\n\nSo here is what I have been chasing: a play-along that takes the microphone signal and reads four things off it in real time - how loud you are, how many notes you are putting down per bar, where you are sitting in your register, and how long your phrase gaps are. Five reaction levels, L0 through L4. At L0 it stays out of your way. At L4 it is answering you.\n\nThe test I use is a chorus of Blues in F where I deliberately play eight bars of nothing but half notes in the low register. If the band does not come down with me, the whole idea is worthless.\n\nCurious what everyone else measures a play-along by. Free to try three tunes in guest mode, no signup: https://jamalong.vercel.app/",
+        "poll": {
+          "question": "What kills a backing track for you fastest?",
+          "options": [
+            "It never reacts to my dynamics",
+            "The drums loop identically every chorus",
+            "I can't edit the chart",
+            "It's a 100GB install for one tune"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "POV: your backing track actually listens to your phrases.",
+          "script": "POV: your backing track actually listens to your phrases.\n\nWatch. I'm gonna play loud. Band comes up with me. Now I drop to almost nothing - and there it goes, piano thins out, drummer moves to the hi-hat.\n\nThat's not a mix fader. There's no fader. It's the mic on my laptop reading how hard I'm playing and how many notes I'm putting down.\n\nNow the part that got me. I stop. Just leave a bar and a half of silence.\n\nThat fill? Nobody programmed that. I left a hole and it filled it.\n\nBlues in F, free, in the browser. Link in bio.",
+          "onScreenText": [
+            "no mixer. no faders.",
+            "playing LOUD -> band leans in",
+            "playing SOFT -> band comes down",
+            "now I stop playing entirely",
+            "it filled the gap",
+            "browser. free. no signup."
+          ],
+          "caption": "The mic is doing all of this. Blues in F, guest mode, no account. #jazz #practiceroom",
+          "hashtags": [
+            "#jazz",
+            "#jazzpractice",
+            "#backingtrack",
+            "#improvisation",
+            "#saxtok",
+            "#musicianlife"
+          ],
+          "durationTarget": "0:24"
+        },
+        {
+          "platform": "reels",
+          "hook": "This backing track is listening to me through the mic.",
+          "script": "This backing track is listening to me through the mic. Let me show you what that means.\n\nBlues in F. Standard changes. I'm going to play a phrase - and then leave a gap where a real band would answer me.\n\n(phrase, then silence)\n\nThere. Snare answer, right in the hole. I didn't trigger it. I just stopped playing.\n\nSecond thing. Register. When I move down into the bottom of the horn, the piano moves out of the way - fewer notes, lower voicings, more space underneath me.\n\nThird thing, and this is the one I keep testing. Dynamics. Same chorus, played at a whisper.\n\n(soft phrase)\n\nThe whole band came down. That's four inputs it's tracking: level, note density, register, phrase gaps.\n\nIt's a browser tab. Nothing to install.",
+          "onScreenText": [
+            "Blues in F",
+            "1. leave a gap -> it answers",
+            "2. drop register -> piano opens up",
+            "3. play soft -> band follows down",
+            "level / density / register / gaps",
+            "runs in a browser tab"
+          ],
+          "caption": "Four things it reads off the mic: how loud you play, how many notes per bar, where you sit in the register, how long you leave the gaps. Blues in F is one of three free tunes in guest mode.",
+          "hashtags": [
+            "#jazz",
+            "#jazzimprovisation",
+            "#practicesession",
+            "#musicianlife",
+            "#playalong"
+          ],
+          "durationTarget": "0:38"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Interactive jazz play along - here's the difference in ten seconds.",
+          "script": "Interactive jazz play along. Here's the difference from a normal backing track in ten seconds.\n\nA normal jazz backing track is a finished audio file. It sounds the same whether you're playing or asleep.\n\nThis one uses your microphone. Four inputs: your volume, your note density, your pitch register, and the length of your phrase gaps.\n\nLeave a gap - you get a fill. Play quieter - the band comes down. Reaction level goes from L0, totally passive, up to L4, where it's answering every phrase.\n\nThree free tunes in the browser: Blues in F, Oleo, Mr. P.C. No signup, no install.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "INTERACTIVE JAZZ PLAY ALONG",
+            "normal track = fixed audio file",
+            "this = microphone input",
+            "volume + density + register + gaps",
+            "L0 passive ... L4 fully reactive",
+            "free: Blues in F / Oleo / Mr. P.C."
+          ],
+          "caption": "Interactive jazz play along that reacts to your microphone in real time. Three standards free in guest mode, browser-based, nothing to install.",
+          "hashtags": [
+            "#interactivejazzplayalong",
+            "#jazzbackingtrack",
+            "#jazzpractice",
+            "#howtoimprovise",
+            "#jazzstandards"
+          ],
+          "durationTarget": "0:32"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "The thing play-alongs can't teach you is how a rhythm section responds to space",
+          "body": "I've been thinking about why players who only practice with backing tracks often sound stiff the first time they get on a real gig, and I don't think it's the changes. Everyone learns the changes fine.\n\nIt's response. On a bandstand, the interesting stuff happens in the negative space. You play a phrase, you shut up, and the drummer says something back. You get quiet and the piano player follows you down instead of comping straight through. You push the time slightly and the bass either comes with you or pulls you back. That conversation is most of what makes playing with people feel different from playing over a file.\n\nA fixed audio track has no opinion about any of it. So you learn, over hundreds of hours, that leaving a gap produces nothing. Which is a terrible habit to build into your playing, because on a real gig the gap is the invitation.\n\nA drill that helped me before I had any tech involved: play a chorus where you are only allowed to play in the first two bars of each four-bar phrase. Bars 3 and 4 you rest, no exceptions. It feels awful for about three choruses, then your lines start ending somewhere instead of just running out of breath. Do it on a Bb blues first, then try it on the bridge of a rhythm changes tune where the temptation to keep running eighths is strongest.\n\nDisclosure: I build Jam-a-Lot, a browser play-along that reads the microphone and actually answers those gaps, so I have an obvious bias in this conversation. Mods, remove this if it crosses the line. I'd genuinely rather talk about the practice problem - I'm curious whether anyone here has found a way to train responsiveness without another human in the room, because for years the honest answer for me was \"you can't, you just wait for the next session.\"",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser play-along that reads the microphone and actually answers those gaps, so I have an obvious bias in this conversation. Mods, remove this if it crosses the line.",
+          "painPointAddressed": "Fixed audio backing tracks never respond to phrasing or space, so players build the habit of playing continuously and freeze when a real rhythm section leaves them room.",
+          "subredditRules": "r/Jazz is a discussion sub, not a promo board. Rule against low-effort self-promotion and spam; links to your own project are tolerated only inside a substantive post and with disclosure. Repeated link-dropping gets you banned. No 'check out my app' titles.",
+          "postingGuidance": "Post weekday evening US Eastern when the sub is most active. Have real comment history in r/Jazz first - at minimum a few weeks of participating in listening threads. Keep the link out of the title entirely; in this version there is no URL in the body at all, just the product name, which reads far less like an ad. Reply to every comment, including hostile ones, without defensiveness. Do not post again about the product for at least a month."
+        },
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "Tracking phrase gaps off a live mic to trigger accompaniment - what I got wrong the first three times",
+          "body": "Sharing some implementation lessons in case anyone else is building interactive accompaniment, because I burned months on this.\n\nThe goal: an accompaniment engine that answers a soloist's phrases, the way a drummer drops a fill when you leave a bar of space. Sounds simple. It is not.\n\nWhat broke, in order:\n\n1. Naive silence detection. Threshold on RMS, fire a fill when the level drops. Terrible. Breath noise, room tone, and the accompaniment bleeding back into the mic all count as \"playing\", and a horn player's natural gap between phrases is short enough that you fire fills constantly. It felt like an eager drummer who won't shut up.\n\n2. Gap length without musical context. A 1.5 second gap in the middle of bar 3 means something completely different from a 1.5 second gap across the turnaround. Once I gated fills to phrase boundaries in the form, the false positives mostly disappeared.\n\n3. Treating responsiveness as a boolean. On/off was wrong. Some days you want a bed to run scales over and anything reactive is a distraction. I ended up with five levels, L0 through L4, from fully passive to answering nearly every phrase. Most people I've watched use it settle around the middle and turn it up for the last chorus.\n\n4. Only measuring volume. Level alone is a bad proxy for intensity. Someone playing sparse quarter notes loudly is not doing the same thing as someone playing a flurry of sixteenths at the same level. Adding onset density and pitch register as separate inputs did more for the \"it's listening\" feeling than any amount of tuning the level detector.\n\nDisclosure: this is from building Jam-a-Lot, which is my own product, so treat it as a builder's war story rather than neutral advice. Mods, happy to remove if that's over the line for this sub.\n\nIf anyone's done onset detection on acoustic instruments in the browser, I'd like to compare notes on latency budgets - I'm curious what others consider acceptable before the fill feels late.",
+          "disclosure": "Disclosure: this is from building Jam-a-Lot, which is my own product, so treat it as a builder's war story rather than neutral advice. Mods, happy to remove if that's over the line for this sub.",
+          "painPointAddressed": "Backing tracks that never react, and the technical reason most attempts at reactive accompaniment feel wrong (naive silence detection, volume-only intensity models).",
+          "subredditRules": "r/WeAreTheMusicMakers bans self-promotion outright in most forms and has a dedicated promo/feedback thread. Technical process posts that teach something are welcome; posts whose payload is a link are removed. There is no ratio loophole - the content must stand alone.",
+          "postingGuidance": "No URL in this post at all, by design. Post mid-week morning. Answer technical questions in depth in the comments - that is where credibility is earned in this sub. If someone asks for the link, give it in a reply rather than editing it into the body. Do not cross-post the same text to r/musicians the same week."
+        }
+      ]
+    },
+    {
+      "topicSlug": "trading-fours-drummer",
+      "youtubeCommunity": {
+        "post": "Trading fours is the part of playing I was worst at for the longest time, and I think I know why.\n\nYou can practice changes alone. You can practice time alone. You cannot practice trading alone, because the entire skill is reacting to what somebody just played at you. So most of us only ever do it on gigs, three or four times a year, badly, and then wonder why our fours sound like four bars of whatever we were playing before, chopped off.\n\nWhat I wanted was a drummer that answers with material, not just noise. Play a three-note figure in your four, and the drum four comes back with something built on that rhythm - not a generic fill. And different drummers should answer differently. Philly Joe answers with snappy press rolls and that rimshot on 4. Elvin comes back in triplets and never quite tells you where 1 is. Tony pushes the tempo at you. Max answers melodically on the toms, developing the shape you gave him.\n\nEights are the easier place to start, honestly. Four bars is not much room to say something and land it.\n\nWhat do you trade with, when you get to trade at all?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "Trading fours: what trips you up most?",
+          "options": [
+            "I run out of idea by bar 3",
+            "I lose the form while listening",
+            "I don't actually answer what the drummer played",
+            "I never get to practise it at all"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "I traded fours with four different drummers in one take.",
+          "script": "I traded fours with four different drummers in one take. Same tune. Same tempo. Listen to how differently they answer.\n\nPhilly Joe first. I play a little dotted figure - and he snaps it back at me. Press roll, rimshot on 4. Crisp.\n\nSame figure to Elvin. Triplets everywhere. He's not telling me where 1 is and he's not going to.\n\nTony. He answers faster than I played it. Hi-hat on all four, and he's leaning on the tempo.\n\nMax. Listen - he's playing my rhythm on the toms. That's my figure, pitched.\n\nFour bars each, I never touched a preset. It's answering what I played.",
+          "onScreenText": [
+            "same 4-bar figure, 4 drummers",
+            "PHILLY JOE - press roll, rimshot on 4",
+            "ELVIN - triplets, where's 1?",
+            "TONY - pushes the tempo at you",
+            "MAX - plays your rhythm on the toms",
+            "no presets. it's answering."
+          ],
+          "caption": "Same four bars, four drummers, four completely different answers. Which one are you calling?",
+          "hashtags": [
+            "#jazzdrums",
+            "#tradingfours",
+            "#drumtok",
+            "#jazz",
+            "#practice",
+            "#bebop"
+          ],
+          "durationTarget": "0:29"
+        },
+        {
+          "platform": "reels",
+          "hook": "Trading fours, but you can pick which drummer answers you.",
+          "script": "Trading fours, but you get to pick which drummer answers you.\n\nHere's the tune - medium up, straight into the trades after the head.\n\nI'll play something simple on purpose. A three-note rhythm, nothing fancy, so you can hear what comes back.\n\n(four bars)\n\nPhilly Joe's answer. Notice he took the rhythm and dressed it - press roll into a rimshot on 4. That's his thing.\n\nSame four bars, but I'll switch the drummer.\n\n(four bars)\n\nElvin. Everything's in triplets now, the ride is broken up, and the downbeat is deliberately blurred. If you can hold your place in the form against that, your time is better than mine was.\n\nYou can go eights instead of fours if four bars feels like falling off a cliff. It does at first.",
+          "onScreenText": [
+            "trading 4s - pick your drummer",
+            "my phrase: 3-note rhythm",
+            "Philly Joe answers",
+            "same phrase, different drummer",
+            "Elvin: triplets, blurred downbeat",
+            "or switch to trading 8s"
+          ],
+          "caption": "Trading is the one thing you genuinely cannot practise alone. Philly Joe, Elvin, Tony, Max - each answers your phrase in their own vocabulary, and you can trade 8s instead of 4s while you're finding your feet.",
+          "hashtags": [
+            "#jazzdrums",
+            "#tradingfours",
+            "#jazzpractice",
+            "#drummers",
+            "#improvisation"
+          ],
+          "durationTarget": "0:41"
+        },
+        {
+          "platform": "shorts",
+          "hook": "How to practice trading 4s when there's no drummer in the room.",
+          "script": "How to practice trading 4s when there's no drummer in the room.\n\nNormally you can't. Trading is a conversation, and a backing track doesn't talk back.\n\nHere's the setup. After the head, the app switches into trading mode - you take four, the drummer takes four, and it holds the form for you so you don't get lost.\n\nPick your drummer. Philly Joe: press rolls, rimshot on 4, bebop phrasing. Elvin: triplet-based, polyrhythmic. Tony: fast ride, hi-hat on all four, pushes the tempo. Max Roach: melodic, answers on the toms.\n\nIt reads the rhythm you played and builds the answer from it, so your fours actually get responded to.\n\nTrade 8s first if 4s feel too short. Free tunes in the browser, no install.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "PRACTICE TRADING 4s - NO DRUMMER NEEDED",
+            "you take 4 / drummer takes 4",
+            "form is held for you",
+            "Philly Joe // Elvin // Tony // Max",
+            "answers built from YOUR rhythm",
+            "start with 8s if 4s feel short"
+          ],
+          "caption": "Practice trading 4s and 8s against four drummer styles - Philly Joe, Elvin, Tony, Max - with the form held for you. Browser-based, three free standards.",
+          "hashtags": [
+            "#practicetradingfours",
+            "#tradingfours",
+            "#jazzdrums",
+            "#jazzpractice",
+            "#drumlesson"
+          ],
+          "durationTarget": "0:35"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/jazzdrums",
+          "title": "What actually distinguishes how Philly Joe, Elvin, Tony and Max answer a four?",
+          "body": "I've been transcribing trades rather than solos lately - specifically the drummer's four right after the soloist's four - and the differences in how each of these guys answers are much more concrete than the usual style descriptions suggest.\n\nWhat I keep hearing:\n\nPhilly Joe answers close to the source. He takes the soloist's rhythm, keeps it recognisable, and dresses it - press roll into the rimshot on 4, that snap. His fours usually land you back on 1 with no ambiguity about where you are.\n\nElvin doesn't answer the rhythm so much as absorb it into a triplet field. The ride gets broken up, the downbeat gets deliberately obscured, and the resolution is often late by design. Trading with that recording, you feel the form pulling.\n\nTony answers with energy rather than material. Frequently he answers faster and hotter than what he was given, hi-hat chipping on all four, and he'll use the four to shove the tempo forward into the next chorus.\n\nMax is the most melodic of the four. He'll take a three-note shape and play it on tuned toms, developing it across the four bars - it's motivic development in the same sense a horn player means it.\n\nThe practical question I'm chasing: as a horn player, should you be trying to give the drummer something answerable? My instinct now is yes - short rhythmic cells with clear space, not sixteenth-note runs. Interested in whether drummers here agree, or whether you'd rather the soloist just play and let you deal with it.\n\nDisclosure: I build Jam-a-Lot, which includes a trading mode with those four drummer styles, so I've spent an unusual amount of time on this question and I'm not a neutral party. Mods, delete this if it reads as an ad - I've left the link out on purpose.\n\nAlso curious: who else would you want in a list of four? I keep going back and forth on whether Roy Haynes or Art Blakey should displace one of them.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, which includes a trading mode with those four drummer styles, so I've spent an unusual amount of time on this question and I'm not a neutral party. Mods, delete this if it reads as an ad - I've left the link out on purpose.",
+          "painPointAddressed": "Trading is the hardest thing to practice alone, and most practice tools either can't trade at all or answer with generic loops that ignore what the soloist just played.",
+          "subredditRules": "r/jazzdrums is small and knowledgeable, and it notices promotion instantly. No dedicated promo thread; self-promo is judged case by case and needs to be clearly secondary to real content. Transcription and technique posts are the sub's bread and butter.",
+          "postingGuidance": "Zero links in the post. Establish yourself first by answering technique threads for a few weeks. Post on a weekend when the sub is browsing. Expect and welcome pushback on the drummer characterisations - a drummer correcting you in the comments is the best thing that can happen to this thread. Do not mention the app again in your own replies unless someone directly asks what it is."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "The skills you can only practise with other people - and the ones we've been lying to ourselves about",
+          "body": "A thing I've come to believe after too many years of solo practice: we've quietly redefined \"practice\" to mean only the things that are practisable alone, and then acted surprised when playing with people is hard.\n\nThings that transfer fine from the practice room: technique, changes, vocabulary, reading, time against a click.\n\nThings that don't transfer at all: trading, dynamic response, following someone else's rubato, comping behind a soloist who's doing something unexpected, knowing when to lay out.\n\nThat second list is basically the whole job. And the standard tools train exactly none of it, because a backing track can't be surprised by you.\n\nThe compromise I settled on before I had any better option: record myself playing four bars, leave four bars of silence, loop it, and then improvise responses to my own recorded fours. It's clumsy and you're only ever answering yourself, but it forced me to actually listen to a phrase and build on it, which is more than a metronome ever did. Recommended if you're stuck without a band.\n\nThe other one that helped more than it should have: play a chorus where you're only allowed to enter after the drums do something. Requires a recording with an active drummer, so old Blakey records work better than smooth-jazz-adjacent anything.\n\nDisclosure: I build Jam-a-Lot, a browser play-along with a trading mode, so I clearly have a horse in this race. Mods, pull this if it's out of bounds.\n\nWhat's on your \"can only be learned with people\" list? I'm interested in whether anyone has found a genuine workaround for comping behind an unpredictable soloist, because that one still looks unsolvable to me.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser play-along with a trading mode, so I clearly have a horse in this race. Mods, pull this if it's out of bounds.",
+          "painPointAddressed": "Interactive musicianship skills - trading, dynamic response, laying out - cannot be trained by fixed backing tracks, so players arrive at gigs technically ready and interactively unprepared.",
+          "subredditRules": "r/musicians restricts self-promotion heavily and removes posts that exist to drive traffic. Discussion posts are fine; a post whose value is the link is not. Some flairs and weekly threads exist for gear and promo - use those rather than the main feed for anything product-first.",
+          "postingGuidance": "Post the free practice workarounds first and mean them - they should be usable by someone who never touches the app. No URL in the body. Weekday lunchtime US posts do well here. Engage with the 'just find real people to play with' replies honestly rather than arguing; they're right, and agreeing openly costs nothing."
+        }
+      ]
+    },
+    {
+      "topicSlug": "ireal-pro-alternative",
+      "youtubeCommunity": {
+        "post": "Let me say the fair thing first: iReal Pro is one of the most useful pieces of software ever made for jazz musicians. The chart library, the transposition, the fact that it works on a phone in a green room - nobody should be sniffy about it.\n\nBut the band doesn't swing, and everyone knows it. It's quantized MIDI. The bass note lands exactly on the beat, every beat, forever. The ride pattern is identical in bar 1 and bar 96. It never gets louder when you do. You can hear the grid.\n\nWhich is fine for checking changes. It's not fine for practising how to play with people, because the whole point of playing with people is that the grid breathes.\n\nThe two things I care most about closing: micro-timing that doesn't sit dead centre, and a rhythm section that responds to what the mic hears - your level, your note density, your register, your phrase gaps.\n\nHonest question, no wrong answer: is quantized backing actively harmful to your time, or is it a neutral tool you just have to use correctly?\n\nThree tunes free in the browser if you want to A/B it: https://jamalong.vercel.app/",
+        "poll": {
+          "question": "Quantized MIDI backing tracks - your take?",
+          "options": [
+            "Fine for changes, useless for feel",
+            "It's actively damaged my time",
+            "Doesn't bother me at all",
+            "I only use them for tempo maps"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Your practice app doesn't swing and you already know it.",
+          "script": "Your practice app doesn't swing and you already know it.\n\nListen to this bass line. Every note dead on the beat. Perfect. Lifeless.\n\nHere's the same tune with a bass that's actually sitting behind the beat and pushing on the turnaround.\n\nHear that? That's not a better sound library. That's timing that isn't quantized.\n\nAnd the drums. Bar 1 and bar 96 of a quantized track are the same eight bars copy-pasted. A real drummer builds. Listen across the chorus.\n\nThen the part a MIDI grid literally cannot do - I play quieter, and it comes down with me. Mic input, not a fader.\n\nNothing against the old app. It's great for looking up changes. Just don't learn feel from it.",
+          "onScreenText": [
+            "quantized: every note dead centre",
+            "same tune, timing that breathes",
+            "bar 1 vs bar 96 - listen",
+            "now I play soft...",
+            "...and it follows. mic input.",
+            "keep the old app for changes"
+          ],
+          "caption": "Not a dig at anyone's setup. Quantized MIDI is fine for changes and bad for feel, and those are two different jobs.",
+          "hashtags": [
+            "#jazz",
+            "#jazzpractice",
+            "#backingtrack",
+            "#irealpro",
+            "#musicianlife",
+            "#swing"
+          ],
+          "durationTarget": "0:30"
+        },
+        {
+          "platform": "reels",
+          "hook": "Why the robot band never swings - it's not the sounds, it's the grid.",
+          "script": "Why the robot band never swings. It's not the sound library. It's the grid.\n\nQuantized MIDI puts every event exactly where the sequencer says. Bass note on the beat. Ride on 2 and the and of 4. Forever, at the same velocity.\n\nSwing lives in the deviation. The bass sitting a hair behind, the ride pushing into the turnaround, the comping getting denser as the chorus builds.\n\nListen to the piano here. Two hands, and the top voice is moving by step between chords - that's voice leading, not block chords getting transposed up and down.\n\nAnd the whole thing is reading my microphone. Level, note density, register, phrase gaps. Play harder, it leans in. Leave a bar, it answers.\n\niReal Pro is still on my phone. For checking a bridge I've forgotten, it's unbeatable. This is for the other job.",
+          "onScreenText": [
+            "it's not the sounds. it's the grid.",
+            "quantized = every event dead centre",
+            "swing lives in the deviation",
+            "two-hand comping, real voice leading",
+            "mic input: level / density / register / gaps",
+            "different tool, different job"
+          ],
+          "caption": "The problem with quantized play-alongs was never the sound library. It's that a grid can't push, drag, build, or respond. Three standards free in the browser if you want to hear the difference yourself.",
+          "hashtags": [
+            "#jazz",
+            "#jazzpiano",
+            "#backingtracks",
+            "#jazzimprovisation",
+            "#practiceroom"
+          ],
+          "durationTarget": "0:42"
+        },
+        {
+          "platform": "shorts",
+          "hook": "iReal Pro alternative that isn't quantized MIDI - here's what's different.",
+          "script": "Looking for an iReal Pro alternative? Here's the actual difference, fast.\n\niReal Pro gives you a quantized MIDI band. Great chart library, works offline, costs almost nothing. The band never swings and never reacts.\n\nJam-a-Lot runs in a browser. Same idea - type or edit a chart, hit play - but three things change.\n\nOne: the rhythm section reads your microphone. Volume, note density, pitch register, phrase gaps. Five reaction levels.\n\nTwo: two-hand piano comping with real voice-leading, plus proper clave and montuno voicings on the Latin tunes.\n\nThree: you can trade 4s and 8s with four drummer styles - Philly Joe, Elvin, Tony, Max.\n\nOver 1,000 standards, nothing to install, three tunes free without an account.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "IREAL PRO ALTERNATIVE",
+            "iReal = quantized MIDI, no reaction",
+            "1. reads your mic (L0-L4)",
+            "2. two-hand comping + voice leading",
+            "3. trade 4s with 4 drummer styles",
+            "1,000+ standards, browser, 3 free"
+          ],
+          "caption": "An iReal Pro alternative that reacts to your microphone instead of playing a quantized grid. Browser-based, 1,000+ standards, three tunes free with no account.",
+          "hashtags": [
+            "#irealproalternative",
+            "#jazzbackingtrack",
+            "#jazzapps",
+            "#jazzpractice",
+            "#irealpro"
+          ],
+          "durationTarget": "0:36"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "JazzGuitar.be",
+          "title": "On quantized play-alongs and what they quietly teach us",
+          "body": "I have used iReal Pro almost daily for years and I want to begin by saying it is an extraordinary piece of work. The library, the transposition, the sheer convenience of having every standard in your pocket in any key - for looking up a bridge you have forgotten, nothing beats it.\n\nMy concern is narrower, and I would value the opinions of the more experienced players here.\n\nA quantized backing track places every event exactly on the grid. The bass note is dead centre on the beat, at the same velocity, for the length of the tune. The ride pattern in the first chorus is identical to the ride pattern in the tenth. There is no build, no push into a turnaround, no response to anything the player does.\n\nMy worry is not that this sounds artificial - we all know it does and we accept the trade. My worry is what it teaches over hundreds of hours. If your only regular playing partner has perfectly rigid time and no dynamic response, you never develop the habit of listening for either. I have caught myself on gigs comping straight through a soloist's quiet passage, at the same density and volume I had been using, simply because that is what I had rehearsed against for years.\n\nTwo exercises that helped me undo some of it:\n\nThe first is to comp a chorus where you deliberately lay out for bars 5 to 8 of every A section. Not thinning the texture, actually stopping. It teaches you that the tune survives your absence, which is a hard lesson for guitarists.\n\nThe second is to play against old recordings rather than a track - Wes with the Wynton Kelly trio is ideal, because Kelly's comping is constantly reacting - and to try to match the density of what the pianist is doing rather than the changes. You cannot do this with a grid, because the grid has no density curve to match.\n\nDisclosure, and I want to be direct about it: I build Jam-a-Lot, a browser-based play-along whose whole premise is a rhythm section that responds to microphone input rather than playing a fixed grid. I therefore have a commercial interest in this argument and you should weigh my opinion accordingly. Moderators, please remove this if it is unwelcome.\n\nWhat I would genuinely like to hear from this forum: do the older players here think the rigid backing track has changed how younger players comp, or am I generalising from my own bad habits?",
+          "disclosure": "Disclosure, and I want to be direct about it: I build Jam-a-Lot, a browser-based play-along whose whole premise is a rhythm section that responds to microphone input rather than playing a fixed grid. I therefore have a commercial interest in this argument and you should weigh my opinion accordingly. Moderators, please remove this if it is unwelcome.",
+          "painPointAddressed": "Quantized MIDI play-alongs have no timing deviation, no dynamic arc and no response, which trains players to comp and solo without listening.",
+          "subredditRules": "JazzGuitar.be is a long-standing forum with an older, more formal membership and a low tolerance for commercial posting. Vendors are expected to identify themselves clearly and to contribute as musicians first; there is a separate area for commercial announcements and product plugs belong there rather than in the main discussion boards.",
+          "postingGuidance": "Write in full paragraphs and complete sentences - the house style is closer to a letter than a Reddit post. Build post history in the technique and repertoire boards over several weeks before posting anything that names your own product. Do not include a URL in the body; if someone asks, answer in-thread. Avoid posting during a weekend - traffic here is steadier on weekdays. Never argue with a moderator's edit."
+        },
+        {
+          "venue": "r/Jazz",
+          "title": "Does practising against quantized backing tracks actually damage your time?",
+          "body": "Genuine question, and I can argue both sides.\n\nThe case that it's harmful: you spend hundreds of hours playing with a partner whose time never moves. Real time isn't a grid - it's a negotiation, with a centre that drifts a few milliseconds either way as the intensity changes. Players raised on a rigid grid can end up with time that's technically accurate and rhythmically inert, and worse, with no ability to hear when the band's centre has shifted.\n\nThe case that it's harmless: a hammer isn't a bad teacher, it's just a hammer. You use the quantized track to learn the changes and then you go play with people to learn the feel. Nobody thinks a metronome ruins your time, and a metronome is maximally quantized.\n\nWhere I've landed, tentatively: the metronome analogy fails because nobody mistakes a metronome for a band. When it's a band-shaped thing playing bass and drums and piano, you unconsciously calibrate to it as if it were musicians. That's the risk - not the grid itself, but the grid wearing a rhythm section costume.\n\nThe tell I use on myself: play a chorus of a medium blues with no accompaniment at all, recorded, then listen back and see whether the time has any shape to it or whether it's just even. If it's just even, I've been practising with robots too long.\n\nDisclosure: I build Jam-a-Lot, which exists specifically because I concluded the answer is \"yes, somewhat harmful\". So I'm not remotely neutral here and I've deliberately left the link out. Mods, remove if this doesn't belong.\n\nInterested in hearing from people who teach - do you see this in students, or is it a myth players like me tell ourselves?",
+          "disclosure": "Disclosure: I build Jam-a-Lot, which exists specifically because I concluded the answer is \"yes, somewhat harmful\". So I'm not remotely neutral here and I've deliberately left the link out. Mods, remove if this doesn't belong.",
+          "painPointAddressed": "Long-term practice against rigid quantized playback and its effect on a player's internal time and listening habits.",
+          "subredditRules": "r/Jazz removes low-effort promotion and 'check out my thing' posts. Self-promotion needs to be incidental to a real discussion and disclosed. Repeat offenders are banned rather than warned.",
+          "postingGuidance": "Frame as an open question you're genuinely unsure about, and mean it - a post that argues one side and then reveals a product reads as bait. No link. Post midweek. Upvote and reply to the people who disagree with you first; it changes the tenor of the whole thread. Space this at least three weeks from any other Jam-a-Lot mention in the sub."
+        }
+      ]
+    },
+    {
+      "topicSlug": "band-in-a-box-web-alternative",
+      "youtubeCommunity": {
+        "post": "Band-in-a-Box question for anyone who's actually run it.\n\nI keep hearing the same story from players: they bought it, they installed it, the RealTracks packages ate somewhere north of 100GB, and now it lives on a desktop machine in a spare room that they visit roughly never. The software is genuinely deep - decades of development, and the RealTracks audio is real players. That's not nothing.\n\nBut the friction is real too. Install size, a UI designed in a different era, and the fact that it's not with you when you've got twenty minutes and a laptop in a coffee shop.\n\nThe thing I've been building goes the other direction: browser tab, under 500MB on device, opens in a couple of seconds, and the rhythm section reads your microphone rather than rendering a fixed arrangement. Different trade-offs. BIAB will out-feature it on arranging and styles for a long time. But you can start playing in the time it takes BIAB to check for updates.\n\nWho here still uses BIAB regularly, and what keeps you there?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "If you own Band-in-a-Box, how often do you actually open it?",
+          "options": [
+            "Weekly - it's my main tool",
+            "A few times a year",
+            "Installed it, basically never use it",
+            "Never owned it, install size put me off"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "It took longer to install my old backing track software than to learn the tune.",
+          "script": "It took longer to install my old backing track software than to learn the tune.\n\nHundred-plus gigabytes. External drive. Two hours. And it only lives on the desktop in the back room.\n\nMeanwhile - watch this. Browser tab. Type the changes. Playing.\n\nThat's it. That's the whole setup. Under 500 megs on device, no installer, works on the laptop I actually carry.\n\nAnd it's not a rendered file. The mic's on - I play softer, the band comes down. I leave a gap, the drummer fills it.\n\nKeep the big software if you're arranging. For twenty minutes on a lunch break? Come on.",
+          "onScreenText": [
+            "100GB+ install. two hours.",
+            "lives on a desktop I never sit at",
+            "vs: open a browser tab",
+            "type the changes -> playing",
+            "<500MB on device",
+            "and it reacts to the mic"
+          ],
+          "caption": "No installer, no RealTracks download, no external drive. Three tunes free in guest mode.",
+          "hashtags": [
+            "#jazz",
+            "#bandinabox",
+            "#backingtrack",
+            "#musicproduction",
+            "#practiceroom",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:26"
+        },
+        {
+          "platform": "reels",
+          "hook": "A hundred gigabytes of backing tracks, or a browser tab.",
+          "script": "A hundred gigabytes of backing tracks, or a browser tab. Let's be fair about both.\n\nBand-in-a-Box has thirty-plus years in it. The RealTracks are actual recorded musicians. If you're arranging, generating multiple choruses of a style you don't play yourself, or working offline on a desktop, it's still the deepest tool there is.\n\nHere's the trade I made instead. Under 500 megabytes on device. Opens in a browser. No installer, no library manager, no drive space negotiation.\n\nWhat you get for that: a rhythm section reading your microphone in real time - your level, note density, register, and how long your phrase gaps run. Two-hand piano comping with voice-leading connectors rather than parallel block chords. Trading fours with four drummer styles.\n\nWhat you give up: offline use, deep arrangement editing, and the sheer breadth of styles. That's a real cost, and if those matter to you, keep what you've got.\n\nThree standards free, no account.",
+          "onScreenText": [
+            "100GB install vs a browser tab",
+            "BIAB: 30 years deep, real musicians",
+            "this: <500MB, no installer",
+            "gains: mic-reactive rhythm section",
+            "costs: offline use, deep arranging",
+            "3 standards free, no account"
+          ],
+          "caption": "An honest comparison. Band-in-a-Box still wins on arranging depth and style breadth. This wins on being open and playing in under ten seconds, on whatever laptop you actually carry.",
+          "hashtags": [
+            "#jazz",
+            "#bandinabox",
+            "#musicsoftware",
+            "#jazzpractice",
+            "#backingtracks"
+          ],
+          "durationTarget": "0:44"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Band in a Box web alternative - no install, runs in the browser.",
+          "script": "Band in a Box web alternative that runs in a browser. Here's what you need to know.\n\nBand-in-a-Box with RealTracks can pass 100 gigabytes, needs an installer, and is a desktop application.\n\nJam-a-Lot is a web app. Under 500 megabytes on device. Open a tab and play.\n\nFeature list, quickly. Over 1,000 catalog standards. Text-to-chart editing, so you type the changes and they're playable in seconds. Transposition to any key with no audio artifacts, because nothing is being pitch-shifted. A rhythm section that reads your microphone across five reaction levels. Trading 4s and 8s with four drummer styles. Latin tunes get real clave and montuno voicings.\n\nWhat it isn't: an arranging suite, and it isn't offline.\n\nThree tunes free with no signup - Blues in F, Oleo, Mr. P.C.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "BAND IN A BOX WEB ALTERNATIVE",
+            "BIAB: 100GB+, installer, desktop",
+            "this: <500MB, browser tab",
+            "1,000+ standards + text-to-chart",
+            "mic-reactive band, trading 4s/8s",
+            "free: Blues in F / Oleo / Mr. P.C."
+          ],
+          "caption": "A Band-in-a-Box web alternative with no 100GB install: browser-based, under 500MB on device, 1,000+ standards, mic-reactive rhythm section. Three tunes free, no signup.",
+          "hashtags": [
+            "#bandinaboxalternative",
+            "#bandinabox",
+            "#jazzbackingtrack",
+            "#musicsoftware",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:38"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "PG Music forum",
+          "title": "Built a lightweight web play-along - and a list of things BIAB still does that it can't",
+          "body": "Full disclosure right at the top, because it would be dishonest to bury it: I build a web-based play-along called Jam-a-Lot. I am posting in a Band-in-a-Box forum, which means I am the outsider here, and I will not be offended in the slightest if the moderators remove this.\n\nThe reason I am posting is that I have spent a long time with BIAB and I think this community has better instincts about what an accompaniment program actually needs than anywhere else online. I would like to be told where I am wrong.\n\nWhat I built and why: a browser play-along, under 500MB on device, aimed at the case where you have twenty minutes and a laptop and no patience for a library manager. The rhythm section reads the microphone in real time - level, onset density, pitch register, and phrase gap length - across five reaction levels, so it comes down when you play quietly and drops a fill when you leave space. Trading fours and eights with four drummer styles. Two-hand piano comping with voice-leading connectors between chords rather than parallel voicings.\n\nHere is my honest list of what BIAB does that mine does not, and probably will not for a long time:\n\n- RealTracks. Actual recorded musicians playing actual phrases, and the sheer volume of them. Nothing generated competes with a good RealTrack on tone.\n- Style breadth. I cover jazz, blues and Latin. BIAB covers everything, including things I would not know how to fake.\n- Offline. Mine needs a browser and does not work on a plane. That is a genuine loss and people tell me so.\n- Arranging. Part markers, multi-chorus arrangement, generating a chart to hand to a human, notation output, MIDI export. None of that exists on my side.\n- Longevity. Thirty-plus years of edge cases handled. I am nowhere near that.\n\nWhere I think the web approach genuinely wins: startup time, portability, and real-time interaction. The interaction one is the interesting technical difference - BIAB renders an arrangement and plays it, which is why it sounds as good as it does, but it also means the arrangement is decided before you play a note. Reading the mic means giving up some audio quality in exchange for the band being able to change its mind mid-chorus.\n\nThe question I would actually like answered by people here: for those of you who use BIAB for practice rather than arranging, what would you miss most if the arrangement were generated live instead of rendered ahead? My instinct says the answer is tone quality and that people would not accept the trade. I would like to know if that instinct is right.",
+          "disclosure": "Full disclosure right at the top, because it would be dishonest to bury it: I build a web-based play-along called Jam-a-Lot. I am posting in a Band-in-a-Box forum, which means I am the outsider here, and I will not be offended in the slightest if the moderators remove this.",
+          "painPointAddressed": "100GB+ installs, desktop-only access and pre-rendered arrangements that cannot respond to the player mid-chorus.",
+          "subredditRules": "The PG Music forum is the vendor's own community. Posting about a competing product is on thin ice by definition - it is only defensible with disclosure in the first line, genuine credit to BIAB's strengths, and a real question addressed to the community. There is no self-promotion allowance; treat any tolerance as a courtesy that can be withdrawn.",
+          "postingGuidance": "Post once, in the general/off-topic area rather than a support board, and never again unless invited. No URL - name the product only. Accept moderator removal without argument or reposting. Answer every technical question thoroughly, including the ones that make your product look worse. Do not respond to hostility in kind; this forum's regulars have decades invested in BIAB and skepticism is earned."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "How much disk space is your practice setup, honestly?",
+          "body": "I did an audit last month and it was embarrassing. Sample libraries I have used twice. A DAW project folder from 2019. A backing track suite whose audio packages alone were bigger than my operating system.\n\nThe thing that struck me was not the disk usage, it was the correlation: the heavier a tool was to open, the less I used it. My most-used practice tool by a mile is a browser tab. My least-used is the most capable piece of software I own, sitting on a desktop I sit at maybe twice a month.\n\nI think there's a real principle in there for anyone building a practice routine. Time-to-first-note is the metric that matters. If the setup ritual is longer than about thirty seconds, the tool loses to whatever is already open. This is why a lot of people practise more with a phone app than with the expensive thing they bought.\n\nPractical consequences I've adopted:\n\n- Keep the instrument on a stand, not in the case. Same principle, physical version.\n- Have one practice tool that opens instantly, even if it's less capable than the good one.\n- Put the heavy tool in the calendar as a session, because it will never happen opportunistically.\n\nDisclosure: I build Jam-a-Lot, a browser-based play-along, so \"time-to-first-note matters\" is conveniently the exact thing my product is good at. Weigh that accordingly. Mods, remove if this is too self-serving.\n\nWhat's your time-to-first-note, and has anyone actually found a way to make a heavyweight tool feel opportunistic?",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser-based play-along, so \"time-to-first-note matters\" is conveniently the exact thing my product is good at. Weigh that accordingly. Mods, remove if this is too self-serving.",
+          "painPointAddressed": "Heavyweight installed software has high setup friction, so it goes unused regardless of how capable it is.",
+          "subredditRules": "r/musicians removes promotional posts and posts whose purpose is traffic. Discussion framed around a shared problem is fine when the self-interest is admitted. Recurring product mentions from the same account get flagged fast.",
+          "postingGuidance": "Keep the practical advice usable by someone who never touches your product - the stand-not-case tip is the sort of thing that earns the post its place. No link. Post in the morning US time. If the thread turns into people naming tools, do not jump in to name yours a second time."
+        }
+      ]
+    },
+    {
+      "topicSlug": "jamzone-edit-chord-charts",
+      "youtubeCommunity": {
+        "post": "Here's the thing about beautifully recorded backing track apps: the recording is the ceiling.\n\nStudio stems sound fantastic. Real players, real room, mixed properly. But the arrangement was decided before you got there. Your teacher wants the bridge in a different key? Can't. You want to try the Coltrane changes over the last A? Can't. The tune has a two-bar tag your local session always plays and the recording doesn't? Can't.\n\nThat's the trade for audio quality, and for some people it's the right trade. But it means the chart is a picture of a chart, not a chart.\n\nThe alternative is text. Type the changes, they're playable in seconds. Delete a bar, add a bar, swap a ii-V for a tritone sub, transpose the whole thing to Db because the singer wants it there - and it's a live arrangement, not a re-render. No pitch-shifting artifacts, because nothing is being pitch-shifted.\n\nGenuine question: how often does the exact arrangement in a backing track app match how you actually play the tune?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "How often do you want to change something in a backing track's chart?",
+          "options": [
+            "Constantly - my charts never match",
+            "Sometimes, mostly for keys",
+            "Rarely, I play the standard version",
+            "I gave up wanting to"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "You can't edit a recording. That's the whole problem.",
+          "script": "You can't edit a recording. That's the whole problem.\n\nBeautiful studio stems. Real players. Sounds amazing. And completely frozen - the arrangement was decided before you showed up.\n\nWatch what I need to do to this tune. Singer wants it a fourth down. Bridge needs a tag. And I want a tritone sub in bar 7.\n\nIn a stems app: none of that. In a text chart: watch.\n\nRetype bar 7. Done. Add two bars on the end. Done. Transpose the whole tune - done, and nothing got pitch-shifted, so nothing sounds like a chipmunk.\n\nTwenty seconds of typing versus a feature request that's never coming.",
+          "onScreenText": [
+            "studio stems = frozen arrangement",
+            "need: new key, a tag, a tritone sub",
+            "stems app: no / no / no",
+            "text chart: retype bar 7",
+            "add 2 bars. transpose. done.",
+            "no pitch-shift artifacts"
+          ],
+          "caption": "Studio audio sounds better. Text charts let you change things. Pick your problem.",
+          "hashtags": [
+            "#jazz",
+            "#chordchart",
+            "#jazzstandards",
+            "#backingtrack",
+            "#musicianlife",
+            "#jazzguitar"
+          ],
+          "durationTarget": "0:27"
+        },
+        {
+          "platform": "reels",
+          "hook": "The arrangement in your backing track app is somebody else's arrangement.",
+          "script": "The arrangement in your backing track app is somebody else's arrangement. That's fine until it isn't.\n\nReal example. My local session plays the last A of this tune with a different turnaround than the recording, and the singer takes it a fourth down. So the polished stems version is unusable for the one situation I actually need it for.\n\nHere's the alternative. This is just text. Chord symbols, bars separated, the way you'd write it on a napkin.\n\nI want the tritone sub in bar 7 - retype it. Live immediately.\n\nExtra two bars on the tag - add them. There.\n\nNow transpose. Down a fourth. Notice the piano voicings didn't smear or get grainy, because there's no audio being pitch-shifted. The voicings get regenerated in the new key, with the same voice-leading between chords.\n\nStudio stems win on tone. Text charts win on the thing you actually need at 11pm before a rehearsal.",
+          "onScreenText": [
+            "someone else's arrangement",
+            "my session's turnaround is different",
+            "singer wants it down a 4th",
+            "text chart: retype bar 7",
+            "add a 2-bar tag",
+            "transpose - voicings regenerate, no smear"
+          ],
+          "caption": "Recorded stems are frozen at the moment they were mixed. A text chart is editable in seconds and transposes without artifacts because nothing is being pitch-shifted.",
+          "hashtags": [
+            "#jazz",
+            "#jazzstandards",
+            "#chordcharts",
+            "#jazzpiano",
+            "#practiceroom"
+          ],
+          "durationTarget": "0:40"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Can't edit chord charts in your backing track app? Here's the fix.",
+          "script": "Can't edit the chord charts in your backing track app? Here's what to look for.\n\nApps built on recorded studio stems sound great, but the arrangement is baked into the audio. You can't change a chord, add a bar, or alter a turnaround. Transposing means pitch-shifting, which adds artifacts.\n\nJam-a-Lot uses text-to-chart editing instead. Type chord symbols, and it's playable in about twenty seconds. Change any bar and it updates live. Add or remove bars. Transpose to any key with no artifacts, because the parts are regenerated rather than pitch-shifted.\n\nThe rhythm section on top of it is mic-reactive - it follows your dynamics and fills your phrase gaps - and there are over 1,000 catalog standards if you'd rather start from one.\n\nRuns in a browser. Three tunes free, no signup.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "EDIT YOUR CHORD CHARTS",
+            "stems apps: arrangement is baked in",
+            "text-to-chart: type it, play it",
+            "change any bar - updates live",
+            "transpose: no pitch-shift artifacts",
+            "1,000+ standards, 3 free"
+          ],
+          "caption": "If your backing track app won't let you edit chord charts, text-to-chart editing is the fix: type the changes, play them in seconds, transpose to any key with no artifacts.",
+          "hashtags": [
+            "#chordcharts",
+            "#jazzbackingtrack",
+            "#jazzstandards",
+            "#jamzone",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:34"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "Nobody's chart matches anybody else's chart, and I think that's underrated",
+          "body": "Something that took me an embarrassingly long time to accept: there is no canonical version of most standards. Different fake books disagree. Different recordings disagree with themselves across takes. The session across town plays a turnaround that the session I grew up in never used, and both are right.\n\nI ran into it hard on All The Things You Are. The bridge in the Real Book, the bridge Bird plays, and the bridge the singer at my local session expects are three different sets of chords. Not wildly different - a substitution here, a different quality there - but different enough that if you comp the book version behind someone expecting the other, you'll have a moment.\n\nThe practical upshot for practice: you should be able to change your chart. Not just transpose it - change it. Try the tritone sub in bar 7 and hear whether it holds up. Play the tune with the plain ii-V and then with the Coltrane changes over the same bridge and notice which one makes your lines work harder.\n\nThe problem with a lot of practice tools is the chart is read-only. Anything built on recorded studio audio has this baked in by necessity - you can't edit a mixdown. So you end up practising exactly one version of a tune, which is the opposite of what standards are for.\n\nA drill I'd recommend regardless of tools: take a tune you know and write out three different harmonisations of the last eight bars from memory - the plain version, whatever your favourite recording does, and one you invent. Play all three. Most people find the invented one is where they learn something.\n\nDisclosure: I build Jam-a-Lot, whose whole pitch is that the chart is editable text, so this is an argument I'm paid to find persuasive. Mods, remove if that makes it unwelcome - the link is deliberately not here.\n\nCurious what tunes people here have the biggest chart disagreements about. Stella and Body and Soul are the two where I've seen the most heated arguments.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, whose whole pitch is that the chart is editable text, so this is an argument I'm paid to find persuasive. Mods, remove if that makes it unwelcome - the link is deliberately not here.",
+          "painPointAddressed": "Backing track apps built on recorded studio stems have read-only arrangements, so players can only practise one version of a tune that may not match the version anyone around them plays.",
+          "subredditRules": "r/Jazz allows substantive discussion posts from people with a commercial interest only when disclosed and clearly secondary. Link-first posts are removed. Repeat promotional behaviour from one account is treated as spam.",
+          "postingGuidance": "This one earns its place through the chart-disagreement discussion, which is a perennial r/Jazz favourite - engage with the tune arguments and let the product line sit where it is. No URL. Post evening US Eastern. Do not repeat the product name in comments."
+        },
+        {
+          "venue": "r/ipadmusic",
+          "title": "Anyone else find the chart being read-only is the dealbreaker in practice apps?",
+          "body": "Long-time lurker, mostly here for the AUv3 threads. A question about the play-along category specifically.\n\nThe apps in this space split roughly into two camps. Camp one generates from a chord chart - you type or load changes and it synthesises a band. Camp two plays recorded studio stems - real musicians, mixed properly, and it sounds dramatically better.\n\nCamp two has a structural problem though: the arrangement is frozen. You get the key it was recorded in (or a pitch-shifted version, with the artifacts that implies), the turnaround the arranger chose, and the number of choruses they decided on. For gigging and teaching, that's often the wrong version.\n\nI keep coming back to whether the audio quality is worth the loss of editability, and for my use it isn't. Ninety percent of what I do with a play-along is:\n\n- transpose because a singer or a horn wants a different key\n- fix a turnaround to match how a specific band plays it\n- loop eight bars that I keep flubbing\n- add a tag\n\nCamp one apps do all four instantly. Camp two apps do maybe one, badly.\n\nThe iPad angle: a browser-based option ends up being surprisingly workable on iPad because there's no App Store approval cycle on updates and no storage negotiation. The obvious downsides are no offline use, no AUv3, and no Audiobus/AUM routing, which for a lot of people here is disqualifying on its own.\n\nDisclosure: I build one of these - Jam-a-Lot, browser-based, text-chart-driven, with a rhythm section that reacts to mic input. So I'm arguing for my own camp and you should discount accordingly. Mods, happy to remove.\n\nReal question for the sub: has anyone found a stems-based app that lets you meaningfully edit the harmony? I've assumed it's technically impossible past a certain point, but I'd like to be wrong.",
+          "disclosure": "Disclosure: I build one of these - Jam-a-Lot, browser-based, text-chart-driven, with a rhythm section that reacts to mic input. So I'm arguing for my own camp and you should discount accordingly. Mods, happy to remove.",
+          "painPointAddressed": "Studio-stem play-along apps cannot be edited - no chord changes, no added bars, no clean transposition - which fails the most common real-world practice needs.",
+          "subredditRules": "r/ipadmusic is friendly to app discussion and to developers who identify themselves, but expects devs to flair or state affiliation and not to post repeated launch announcements. Straight ads and repeated promo from the same account get removed; a dev answering questions in a genuine discussion thread is normal and welcome here.",
+          "postingGuidance": "This is the most developer-tolerant venue on the list, but state affiliation in the body anyway rather than relying on flair. Acknowledge the iPad-specific downsides up front - no AUv3, no offline, no AUM routing - because this sub will find them immediately and respect you more for naming them first. Post on a weekend morning. Stay in the comments answering routing and latency questions."
+        }
+      ]
+    },
+    {
+      "topicSlug": "blue-bossa-backing-track",
+      "youtubeCommunity": {
+        "post": "Blue Bossa gets handed to every beginner and then played wrong for the next ten years - usually because the backing track underneath it isn't really a bossa.\n\nTwo things go missing. First, the clave. A lot of play-along bossas are just a swing drummer playing straight eighths with a rimclick on 4, which is not the same thing at all. The 2-3 or 3-2 pattern has to actually be there, and the whole band has to be oriented to it, or the tune sits flat no matter how good your lines are.\n\nSecond, the piano. Bossa comping is not block chords on beats. It's a syncopated, off-beat pattern with the thumb and the top voice doing different jobs, and it interlocks with the clave rather than doubling it.\n\nThen there's the harmonic thing everyone glosses over: bars 17 to 20 modulate to Db major, and most players either don't hear it or panic. It's a half step up from the tonic minor. Sit on that Ebm7-Ab7-Dbmaj7 slowly until it stops feeling like a different tune.\n\nAnyone else's first tune? And what would you hand a beginner instead?\n\nhttps://jamalong.vercel.app/",
+        "poll": {
+          "question": "Blue Bossa - what still catches you out?",
+          "options": [
+            "The Db major modulation at bar 17",
+            "Sitting in the clave instead of on top of it",
+            "Not defaulting to C minor pentatonic",
+            "Nothing, it's my warm-up"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Your Blue Bossa backing track isn't actually a bossa.",
+          "script": "Your Blue Bossa backing track isn't actually a bossa.\n\nListen. That's a swing drummer playing straight eighths with a rimclick. No clave. That's not the feel.\n\nHere's the actual thing. Hear that pattern? Three side, two side. The whole band's oriented to it - the bass is landing with it, the piano's playing between it.\n\nAnd the piano is the giveaway. If it's block chords on the beat, it's fake. Real bossa comping is syncopated and off the beat and it interlocks with the clave.\n\nNow the bar everyone fluffs. Bar 17. It goes to Db major, a half step up. Most people just keep playing C minor over the whole tune and wonder why bar 17 sounds bad.\n\nSlow it down and sit there.",
+          "onScreenText": [
+            "swing drummer + straight 8ths != bossa",
+            "listen for the CLAVE",
+            "3 side / 2 side",
+            "piano = syncopated, not on the beat",
+            "bar 17: modulates to Db major",
+            "stop playing C minor over everything"
+          ],
+          "caption": "The Db major modulation at bar 17 is the whole tune. Stop scaling C minor over it.",
+          "hashtags": [
+            "#bluebossa",
+            "#jazz",
+            "#bossanova",
+            "#jazzstandards",
+            "#latinjazz",
+            "#practiceroom"
+          ],
+          "durationTarget": "0:29"
+        },
+        {
+          "platform": "reels",
+          "hook": "Blue Bossa with an actual clave underneath it.",
+          "script": "Blue Bossa with an actual clave underneath it, and why that changes how your lines sit.\n\nHere's the drums alone. That's the clave - the three side, then the two side. Everything in the band is oriented to that pattern, not just laid on top of it.\n\nNow the bass. Notice it's not walking. Bossa bass is a root-fifth figure locking with the surdo pulse, and it leaves enormous space in the middle of the texture.\n\nThe piano. This is the part play-alongs usually get wrong. It's not block chords on beats one and three - it's syncopated, offbeat, and it fits into the holes the clave leaves.\n\nWhich means as a soloist, you've got a very specific job. There's a lot of room and the temptation is to fill it with eighth notes. Don't. Play into the clave.\n\nThen bar 17 - Ebm7, Ab7, Dbmaj7. It modulates to Db major, a half step above the tonic minor. That's where the tune actually lives.\n\nPlay it slow first. It's not a beginner tune, it's just a tune beginners get given.",
+          "onScreenText": [
+            "the clave: 3 side / 2 side",
+            "bass: root-fifth, not walking",
+            "piano: syncopated, between the clave",
+            "soloist: play INTO the clave",
+            "bar 17: Ebm7 Ab7 Dbmaj7 -> Db major",
+            "not a beginner tune"
+          ],
+          "caption": "Blue Bossa with real clave and a bass that isn't walking. The Db major modulation at bar 17 is the part worth slowing down for.",
+          "hashtags": [
+            "#bluebossa",
+            "#bossanova",
+            "#jazzstandards",
+            "#latinjazz",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:46"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Blue Bossa backing track with drums and real clave.",
+          "script": "Blue Bossa backing track with drums, and how to tell if the clave is real.\n\nThree checks. One: is there an actual clave pattern, or just straight eighths with a rimclick? Two: is the bass playing a root-fifth bossa figure, or walking like it's a swing tune? Three: is the piano syncopated and off the beat, or block chords on the downbeats?\n\nIf it fails those, it's a swing track wearing a bossa hat.\n\nJam-a-Lot generates Latin tunes with authentic clave and montuno voicings, plus a rhythm section that reads your microphone - it follows your dynamics and fills your phrase gaps.\n\nYou can also change the tempo, transpose Blue Bossa to any key with no audio artifacts, and edit the chart if your version of the bridge is different.\n\nBrowser-based, over 1,000 standards, three free with no signup.\n\nSearch Jam-a-Lot.",
+          "onScreenText": [
+            "BLUE BOSSA BACKING TRACK + DRUMS",
+            "1. real clave or fake rimclick?",
+            "2. root-fifth bass, not walking",
+            "3. syncopated piano, not blocks",
+            "authentic clave + montuno voicings",
+            "any key, any tempo, editable chart"
+          ],
+          "caption": "A Blue Bossa backing track with real clave and drums, transposable to any key with no artifacts. Browser-based, 1,000+ standards, three free tunes with no signup.",
+          "hashtags": [
+            "#bluebossabackingtrack",
+            "#bluebossa",
+            "#bossanova",
+            "#jazzbackingtrack",
+            "#latinjazz"
+          ],
+          "durationTarget": "0:37"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "Blue Bossa is not a beginner tune, it's a tune beginners get given",
+          "body": "Every jam session hands Blue Bossa to the newest person in the room, and I think it does them a disservice.\n\nThe surface reason it's chosen is fair: sixteen bars, minor key, no fast-moving harmony, a memorable head. But the things that make it actually work are not beginner things.\n\nThe modulation. Bars 17 to 20 in the standard chart go Ebm7, Ab7, Dbmaj7 - a ii-V-I into Db major, a half step above the C minor tonic. Beginners tend to hear the whole tune as \"C minor\", play C minor pentatonic over everything, and then land on a note that's wrong for four bars without understanding why. Learning to hear that shift is a genuine skill and it's the first thing to actually practise on this tune.\n\nThe feel. Bossa is not swing played straight. The bass is not walking - it's a root-fifth figure locked to the pulse. The piano is syncopated and lives in the gaps of the clave, not on the downbeats. A soloist who plays continuous eighth notes over it flattens the whole thing, because the tune's character is in the space.\n\nThe tempo trap. Most students play it too fast, because at medium tempo the head is easy and the solos feel exposed at slow tempos. But the modulation only teaches you anything if you're slow enough to hear it coming.\n\nWhat I'd suggest instead as a first tune: a Bb blues, until the form is unconscious. Then Blue Bossa, treated as an intermediate tune about a key change rather than a beginner tune about a minor scale.\n\nDisclosure: I build Jam-a-Lot, a play-along app with clave-accurate Latin feels, so my interest in \"the bossa in your play-along isn't a real bossa\" is not disinterested. Mods, remove if that's disqualifying.\n\nInterested in what people would nominate as the actual best first standard. I've heard good arguments for Autumn Leaves and for just playing blues for a year.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a play-along app with clave-accurate Latin feels, so my interest in \"the bossa in your play-along isn't a real bossa\" is not disinterested. Mods, remove if that's disqualifying.",
+          "painPointAddressed": "Play-along tracks that render bossa as swing-with-straight-eighths, and the Db major modulation in bars 17-20 that beginners never learn to hear.",
+          "subredditRules": "r/Jazz permits opinionated musical essays and encourages them, but removes self-promotion that isn't secondary and disclosed. No links to your own product in the title or as the post's payload.",
+          "postingGuidance": "This kind of 'popular opinion challenged' post performs well in r/Jazz and will draw disagreement - lean into it rather than defending. No URL. Post weekday evening US Eastern. Do not reply to comments with a second product mention; one disclosure per thread is the limit."
+        },
+        {
+          "venue": "JazzGuitar.be",
+          "title": "Comping a bossa without turning it into swing with straight eighths",
+          "body": "A question about right-hand approach on Latin feels, prompted by hearing myself on a recording and not liking it.\n\nI have been comping bossas the way I comp swing tunes - reacting to the soloist, placing chords where the line leaves room - and on playback it was obvious that I was doing something wrong. The tune was Blue Bossa at a medium tempo and what I heard was a swing guitarist playing even eighths over a Latin drum pattern. Two people in the same room playing different music.\n\nWhat I have since worked out, and I would welcome correction from anyone who plays this repertoire properly:\n\nThe clave is not a groove you sit on top of. It is a structural pattern, and every part in the ensemble has a defined relationship to it. On guitar this means the chord placements are not free - they belong to specific points in the two-bar cycle, and improvising the placement the way you would on a swing tune fights the drums.\n\nThe classic bossa guitar figure - thumb keeping the bass pulse, fingers placing the chord syncopations against it - exists because it encodes that relationship. Playing it feels restrictive at first, and I think that restriction is the point. Once it is under the hands you can vary it, but you have to know what you are varying from.\n\nThe piano's role in a bossa is different from swing comping and it changes what the guitar should do. If the piano is playing the syncopated pattern in the gaps of the clave, a guitarist adding independent syncopations creates mud. Somebody has to keep the pattern.\n\nAn exercise that helped: play the two-bar clave on a single muted string, out loud, for a full chorus of the tune, before touching a chord. Most of us cannot actually sing the pattern from memory, which explains a great deal.\n\nDisclosure: I build a play-along application called Jam-a-Lot which generates Latin feels with clave-accurate parts and montuno voicings, so I have a commercial interest in the subject and should be read with that in mind. Moderators, please remove if this is inappropriate for the board.\n\nMy question for the more experienced Latin players here: on a bossa, when the piano is already playing the syncopated pattern, does the guitar lay out, double it, or find a third role? I have heard all three on records and I cannot work out the rule.",
+          "disclosure": "Disclosure: I build a play-along application called Jam-a-Lot which generates Latin feels with clave-accurate parts and montuno voicings, so I have a commercial interest in the subject and should be read with that in mind. Moderators, please remove if this is inappropriate for the board.",
+          "painPointAddressed": "Backing tracks that render bossa as swing with straight eighths, leaving players without a clave-accurate reference to learn correct comping placement against.",
+          "subredditRules": "JazzGuitar.be expects members to contribute musically before mentioning anything commercial, and keeps product announcements out of the technique boards. Vendors must self-identify. A genuine technique question with a disclosed affiliation is the acceptable form; a product post dressed as a question is not.",
+          "postingGuidance": "Formal register, full sentences, no emoji, no bold headers. Ask a real question you actually want answered and be prepared for a long, detailed reply from someone who knows more than you - engage with it substantively. No URL. Weekday posting. Do not bump your own thread."
+        }
+      ]
+    }
+  ]
+}

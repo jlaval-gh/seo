@@ -133,7 +133,9 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
   const coldDeep = '#2b323d';
   const warm = palette[1] ?? '#f59027';
   const warmDeep = '#8c3d0d';
-  const badgeColor = palette[2] ?? '#ffd08a';
+  // The badge is fixed brand amber rather than a palette slot: prompt palettes
+  // are not ordered consistently, and a dark badge defeats its purpose.
+  const badgeColor = '#ffd08a';
 
   // Deterministic pseudo-random from the seed drives the figure placement so a
   // given prompt always renders identically.
@@ -145,7 +147,10 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
 
   const caption = wrap((params.captionText ?? 'CAPTION').toUpperCase(), portrait ? 14 : 20, 2);
   const captionSize = portrait ? 62 : 76;
-  const captionY = portrait ? h * 0.68 : h * 0.66;
+  // Caption sits in the lower third with the badge below it; figures are
+  // anchored above the band so nothing important is covered by the text.
+  const captionY = h * 0.8;
+  const figureBaseY = h * 0.54;
 
   const gridLines: string[] = [];
   for (let i = 1; i < 12; i += 1) {
@@ -154,17 +159,30 @@ export function renderMockThumbnail(params: GenerateImageParams): string {
   }
 
   // Left: rigid metronome. Right: three stylized players with warm rim light.
+  // Skin tones vary deliberately, matching the channel's casting policy.
+  const skinTones = ['#8d5524', '#c68642', '#f1c27d'];
+  const shirtTones = ['#b9541b', '#e0a458', '#8a3d12'];
   const figures: string[] = [];
   for (let i = 0; i < 3; i += 1) {
-    const cx = mid + (w - mid) * (0.24 + i * 0.26) + (rand() - 0.5) * 14;
-    const baseY = h * (portrait ? 0.62 : 0.66);
-    const scale = 0.86 + rand() * 0.28;
-    const headR = 30 * scale;
+    const cx = mid + (w - mid) * (0.22 + i * 0.28) + (rand() - 0.5) * 10;
+    const scale = (portrait ? 0.72 : 0.9) * (0.9 + rand() * 0.2);
+    const headR = 26 * scale;
+    const torsoH = 96 * scale;
+    const shoulderW = 44 * scale;
+    const headY = figureBaseY - torsoH - headR * 1.4;
+
     figures.push(`
-      <g opacity="0.95">
-        <ellipse cx="${cx.toFixed(1)}" cy="${(baseY + 8).toFixed(1)}" rx="${(52 * scale).toFixed(1)}" ry="${(12 * scale).toFixed(1)}" fill="#000" opacity="0.28"/>
-        <circle cx="${cx.toFixed(1)}" cy="${(baseY - 150 * scale).toFixed(1)}" r="${headR.toFixed(1)}" fill="${['#8d5524', '#c68642', '#f1c27d'][i]}"/>
-        <path d="M ${(cx - 46 * scale).toFixed(1)} ${baseY.toFixed(1)} Q ${cx.toFixed(1)} ${(baseY - 130 * scale).toFixed(1)} ${(cx + 46 * scale).toFixed(1)} ${baseY.toFixed(1)} Z" fill="${['#e0a458', '#d97316', '#ffb454'][i]}"/>
+      <g opacity="0.96">
+        <ellipse cx="${cx.toFixed(1)}" cy="${(figureBaseY + 6).toFixed(1)}" rx="${(shoulderW * 1.15).toFixed(1)}" ry="${(10 * scale).toFixed(1)}" fill="#000" opacity="0.3"/>
+        <path d="M ${(cx - shoulderW).toFixed(1)} ${figureBaseY.toFixed(1)}
+                 L ${(cx - shoulderW * 0.78).toFixed(1)} ${(figureBaseY - torsoH).toFixed(1)}
+                 Q ${cx.toFixed(1)} ${(figureBaseY - torsoH - 16 * scale).toFixed(1)} ${(cx + shoulderW * 0.78).toFixed(1)} ${(figureBaseY - torsoH).toFixed(1)}
+                 L ${(cx + shoulderW).toFixed(1)} ${figureBaseY.toFixed(1)} Z"
+              fill="${shirtTones[i]}" stroke="#3a1a08" stroke-width="${(2.5 * scale).toFixed(1)}"/>
+        <circle cx="${cx.toFixed(1)}" cy="${headY.toFixed(1)}" r="${headR.toFixed(1)}" fill="${skinTones[i]}" stroke="#3a1a08" stroke-width="${(2.5 * scale).toFixed(1)}"/>
+        <path d="M ${(cx - shoulderW * 0.7).toFixed(1)} ${(figureBaseY - torsoH * 0.72).toFixed(1)}
+                 q ${(shoulderW * 0.7).toFixed(1)} ${(30 * scale).toFixed(1)} ${(shoulderW * 1.4).toFixed(1)} 0"
+              fill="none" stroke="${skinTones[i]}" stroke-width="${(11 * scale).toFixed(1)}" stroke-linecap="round"/>
       </g>`);
   }
 

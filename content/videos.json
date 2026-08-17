@@ -1,0 +1,1231 @@
+{
+  "generatedAt": "2026-08-17T07:37:59.477Z",
+  "videos": [
+    {
+      "slug": "backing-track-that-listens",
+      "topicSlug": "backing-track-that-listens",
+      "format": "long",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 1,
+      "primaryKeyword": "interactive jazz play along",
+      "secondaryKeywords": [
+        "backing track that listens",
+        "reactive jazz backing track",
+        "jazz play along app browser",
+        "ai rhythm section",
+        "responsive jazz accompaniment",
+        "blues in f play along"
+      ],
+      "titles": {
+        "searchExact": "Interactive Jazz Play Along That Listens To What You Play",
+        "browseCtr": [
+          "I Played Quieter. The Band Went With Me.",
+          "Your Backing Track Isn't Listening. Mine Is.",
+          "The Play-Along That Answers Back"
+        ]
+      },
+      "description": {
+        "hook": "Every play-along I've practiced with plays the same 12 bars whether I whisper or scream. Jam-a-Lot runs a listening band that hears the horn in the room and changes what it plays.",
+        "body": "This is a full walkthrough of the Real-Time Listening Band in Jam-a-Lot, layer by layer, over a 12-bar jazz blues in F. The band takes microphone input and tracks four things: how loud you're playing, how many notes per bar you're throwing down, what register you're sitting in, and where your phrases stop. Those four signals drive the rhythm section in real time.\n\nThe listening layers run L0 through L4. L0 is a straight play-along with no reaction, which is what most apps give you. L1 tracks dynamics, so the drums and piano pull back when you drop to a whisper on the third chorus. L2 adds onset density and pitch register, so a run of sixteenths up high gets a busier ride cymbal and a lighter left hand from the piano. L3 watches for phrase gaps and drops a fill into the hole you left instead of talking over you. L4 is motif catching, where a short repeated figure comes back at you in the comping.\n\nI play the same chorus twice in this video, once at L0 and once at L4, so you can hear exactly what the listening is doing. Nothing else changes — same tempo, same drummer, same voicings. The only variable is whether the band is paying attention. Blues in F is one of the three free tunes in guest mode, so you can open the app and do this yourself before you make any account.\n\nJam-a-Lot runs in the browser and stays under 500MB on device. No install, no sample library download, no waiting.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The problem: tracks that never react"
+          },
+          {
+            "time": "0:40",
+            "label": "What L0 through L4 actually mean"
+          },
+          {
+            "time": "1:30",
+            "label": "L1 — dynamics tracking on Blues in F"
+          },
+          {
+            "time": "2:25",
+            "label": "L2 — onset density and register"
+          },
+          {
+            "time": "3:20",
+            "label": "L3 — phrase gaps and automatic fills"
+          },
+          {
+            "time": "4:20",
+            "label": "L4 — motif catching"
+          },
+          {
+            "time": "5:15",
+            "label": "Same chorus, listening off vs listening on"
+          },
+          {
+            "time": "6:05",
+            "label": "Setting your mic up in the browser"
+          },
+          {
+            "time": "6:35",
+            "label": "Go play it yourself"
+          }
+        ],
+        "links": [
+          {
+            "label": "Play free in your browser",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Subscribe to the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzpracticing",
+          "#playalong",
+          "#jazzimprovisation",
+          "#backingtrack",
+          "#jazzblues",
+          "#jamalot"
+        ],
+        "full": "Every play-along I've practiced with plays the same 12 bars whether I whisper or scream. Jam-a-Lot runs a listening band that hears the horn in the room and changes what it plays.\n\nThis is a full walkthrough of the Real-Time Listening Band in Jam-a-Lot, layer by layer, over a 12-bar jazz blues in F. The band takes microphone input and tracks four things: how loud you're playing, how many notes per bar you're throwing down, what register you're sitting in, and where your phrases stop. Those four signals drive the rhythm section in real time.\n\nThe listening layers run L0 through L4. L0 is a straight play-along with no reaction, which is what most apps give you. L1 tracks dynamics, so the drums and piano pull back when you drop to a whisper on the third chorus. L2 adds onset density and pitch register, so a run of sixteenths up high gets a busier ride cymbal and a lighter left hand from the piano. L3 watches for phrase gaps and drops a fill into the hole you left instead of talking over you. L4 is motif catching, where a short repeated figure comes back at you in the comping.\n\nI play the same chorus twice in this video, once at L0 and once at L4, so you can hear exactly what the listening is doing. Nothing else changes — same tempo, same drummer, same voicings. The only variable is whether the band is paying attention. Blues in F is one of the three free tunes in guest mode, so you can open the app and do this yourself before you make any account.\n\nJam-a-Lot runs in the browser and stays under 500MB on device. No install, no sample library download, no waiting.\n\nCHAPTERS\n0:00 The problem: tracks that never react\n0:40 What L0 through L4 actually mean\n1:30 L1 — dynamics tracking on Blues in F\n2:25 L2 — onset density and register\n3:20 L3 — phrase gaps and automatic fills\n4:20 L4 — motif catching\n5:15 Same chorus, listening off vs listening on\n6:05 Setting your mic up in the browser\n6:35 Go play it yourself\n\nLINKS\nPlay free in your browser: https://jamalong.vercel.app/\nSubscribe to the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzpracticing #playalong #jazzimprovisation #backingtrack #jazzblues #jamalot"
+      },
+      "outline": {
+        "durationTarget": "6:45",
+        "beats": [
+          {
+            "t": "0:00-0:40",
+            "title": "Cold open — the deaf backing track",
+            "action": "Split screen: phone running a static play-along on the left, horn player on the right playing a whisper-soft chorus. Track volume never moves. Meter on screen flatlines.",
+            "onScreen": "It cannot hear you.",
+            "vo": "Watch the meter. I just dropped from forte to nothing, and the band did not move a hair. That's every backing track I practiced with for fifteen years."
+          },
+          {
+            "t": "0:40-1:30",
+            "title": "The L0-L4 ladder",
+            "action": "Screen recording of the Jam-a-Lot listening panel, cursor stepping down the L0 to L4 selector with a one-line caption per level.",
+            "onScreen": "L0 static · L1 dynamics · L2 density + register · L3 phrase gaps · L4 motif",
+            "vo": "Jam-a-Lot has five listening levels. L0 is the dumb track everyone ships. Each level up hands the band one more thing it's allowed to notice about your playing."
+          },
+          {
+            "t": "1:30-2:25",
+            "title": "L1 — dynamics",
+            "action": "Blues in F at 120, Philly Joe on drums. Play chorus one full, chorus two at a whisper. Cut to the input level meter next to the band's output level responding.",
+            "onScreen": "L1: the band follows you down",
+            "vo": "Second chorus I'm barely putting air through the horn. Listen to the ride — Philly Joe backs off the bell and moves to the shoulder, and the piano thins out to two-note shells."
+          },
+          {
+            "t": "2:25-3:20",
+            "title": "L2 — onset density and register",
+            "action": "Play a sparse, low, half-note chorus, then a busy double-time run up to the top of the horn. On-screen density counter climbs.",
+            "onScreen": "Notes per bar → band energy",
+            "vo": "Now it's counting attacks and watching where I'm sitting on the horn. Low and sparse gets me space. Up high, sixteenths, and the drums start filling underneath instead of waiting."
+          },
+          {
+            "t": "3:20-4:20",
+            "title": "L3 — phrase gaps become fills",
+            "action": "Deliberately play a two-bar phrase then rest two bars. Drummer answers in the hole. Repeat three times with different gap lengths.",
+            "onScreen": "Leave a hole. Somebody fills it.",
+            "vo": "This is the one that changed how I practice. I stop, and instead of the loop marching on, the drums answer. Short gap, short answer. Two whole bars, and Philly Joe takes the whole two bars."
+          },
+          {
+            "t": "4:20-5:15",
+            "title": "L4 — motif catching",
+            "action": "Play a three-note motif on the IV chord, repeat it, then stop. Piano echoes the shape in the comping. Slow-motion replay with the motif notated on screen.",
+            "onScreen": "It caught the lick",
+            "vo": "I played that little bent third figure twice, and the piano just handed it back to me inside the comping. That is not a loop. That's the band listening for repetition and doing something with it."
+          },
+          {
+            "t": "5:15-6:05",
+            "title": "A/B the same chorus",
+            "action": "Same recorded solo audio dubbed over the L0 render, then over the L4 render, hard cut between them with a big label.",
+            "onScreen": "Identical solo. Two different bands.",
+            "vo": "Same solo, same tempo, same drummer, same voicings. Only the listening level changed. Tell me in the comments which one you'd rather have in the practice room."
+          },
+          {
+            "t": "6:05-6:35",
+            "title": "Mic setup in 30 seconds",
+            "action": "Browser permission prompt, input selector, level calibration bar going green. Show it working with a laptop's built-in mic.",
+            "onScreen": "Built-in mic is fine",
+            "vo": "Browser asks for the mic, you pick an input, you play a couple of bars to calibrate. Laptop mic works. No interface required."
+          },
+          {
+            "t": "6:35-6:45",
+            "title": "CTA",
+            "action": "App landing page, guest mode button, Blues in F card highlighted.",
+            "onScreen": "jamalong.vercel.app — 3 free tunes, no signup",
+            "vo": "Blues in F, Oleo, and Mr. P.C. are free in guest mode. Go leave a gap and see what happens."
+          }
+        ]
+      },
+      "script": "NARRATION BED — long form, conversational, played live where noted.\n\n[0:00 COLD OPEN]\n\"Watch the meter. I just dropped from forte down to nothing, and the band did not move a hair.\"\n(beat)\n\"That's every backing track I practiced with for fifteen years. It's a recording. Recordings don't care.\"\n\n[0:40 THE LADDER]\n\"Jam-a-Lot runs what it calls a listening band, and it has five settings — L0 through L4. L0 is the dumb track everybody ships. Each step up hands the band one more thing it's allowed to notice about you: how loud you are, how many notes you're playing, where you're sitting on the horn, and where you stop.\"\n\n[1:30 L1 — play chorus 1 at full volume, chorus 2 at a whisper]\n\"Blues in F, one-twenty, Philly Joe on the kit. First chorus I'm playing out.\"\n(play)\n\"Second chorus I'm barely putting air through it. Listen to the ride — he comes off the bell, moves to the shoulder of the cymbal, and the piano thins down to two-note shells. Nobody told it to. It heard me.\"\n\n[2:25 L2 — sparse low chorus, then a busy high chorus]\n\"Level two adds onset density and register. It's counting attacks per bar and watching how high I'm playing.\"\n(play sparse, low)\n\"Half notes down low, and it gives me room.\"\n(play busy, high)\n\"Now sixteenths at the top of the horn, and the drums stop waiting and start filling underneath me.\"\n\n[3:20 L3 — phrase and gap]\n\"This is the one that actually changed how I practice. Level three watches for the end of a phrase.\"\n(play two bars, rest two bars)\n\"I stopped, and instead of the loop marching on top of me, he answered. Short gap, short answer.\"\n(play one bar, rest four)\n\"Give it four bars and it takes four bars. If you've never practiced leaving space, this is the drill — the silence stops being dead air.\"\n\n[4:20 L4 — motif]\n\"Level four is motif catching. I'm going to play one small figure on the four chord, twice, then get out of the way.\"\n(play three-note figure, repeat, stop)\n\"There. The piano handed it back inside the comping. That's not a loop firing. It heard a repeat and did something with it.\"\n\n[5:15 A/B]\n\"Same solo. I recorded it once and ran it against L0 and against L4. Same tempo, same drummer, same voicings.\"\n(play A, play B)\n\"One of those is a track. One of those is a band.\"\n\n[6:05 SETUP]\n\"Setup is nothing. Browser asks for the mic, you pick an input, you play a couple bars so it can set the floor. I'm using the laptop mic right now. You don't need an interface, and you don't need to install anything — the whole thing stays under half a gig on device.\"\n\n[6:35 CTA]\n\"Blues in F, Oleo, and Mr. P.C. are free in guest mode at jamalong.vercel.app. Open it, turn the level up to four, and leave a gap. Tell me in the comments what it did.\"",
+      "cta": "Open jamalong.vercel.app in guest mode, put the listening band on L4, and play Blues in F leaving two-bar gaps. Comment with what the drummer did in your holes.",
+      "tags": [
+        "interactive jazz play along",
+        "jazz backing track",
+        "backing track that listens",
+        "ai rhythm section",
+        "jazz practice app",
+        "blues in f backing track",
+        "jazz improvisation practice",
+        "reactive backing track",
+        "browser jazz app",
+        "jamalot",
+        "call and response jazz",
+        "jazz play along free"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The problem: tracks that never react"
+        },
+        {
+          "time": "0:40",
+          "title": "What L0 through L4 actually mean"
+        },
+        {
+          "time": "1:30",
+          "title": "L1 — dynamics tracking on Blues in F"
+        },
+        {
+          "time": "2:25",
+          "title": "L2 — onset density and register"
+        },
+        {
+          "time": "3:20",
+          "title": "L3 — phrase gaps and automatic fills"
+        },
+        {
+          "time": "4:20",
+          "title": "L4 — motif catching"
+        },
+        {
+          "time": "5:15",
+          "title": "Same chorus, listening off vs listening on"
+        },
+        {
+          "time": "6:05",
+          "title": "Setting your mic up in the browser"
+        },
+        {
+          "time": "6:35",
+          "title": "Go play it yourself"
+        }
+      ]
+    },
+    {
+      "slug": "trading-fours-drummer",
+      "topicSlug": "trading-fours-drummer",
+      "format": "long",
+      "intent": "utility",
+      "feature": "trading",
+      "priority": 1,
+      "primaryKeyword": "practice trading 4s",
+      "secondaryKeywords": [
+        "trading fours jazz",
+        "trading 8s practice",
+        "jazz drummer play along",
+        "trade fours backing track",
+        "rhythm changes trading",
+        "practice trading with drummer"
+      ],
+      "titles": {
+        "searchExact": "How To Practice Trading 4s When You Have No Drummer",
+        "browseCtr": [
+          "I Traded 4s With Elvin For An Hour",
+          "Trading 4s Alone Is Finally Possible",
+          "The Drummer Answered My Phrase, Not A Loop"
+        ]
+      },
+      "description": {
+        "hook": "Trading fours is the one thing you genuinely cannot practice alone — until the drummer on the other side of the bar line actually listens to what you just played.",
+        "body": "Jam-a-Lot's Interactive Trading mode lets you trade 4s and 8s with four drummer avatars: Philly Joe, Elvin, Tony, and Max. The mic hears your four bars, and the drum response is shaped by what you played — your dynamic level, how dense your phrase was, and whether you left the last bar open. Play a quiet, spare four and you get a quiet, spare four back. End your phrase on a rimshot-friendly accent and the answer picks it up.\n\nIn this video I run trading over a jazz blues in F at 160 and over Oleo at 240, so you can hear how the responses scale with tempo. I trade with all four avatars on the same phrase so the difference in personality is obvious: Philly Joe answers with crisp rimshot bebop phrasing and that snapped snare, Elvin comes back with a triplet undertow that blurs the bar line, Tony breaks the time up and keeps four on the hi-hat underneath, and Max answers thematically — he takes the shape of your phrase and develops it on the snare and toms.\n\nI also cover the practical side: how to count yourself in so you don't lose the form during the trade, how 8s change the drill, and the classic exercise of trading with yourself — playing your four, then singing the drummer's four back before he plays it, to train your ear for phrase symmetry.\n\nEverything runs in the browser. Blues in F and Oleo are both free in guest mode.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why trading 4s is impossible to practice alone"
+          },
+          {
+            "time": "0:45",
+            "label": "How the trade actually works (mic → response)"
+          },
+          {
+            "time": "1:35",
+            "label": "Blues in F at 160 — first trade"
+          },
+          {
+            "time": "2:30",
+            "label": "Same phrase, four different drummers"
+          },
+          {
+            "time": "3:40",
+            "label": "Loud vs soft — the answer follows you"
+          },
+          {
+            "time": "4:30",
+            "label": "Trading 8s over Oleo at 240"
+          },
+          {
+            "time": "5:25",
+            "label": "Not losing the form during your rest"
+          },
+          {
+            "time": "6:10",
+            "label": "The sing-the-answer-first drill"
+          },
+          {
+            "time": "6:50",
+            "label": "Set it up in guest mode"
+          }
+        ],
+        "links": [
+          {
+            "label": "Trade 4s free in your browser",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Subscribe for more practice drills",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#tradingfours",
+          "#jazzdrums",
+          "#jazzpractice",
+          "#playalong",
+          "#jazzimprovisation",
+          "#jamalot"
+        ],
+        "full": "Trading fours is the one thing you genuinely cannot practice alone — until the drummer on the other side of the bar line actually listens to what you just played.\n\nJam-a-Lot's Interactive Trading mode lets you trade 4s and 8s with four drummer avatars: Philly Joe, Elvin, Tony, and Max. The mic hears your four bars, and the drum response is shaped by what you played — your dynamic level, how dense your phrase was, and whether you left the last bar open. Play a quiet, spare four and you get a quiet, spare four back. End your phrase on a rimshot-friendly accent and the answer picks it up.\n\nIn this video I run trading over a jazz blues in F at 160 and over Oleo at 240, so you can hear how the responses scale with tempo. I trade with all four avatars on the same phrase so the difference in personality is obvious: Philly Joe answers with crisp rimshot bebop phrasing and that snapped snare, Elvin comes back with a triplet undertow that blurs the bar line, Tony breaks the time up and keeps four on the hi-hat underneath, and Max answers thematically — he takes the shape of your phrase and develops it on the snare and toms.\n\nI also cover the practical side: how to count yourself in so you don't lose the form during the trade, how 8s change the drill, and the classic exercise of trading with yourself — playing your four, then singing the drummer's four back before he plays it, to train your ear for phrase symmetry.\n\nEverything runs in the browser. Blues in F and Oleo are both free in guest mode.\n\nCHAPTERS\n0:00 Why trading 4s is impossible to practice alone\n0:45 How the trade actually works (mic → response)\n1:35 Blues in F at 160 — first trade\n2:30 Same phrase, four different drummers\n3:40 Loud vs soft — the answer follows you\n4:30 Trading 8s over Oleo at 240\n5:25 Not losing the form during your rest\n6:10 The sing-the-answer-first drill\n6:50 Set it up in guest mode\n\nLINKS\nTrade 4s free in your browser: https://jamalong.vercel.app/\nSubscribe for more practice drills: https://www.youtube.com/@jamalot-jazz\n\n#tradingfours #jazzdrums #jazzpractice #playalong #jazzimprovisation #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:05",
+        "beats": [
+          {
+            "t": "0:00-0:45",
+            "title": "The gap in your practice",
+            "action": "Player at a music stand, metronome clicking. He plays four bars, then sits in silence for four bars looking at the camera.",
+            "onScreen": "This is what trading 4s alone sounds like",
+            "vo": "Four bars of me. Then four bars of nothing. You cannot practice a conversation by yourself."
+          },
+          {
+            "t": "0:45-1:35",
+            "title": "How the trade works",
+            "action": "Screen recording: trading panel, 4s/8s toggle, drummer avatar selector. Waveform of the player's four bars feeding into the response indicator.",
+            "onScreen": "Your 4 → analysed → his 4",
+            "vo": "The mic hears your four bars. Dynamics, note density, where your phrase ends. That shapes what comes back, so it's an answer, not a canned lick."
+          },
+          {
+            "t": "1:35-2:30",
+            "title": "First trade — Blues in F, 160",
+            "action": "Full head of the blues, then trades start. Camera stays wide so you see the player stop and the kit answer. Chorus counter on screen.",
+            "onScreen": "Blues in F · 160 · Philly Joe",
+            "vo": "Blues in F, one-sixty, Philly Joe. Head, then straight into fours. Listen for how his answer lands right on the top of my next four."
+          },
+          {
+            "t": "2:30-3:40",
+            "title": "Same phrase, four drummers",
+            "action": "Play the identical four-bar phrase four times, cutting the avatar between each. Name card wipes in for each drummer.",
+            "onScreen": "PHILLY JOE / ELVIN / TONY / MAX",
+            "vo": "Same phrase from me every time. Philly Joe snaps it back with rimshots. Elvin buries it in triplets. Tony breaks the time and keeps four on the hi-hat. Max takes my shape and develops it."
+          },
+          {
+            "t": "3:40-4:30",
+            "title": "Dynamics carry across the bar line",
+            "action": "Trade a very soft, spare four; then trade a loud, dense four. Level meter overlay showing his answer tracking yours.",
+            "onScreen": "Play soft, get soft",
+            "vo": "Here's the part that matters. I play a whisper four and he answers at a whisper. Most trading apps answer at one volume forever."
+          },
+          {
+            "t": "4:30-5:25",
+            "title": "8s over Oleo at 240",
+            "action": "Switch tune to Oleo, tempo 240, format AABA marked on screen. Trade 8s so the trade lines up with the A sections.",
+            "onScreen": "Oleo · 32-bar AABA rhythm changes in Bb · 240",
+            "vo": "Oleo is thirty-two bars, AABA, rhythm changes in B-flat. At two-forty, fours go by fast, so trade eights and let the trade line up with the sections."
+          },
+          {
+            "t": "5:25-6:10",
+            "title": "Don't lose the form",
+            "action": "Overlay the form position readout during a rest. Show the player subdividing with a foot. Slow zoom on the bar counter.",
+            "onScreen": "Count during his four",
+            "vo": "The rest is where people fall off the form. Keep counting through his four. If you need a crutch, watch the bar counter for a couple of choruses, then cover it up."
+          },
+          {
+            "t": "6:10-6:50",
+            "title": "Sing the answer first",
+            "action": "Player plays four bars, then sings a four-bar answer out loud, then the drummer plays. Compare on screen.",
+            "onScreen": "Drill: sing his four before he plays it",
+            "vo": "Best drill in this mode. Play your four, sing what you think the answer should be, then hear what he does. You're training phrase symmetry, not licks."
+          },
+          {
+            "t": "6:50-7:05",
+            "title": "CTA",
+            "action": "Guest mode landing page, trading toggle, tune cards.",
+            "onScreen": "jamalong.vercel.app · free in guest mode",
+            "vo": "Blues in F and Oleo are free in guest mode. Pick a drummer and go have an argument with him."
+          }
+        ]
+      },
+      "script": "NARRATION BED — long form.\n\n[0:00]\n(plays four bars, then sits in silence for four)\n\"That's what trading fours by yourself sounds like. Four bars of me, four bars of nothing. You can't practice a conversation alone — and trading is a conversation. It's the one part of playing where the whole point is that somebody answers.\"\n\n[0:45]\n\"So here's what Jam-a-Lot is doing. The mic hears your four bars — how loud, how dense, where the phrase actually ends. That shapes the response. It isn't pulling a canned fill out of a folder.\"\n\n[1:35]\n\"Blues in F, one-sixty, Philly Joe behind the kit. Head first, then fours.\"\n(head, then trades)\n\"Notice his answer stops clean on beat four so I'm not fighting him for the downbeat.\"\n\n[2:30]\n\"Now the fun part. I'm going to play the exact same four-bar phrase and change nothing but the drummer.\"\n(plays phrase — Philly Joe)\n\"Philly Joe: crisp, rimshot-driven, straight bebop phrasing, and he snaps it back at you.\"\n(same phrase — Elvin)\n\"Elvin: triplets underneath everything. The bar line goes soft — you feel the pulse more than you count it.\"\n(same phrase — Tony)\n\"Tony: breaks the time up, and that four on the hi-hat is still ticking underneath, which is what lets him get away with it.\"\n(same phrase — Max)\n\"Max: thematic. He takes the shape of what I played and develops it, like it's a melody on the snare.\"\n\n[3:40]\n\"Watch the dynamics cross the bar line.\"\n(plays a soft, spare four)\n\"Whisper out, whisper back.\"\n(plays a loud dense four)\n\"Now I lean on it, and so does he. That's the thing a fixed audio stem cannot do for you.\"\n\n[4:30]\n\"Let's take it up. Oleo — thirty-two bars, AABA, rhythm changes in B-flat, and we're at two-forty. At that tempo four bars is gone before you've finished the thought, so switch to eights. Now the trade lines up with the sections and you always know where you are.\"\n(trades 8s)\n\n[5:25]\n\"Here's where people fall off: the rest. You stop playing and you stop counting. Keep subdividing through his eight. Leave the bar counter up for two choruses if you need it, then cover it with your hand and see if you still land.\"\n\n[6:10]\n\"Last thing, and it's the drill I'd actually give a student. Play your four. Then sing the answer you think should come — out loud, before he plays. Then listen to what he does.\"\n(demonstrates)\n\"You're not collecting licks. You're learning what a balanced four-bar phrase feels like from the other side.\"\n\n[6:50]\n\"Blues in F and Oleo are free in guest mode at jamalong.vercel.app. Pick your drummer. Tell me in the comments which one you argue with best.\"",
+      "cta": "Pick one drummer, trade 4s for a full ten choruses on Blues in F, then switch avatars and play the same phrase again. Comment which one changed your playing most.",
+      "tags": [
+        "practice trading 4s",
+        "trading fours jazz",
+        "trading 8s",
+        "jazz drummer play along",
+        "philly joe jones style",
+        "elvin jones style",
+        "tony williams style",
+        "max roach style",
+        "jazz practice app",
+        "oleo backing track",
+        "blues in f",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why trading 4s is impossible to practice alone"
+        },
+        {
+          "time": "0:45",
+          "title": "How the trade actually works"
+        },
+        {
+          "time": "1:35",
+          "title": "Blues in F at 160 — first trade"
+        },
+        {
+          "time": "2:30",
+          "title": "Same phrase, four different drummers"
+        },
+        {
+          "time": "3:40",
+          "title": "Loud vs soft — the answer follows you"
+        },
+        {
+          "time": "4:30",
+          "title": "Trading 8s over Oleo at 240"
+        },
+        {
+          "time": "5:25",
+          "title": "Not losing the form during your rest"
+        },
+        {
+          "time": "6:10",
+          "title": "The sing-the-answer-first drill"
+        },
+        {
+          "time": "6:50",
+          "title": "Set it up in guest mode"
+        }
+      ]
+    },
+    {
+      "slug": "ireal-pro-alternative",
+      "topicSlug": "ireal-pro-alternative",
+      "format": "long",
+      "intent": "disruption",
+      "feature": "realism",
+      "priority": 1,
+      "primaryKeyword": "ireal pro alternative",
+      "secondaryKeywords": [
+        "ireal pro vs",
+        "better than ireal pro",
+        "ireal pro sounds robotic",
+        "jazz play along app comparison",
+        "realistic jazz backing track",
+        "midi backing track problem"
+      ],
+      "titles": {
+        "searchExact": "iReal Pro Alternative: Why The MIDI Band Never Swings",
+        "browseCtr": [
+          "iReal Pro Has A Quantization Problem",
+          "I Stopped Practicing With iReal Pro",
+          "Why That App Makes You Play Stiff"
+        ]
+      },
+      "description": {
+        "hook": "iReal Pro is a great chart reader. As a band it's a metronome with chord symbols — and after a few years of it, the stiffness gets into your playing.",
+        "body": "This is an honest comparison, not a hit piece. iReal Pro solved a real problem: a chart library in your pocket with playback at any tempo in any key. What it did not solve is feel. The playback is quantized MIDI, so the eighth notes sit on a grid, the comping repeats on a cycle, and the drums do the same thing on bar 3 of every chorus forever. Practice against a grid long enough and you start playing to the grid.\n\nJam-a-Lot approaches the same problem from the acoustic side. The piano comps with two hands and real voice-leading connectors between chords, so a ii-V-I moves by common tone and half step instead of jumping between block shapes. The rhythm section is humanized — the dynamics move, the placement moves, the ride pattern is not a copy-paste. And the band listens: microphone input drives dynamics, note density, register, and phrase gaps, so what you play changes what it plays.\n\nIn this video I put a ii-V-I and a chorus of blues side by side, MIDI grid versus listening band, and point at exactly what's different: the eighth-note placement, the left-hand voicing motion, the fills that arrive because I stopped playing rather than because bar 8 arrived.\n\nWhere iReal Pro still wins: the sheer size of the community forum library and offline mobile use. Where this wins: it swings, it reacts, and it opens in a browser tab with nothing to install.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The honest case for iReal Pro"
+          },
+          {
+            "time": "0:50",
+            "label": "Quantization: what a grid does to your time"
+          },
+          {
+            "time": "1:45",
+            "label": "The looped comping problem"
+          },
+          {
+            "time": "2:40",
+            "label": "Side by side: ii-V-I voice leading"
+          },
+          {
+            "time": "3:35",
+            "label": "Side by side: a chorus of blues"
+          },
+          {
+            "time": "4:30",
+            "label": "Fills that come from your phrasing"
+          },
+          {
+            "time": "5:20",
+            "label": "What iReal Pro still does better"
+          },
+          {
+            "time": "6:05",
+            "label": "Who should actually switch"
+          }
+        ],
+        "links": [
+          {
+            "label": "Try the listening band free",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#irealpro",
+          "#jazzpractice",
+          "#playalong",
+          "#jazzapp",
+          "#backingtrack",
+          "#jamalot"
+        ],
+        "full": "iReal Pro is a great chart reader. As a band it's a metronome with chord symbols — and after a few years of it, the stiffness gets into your playing.\n\nThis is an honest comparison, not a hit piece. iReal Pro solved a real problem: a chart library in your pocket with playback at any tempo in any key. What it did not solve is feel. The playback is quantized MIDI, so the eighth notes sit on a grid, the comping repeats on a cycle, and the drums do the same thing on bar 3 of every chorus forever. Practice against a grid long enough and you start playing to the grid.\n\nJam-a-Lot approaches the same problem from the acoustic side. The piano comps with two hands and real voice-leading connectors between chords, so a ii-V-I moves by common tone and half step instead of jumping between block shapes. The rhythm section is humanized — the dynamics move, the placement moves, the ride pattern is not a copy-paste. And the band listens: microphone input drives dynamics, note density, register, and phrase gaps, so what you play changes what it plays.\n\nIn this video I put a ii-V-I and a chorus of blues side by side, MIDI grid versus listening band, and point at exactly what's different: the eighth-note placement, the left-hand voicing motion, the fills that arrive because I stopped playing rather than because bar 8 arrived.\n\nWhere iReal Pro still wins: the sheer size of the community forum library and offline mobile use. Where this wins: it swings, it reacts, and it opens in a browser tab with nothing to install.\n\nCHAPTERS\n0:00 The honest case for iReal Pro\n0:50 Quantization: what a grid does to your time\n1:45 The looped comping problem\n2:40 Side by side: ii-V-I voice leading\n3:35 Side by side: a chorus of blues\n4:30 Fills that come from your phrasing\n5:20 What iReal Pro still does better\n6:05 Who should actually switch\n\nLINKS\nTry the listening band free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#irealpro #jazzpractice #playalong #jazzapp #backingtrack #jamalot"
+      },
+      "outline": {
+        "durationTarget": "6:30",
+        "beats": [
+          {
+            "t": "0:00-0:50",
+            "title": "Credit where it's due",
+            "action": "Phone on the stand with a chart up. Player flips tunes, changes key, changes tempo. Genuinely positive tone.",
+            "onScreen": "It solved the chart problem",
+            "vo": "I've had this app on my phone since forever. Any tune, any key, any tempo, in your pocket. That was a real problem and it got solved."
+          },
+          {
+            "t": "0:50-1:45",
+            "title": "The grid",
+            "action": "Piano-roll style overlay showing MIDI eighth notes locked to a grid, then a waveform of a human ride cymbal with visible push and pull.",
+            "onScreen": "Every note on the line",
+            "vo": "Here's the problem. Quantized MIDI puts every attack on the line. Nobody in a rhythm section plays on the line. The ride pushes, the bass sits back, and that tension is the swing."
+          },
+          {
+            "t": "1:45-2:40",
+            "title": "The loop you can hum",
+            "action": "Play four choruses of a blues on the MIDI app, with a counter marking the identical fill in bar 4 of each chorus. Player mouths along with it.",
+            "onScreen": "Chorus 1 · 2 · 3 · 4 — same fill",
+            "vo": "Four choruses in and I can sing the fill before it happens. Once you can predict the band, you stop listening to it, and once you stop listening you're just running patterns."
+          },
+          {
+            "t": "2:40-3:35",
+            "title": "ii-V-I, voicings on screen",
+            "action": "Dm7 G7 Cmaj7 played by each. Notation overlay shows block-shape jumps versus common-tone and half-step motion in the inner voices.",
+            "onScreen": "Dm7 → G7 → Cmaj7",
+            "vo": "Same ii-V-I. On the grid, the shapes jump. Here the piano keeps the common tone, moves the third and seventh by a half step, and the whole thing feels connected instead of stacked."
+          },
+          {
+            "t": "3:35-4:30",
+            "title": "A chorus of blues, back to back",
+            "action": "Blues in F at 140, one chorus each, hard cut. Same tempo, same key, no processing.",
+            "onScreen": "Blues in F · 140 · same key, same tempo",
+            "vo": "Blues in F, one-forty, one chorus each. Don't take my word for it — listen to where the eighth notes land."
+          },
+          {
+            "t": "4:30-5:20",
+            "title": "Fills that answer you",
+            "action": "Play a phrase, leave a two-bar hole. MIDI app plays through it. Jam-a-Lot drops a fill into the hole.",
+            "onScreen": "I stopped. One of them noticed.",
+            "vo": "I left two bars open. The grid marched right through it. The listening band heard the gap and put something in it. That's the whole argument in one bar."
+          },
+          {
+            "t": "5:20-6:05",
+            "title": "Where iReal Pro still wins",
+            "action": "Honest to-camera segment with a bullet list. No snark.",
+            "onScreen": "Offline mobile · huge shared chart library",
+            "vo": "Two things it still does better: it works on a plane with no signal, and that community chart library is enormous. If those are your must-haves, keep it."
+          },
+          {
+            "t": "6:05-6:30",
+            "title": "Who should switch",
+            "action": "To camera, then app landing page.",
+            "onScreen": "jamalong.vercel.app — 3 free tunes, no signup",
+            "vo": "If your time feels stiff and you've never played with a rhythm section that responds, spend one session on Blues in F over here and see if your phrasing loosens."
+          }
+        ]
+      },
+      "script": "NARRATION BED — comparison video, fair-minded tone.\n\n[0:00]\n\"I want to be straight about this: iReal Pro is on my phone and it's been there for years. Any tune, any key, any tempo, in your pocket — that was a real problem, and it got solved. This isn't a takedown.\"\n(beat)\n\"But it is a chart reader with a metronome attached, and if it's the only thing you practice with, that starts to show up in how you play.\"\n\n[0:50]\n\"The core issue is quantization. Every attack lands exactly on the grid line. Nobody in a real rhythm section plays on the line — the ride cymbal leans forward, the bass sits back a hair, and the tension between those two is literally what swing is. Take that away and you've got a very accurate metronome playing chord symbols.\"\n\n[1:45]\n\"Second problem: the loop.\"\n(plays four choruses of blues on the MIDI app)\n\"Fourth chorus and I can sing the fill before it happens. Once you can predict the band, you stop listening to the band. And once you stop listening, you're just running patterns over a click.\"\n\n[2:40]\n\"Let's get specific. D minor seven, G seven, C major seven.\"\n(plays both)\n\"On the grid, the voicings jump — three separate block shapes stacked in a row. Over here the piano's holding the common tone and walking the third and seventh down by half steps into the next chord. That's voice leading, and it's the difference between a chord chart being played at you and a piano player comping for you.\"\n\n[3:35]\n\"Blues in F, one-forty, one chorus each, no processing on either one. Listen to where the eighth notes sit.\"\n(A, then B)\n\n[4:30]\n\"Here's the one I care most about. I'm going to play a phrase and then shut up for two bars.\"\n(plays, stops)\n\"The grid marched straight through my silence. Over here — same phrase, same silence — the drums heard the gap and filled it. That's the whole argument, right there in two bars.\"\n\n[5:20]\n\"Now, fairness. Two things iReal Pro still does better than this. One: it works offline on your phone at thirty thousand feet. Two: that community chart library is enormous. If those are your dealbreakers, don't switch — use both.\"\n\n[6:05]\n\"But if your time feels stiff, if your phrasing has gone square, if you've never actually practiced with something that reacts — go spend one session on Blues in F at jamalong.vercel.app. It's free in guest mode. Then come back and tell me whether your eighth notes moved.\"",
+      "cta": "Play the same chorus in both apps back to back and listen to your own eighth notes. Free guest mode at jamalong.vercel.app — tell me in the comments which one you played better over.",
+      "tags": [
+        "ireal pro alternative",
+        "ireal pro vs",
+        "better than ireal pro",
+        "jazz play along app",
+        "quantized midi backing track",
+        "realistic jazz backing track",
+        "jazz practice app comparison",
+        "swing feel",
+        "voice leading comping",
+        "browser jazz app",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The honest case for iReal Pro"
+        },
+        {
+          "time": "0:50",
+          "title": "Quantization: what a grid does to your time"
+        },
+        {
+          "time": "1:45",
+          "title": "The looped comping problem"
+        },
+        {
+          "time": "2:40",
+          "title": "Side by side: ii-V-I voice leading"
+        },
+        {
+          "time": "3:35",
+          "title": "Side by side: a chorus of blues"
+        },
+        {
+          "time": "4:30",
+          "title": "Fills that come from your phrasing"
+        },
+        {
+          "time": "5:20",
+          "title": "What iReal Pro still does better"
+        },
+        {
+          "time": "6:05",
+          "title": "Who should actually switch"
+        }
+      ]
+    },
+    {
+      "slug": "band-in-a-box-web-alternative",
+      "topicSlug": "band-in-a-box-web-alternative",
+      "format": "long",
+      "intent": "disruption",
+      "feature": "lightweight",
+      "priority": 1,
+      "primaryKeyword": "band in a box web alternative",
+      "secondaryKeywords": [
+        "band in a box alternative",
+        "lightweight jazz play along",
+        "no install backing track",
+        "band in a box too big",
+        "browser based band software",
+        "jazz software without download"
+      ],
+      "titles": {
+        "searchExact": "Band-in-a-Box Web Alternative With No 100GB Install",
+        "browseCtr": [
+          "I Deleted 100GB Of Backing Tracks",
+          "Your Band Shouldn't Need A Hard Drive",
+          "One Browser Tab Replaced My Whole Jazz Rig"
+        ]
+      },
+      "description": {
+        "hook": "Band-in-a-Box is genuinely powerful software that also wants a chunk of your hard drive the size of a film library. Jam-a-Lot does the play-along job in a browser tab, under 500MB on device.",
+        "body": "If you've ever waited out a multi-hour RealTracks download just to practice a blues, this one's for you. The legacy desktop model ships enormous audio libraries to disk because the band is pre-rendered audio. That gives you realism at the cost of size, install friction, and a UI that grew twenty years of menus.\n\nJam-a-Lot takes the opposite route: the rhythm section is generated and humanized on the fly, so what lives on your machine stays under 500MB and the app opens as a web page. You get instant text-to-chart editing, artifact-free transposition into any key, a catalog of over 1,000 standards, and three free tunes in guest mode — Blues in F, Oleo, and Mr. P.C. — with no signup at all.\n\nThe part legacy software genuinely cannot do: the band listens. Microphone input tracks your dynamics, note density, register, and phrase gaps in real time, so the accompaniment moves with you and drops fills into the holes you leave. A pre-rendered stem library will always be playing at you.\n\nIn this video I cover what Band-in-a-Box still does better (arranging, exporting stems, MIDI depth, offline work), where the size and friction actually cost you practice time, and a straight side-by-side on time-to-first-note: from a cold machine to playing over changes.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The download that ate my weekend"
+          },
+          {
+            "time": "0:45",
+            "label": "Why the legacy model is that big"
+          },
+          {
+            "time": "1:35",
+            "label": "Time to first note: cold start race"
+          },
+          {
+            "time": "2:30",
+            "label": "Under 500MB — what you give up, what you don't"
+          },
+          {
+            "time": "3:20",
+            "label": "Text-to-chart editing in 20 seconds"
+          },
+          {
+            "time": "4:10",
+            "label": "Transposition with no audio artifacts"
+          },
+          {
+            "time": "5:00",
+            "label": "The thing pre-rendered audio can't do"
+          },
+          {
+            "time": "5:50",
+            "label": "Where Band-in-a-Box still wins"
+          },
+          {
+            "time": "6:30",
+            "label": "Try it in a tab"
+          }
+        ],
+        "links": [
+          {
+            "label": "Open it in a browser tab",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#bandinabox",
+          "#jazzpractice",
+          "#playalong",
+          "#backingtrack",
+          "#jazzsoftware",
+          "#jamalot"
+        ],
+        "full": "Band-in-a-Box is genuinely powerful software that also wants a chunk of your hard drive the size of a film library. Jam-a-Lot does the play-along job in a browser tab, under 500MB on device.\n\nIf you've ever waited out a multi-hour RealTracks download just to practice a blues, this one's for you. The legacy desktop model ships enormous audio libraries to disk because the band is pre-rendered audio. That gives you realism at the cost of size, install friction, and a UI that grew twenty years of menus.\n\nJam-a-Lot takes the opposite route: the rhythm section is generated and humanized on the fly, so what lives on your machine stays under 500MB and the app opens as a web page. You get instant text-to-chart editing, artifact-free transposition into any key, a catalog of over 1,000 standards, and three free tunes in guest mode — Blues in F, Oleo, and Mr. P.C. — with no signup at all.\n\nThe part legacy software genuinely cannot do: the band listens. Microphone input tracks your dynamics, note density, register, and phrase gaps in real time, so the accompaniment moves with you and drops fills into the holes you leave. A pre-rendered stem library will always be playing at you.\n\nIn this video I cover what Band-in-a-Box still does better (arranging, exporting stems, MIDI depth, offline work), where the size and friction actually cost you practice time, and a straight side-by-side on time-to-first-note: from a cold machine to playing over changes.\n\nCHAPTERS\n0:00 The download that ate my weekend\n0:45 Why the legacy model is that big\n1:35 Time to first note: cold start race\n2:30 Under 500MB — what you give up, what you don't\n3:20 Text-to-chart editing in 20 seconds\n4:10 Transposition with no audio artifacts\n5:00 The thing pre-rendered audio can't do\n5:50 Where Band-in-a-Box still wins\n6:30 Try it in a tab\n\nLINKS\nOpen it in a browser tab: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#bandinabox #jazzpractice #playalong #backingtrack #jazzsoftware #jamalot"
+      },
+      "outline": {
+        "durationTarget": "6:50",
+        "beats": [
+          {
+            "t": "0:00-0:45",
+            "title": "Cold open — the progress bar",
+            "action": "Screen recording of an enormous install progress bar. Cut to the player putting the horn back in the case, then picking it up hours later.",
+            "onScreen": "Still installing.",
+            "vo": "I wanted to play a blues. Instead I watched a progress bar and made dinner."
+          },
+          {
+            "t": "0:45-1:35",
+            "title": "Why it's that big",
+            "action": "Simple diagram: pre-rendered audio library on disk versus generated-on-the-fly band. No trash talk.",
+            "onScreen": "Pre-rendered stems = disk space",
+            "vo": "It's big for an honest reason. The band is real recorded audio sitting on your drive. That's where the realism comes from, and that's the bill."
+          },
+          {
+            "t": "1:35-2:30",
+            "title": "Time to first note",
+            "action": "Split screen stopwatch: launching desktop software and loading a tune, versus opening a browser tab and hitting play on Blues in F.",
+            "onScreen": "Cold start → first downbeat",
+            "vo": "Same goal on both sides: get to the first downbeat of a blues. One of these is a tab."
+          },
+          {
+            "t": "2:30-3:20",
+            "title": "Under 500MB",
+            "action": "Storage readout on screen. Then a full chorus playing with drums, bass and two-hand piano to show what you still get.",
+            "onScreen": "< 500MB on device",
+            "vo": "Half a gig, total. And you still get a two-hand piano with real voice leading, a walking bass, and a drummer who isn't looping."
+          },
+          {
+            "t": "3:20-4:10",
+            "title": "Type the chart",
+            "action": "Screen recording: typing a 16-bar form as plain text and hitting play. Timer running.",
+            "onScreen": "Typed. Playing. 20 seconds.",
+            "vo": "Chart entry is text. Type the changes, hit play. No grid dialog, no style picker, no wizard."
+          },
+          {
+            "t": "4:10-5:00",
+            "title": "Transpose clean",
+            "action": "Take a tune from concert key up a major third and back down, playing a chorus in each. Spectrogram to show no time-stretch smear.",
+            "onScreen": "Any key. No artifacts.",
+            "vo": "Transposition is the one that gives pre-rendered audio trouble. Here the band is generated in the new key, so there's nothing to smear."
+          },
+          {
+            "t": "5:00-5:50",
+            "title": "The listening band",
+            "action": "Play a phrase, leave a hole, drums fill. Then drop dynamics and show the band following down.",
+            "onScreen": "Stems can't hear you",
+            "vo": "Here's the thing no stem library can do at any file size. It hears me. I get quiet, it gets quiet. I stop, it answers."
+          },
+          {
+            "t": "5:50-6:30",
+            "title": "Where the desktop still wins",
+            "action": "Straight to camera, honest list.",
+            "onScreen": "Arranging · stem export · deep MIDI · offline",
+            "vo": "If you're arranging, exporting stems, or working deep in MIDI on a plane, keep the desktop software. Different tool, different job."
+          },
+          {
+            "t": "6:30-6:50",
+            "title": "CTA",
+            "action": "Landing page, guest mode, three tune cards.",
+            "onScreen": "jamalong.vercel.app",
+            "vo": "If you just want to practice, open a tab. Blues in F, Oleo and Mr. P.C. are free, no signup."
+          }
+        ]
+      },
+      "script": "NARRATION BED — long form.\n\n[0:00]\n\"I had ninety minutes free and I wanted to play a blues. I spent most of it watching a progress bar.\"\n(beat)\n\"That's not a knock on the software. That's a knock on the model.\"\n\n[0:45]\n\"Band-in-a-Box is big for an honest reason: the band is real recorded audio living on your drive. That's where the realism comes from, and the disk space is the bill for it. Fine trade if you're arranging. Bad trade if you have forty-five minutes and a horn.\"\n\n[1:35]\n\"So let's race the only metric that matters when you're practicing: cold machine to first downbeat of a blues.\"\n(split screen)\n\"One of these is a browser tab.\"\n\n[2:30]\n\"Jam-a-Lot stays under five hundred megabytes on device because the band is generated and humanized on the fly instead of streamed off disk. And you're not giving up the band to get that — that's a two-hand piano comping with actual voice-leading connectors, a walking bass, and a drummer who isn't repeating himself every chorus.\"\n\n[3:20]\n\"Chart entry is plain text. Watch this — I'll type a sixteen-bar form and hit play.\"\n(types, plays)\n\"Twenty seconds. No wizard, no style dialog, no bar-editor grid.\"\n\n[4:10]\n\"Transposition is where pre-rendered audio really struggles — you're pitch-shifting or time-stretching recorded takes and it smears. Here the band is generated in the new key, so there's nothing to shift. Concert up to E, back down, listen for the artifacts. There aren't any.\"\n\n[5:00]\n\"And this is the part no library does at any file size.\"\n(plays a phrase, stops for two bars — drums fill)\n\"It heard the gap. Now watch dynamics.\"\n(plays soft)\n\"I got quiet, it got quiet. A stem can't do that. It's already been played.\"\n\n[5:50]\n\"Where the desktop still wins, honestly: arranging a full chart, exporting stems, deep MIDI editing, and working with no internet. Those are real jobs and this doesn't do them. Different tool.\"\n\n[6:30]\n\"But if what you actually want is to practice — open a tab. jamalong.vercel.app, Blues in F, Oleo and Mr. P.C. free in guest mode, nothing to install.\"",
+      "cta": "Time yourself: cold machine to first downbeat of a blues. Open jamalong.vercel.app in a tab and see how long it takes. Post your number in the comments.",
+      "tags": [
+        "band in a box web alternative",
+        "band in a box alternative",
+        "lightweight backing track app",
+        "browser jazz play along",
+        "no install jazz software",
+        "jazz practice app",
+        "play along software comparison",
+        "transpose backing track",
+        "text chord chart",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The download that ate my weekend"
+        },
+        {
+          "time": "0:45",
+          "title": "Why the legacy model is that big"
+        },
+        {
+          "time": "1:35",
+          "title": "Time to first note: cold start race"
+        },
+        {
+          "time": "2:30",
+          "title": "Under 500MB — what you give up, what you don't"
+        },
+        {
+          "time": "3:20",
+          "title": "Text-to-chart editing in 20 seconds"
+        },
+        {
+          "time": "4:10",
+          "title": "Transposition with no audio artifacts"
+        },
+        {
+          "time": "5:00",
+          "title": "The thing pre-rendered audio can't do"
+        },
+        {
+          "time": "5:50",
+          "title": "Where Band-in-a-Box still wins"
+        },
+        {
+          "time": "6:30",
+          "title": "Try it in a tab"
+        }
+      ]
+    },
+    {
+      "slug": "jamzone-edit-chord-charts",
+      "topicSlug": "jamzone-edit-chord-charts",
+      "format": "long",
+      "intent": "disruption",
+      "feature": "chart-editing",
+      "priority": 2,
+      "primaryKeyword": "jamzone edit chord charts",
+      "secondaryKeywords": [
+        "editable backing track",
+        "change chords in backing track",
+        "jamzone alternative",
+        "custom chord chart play along",
+        "reharmonization practice",
+        "edit jazz standard changes"
+      ],
+      "titles": {
+        "searchExact": "Editing Chord Charts A Fixed Stem Backing Track Won't Let You",
+        "browseCtr": [
+          "The Changes Are Wrong And You Can't Fix Them",
+          "My Reharm, Playing In 30 Seconds",
+          "Fixed Stems Vs A Chart You Can Type"
+        ]
+      },
+      "description": {
+        "hook": "Studio stem play-alongs sound gorgeous right up until the changes don't match your band's chart — and then there is nothing you can do about it.",
+        "body": "Stem-based apps like Jamzone print a beautiful, fixed recording. The trade is that the arrangement is finished before you get there. If your teacher uses a tritone sub in bar 7, if the singer wants the bridge a fourth up, if you want to strip a tune down to the bare ii-V skeleton for a week of drilling — you can't. The audio has already been played.\n\nJam-a-Lot's charts are text. You type changes and the band plays them. In this video I take a standard progression and edit it four ways in front of you: swap a dominant for its tritone sub, add a bar of ii before every V, thin a busy set of changes down to a practice skeleton, and stretch a form for a slow-tempo drill. Each edit takes seconds and the rhythm section — two-hand piano with voice-leading connectors, walking bass, live drums — plays the new version immediately.\n\nI also show what most people actually want this for: fixing wrong changes. Real books disagree, teachers disagree, and the recording your bandmates learned from disagrees with both. Being able to make the play-along match your chart is not a luxury feature; it's the difference between practicing the tune and practicing somebody else's version of it.\n\nAnd because the band is generated rather than pre-recorded, transposing your edited chart to any key is instant with no time-stretch artifacts.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "When the stem's changes are wrong"
+          },
+          {
+            "time": "0:50",
+            "label": "Why fixed audio can't be edited"
+          },
+          {
+            "time": "1:40",
+            "label": "Edit 1 — tritone sub in bar 7"
+          },
+          {
+            "time": "2:35",
+            "label": "Edit 2 — add the ii in front of every V"
+          },
+          {
+            "time": "3:25",
+            "label": "Edit 3 — strip it to a practice skeleton"
+          },
+          {
+            "time": "4:20",
+            "label": "Edit 4 — stretch the form for slow drilling"
+          },
+          {
+            "time": "5:10",
+            "label": "Fixing changes your real book got wrong"
+          },
+          {
+            "time": "6:00",
+            "label": "Transposing your edited chart"
+          },
+          {
+            "time": "6:35",
+            "label": "Go type a chart"
+          }
+        ],
+        "links": [
+          {
+            "label": "Type your own chart free",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzharmony",
+          "#reharmonization",
+          "#chordchart",
+          "#jazzpractice",
+          "#playalong",
+          "#jamalot"
+        ],
+        "full": "Studio stem play-alongs sound gorgeous right up until the changes don't match your band's chart — and then there is nothing you can do about it.\n\nStem-based apps like Jamzone print a beautiful, fixed recording. The trade is that the arrangement is finished before you get there. If your teacher uses a tritone sub in bar 7, if the singer wants the bridge a fourth up, if you want to strip a tune down to the bare ii-V skeleton for a week of drilling — you can't. The audio has already been played.\n\nJam-a-Lot's charts are text. You type changes and the band plays them. In this video I take a standard progression and edit it four ways in front of you: swap a dominant for its tritone sub, add a bar of ii before every V, thin a busy set of changes down to a practice skeleton, and stretch a form for a slow-tempo drill. Each edit takes seconds and the rhythm section — two-hand piano with voice-leading connectors, walking bass, live drums — plays the new version immediately.\n\nI also show what most people actually want this for: fixing wrong changes. Real books disagree, teachers disagree, and the recording your bandmates learned from disagrees with both. Being able to make the play-along match your chart is not a luxury feature; it's the difference between practicing the tune and practicing somebody else's version of it.\n\nAnd because the band is generated rather than pre-recorded, transposing your edited chart to any key is instant with no time-stretch artifacts.\n\nCHAPTERS\n0:00 When the stem's changes are wrong\n0:50 Why fixed audio can't be edited\n1:40 Edit 1 — tritone sub in bar 7\n2:35 Edit 2 — add the ii in front of every V\n3:25 Edit 3 — strip it to a practice skeleton\n4:20 Edit 4 — stretch the form for slow drilling\n5:10 Fixing changes your real book got wrong\n6:00 Transposing your edited chart\n6:35 Go type a chart\n\nLINKS\nType your own chart free: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#jazzharmony #reharmonization #chordchart #jazzpractice #playalong #jamalot"
+      },
+      "outline": {
+        "durationTarget": "6:50",
+        "beats": [
+          {
+            "t": "0:00-0:50",
+            "title": "The wrong bar 7",
+            "action": "Player reading off a handwritten chart, playing along to a fixed stem track. He hits bar 7, the harmony clashes, he stops and shrugs at the camera.",
+            "onScreen": "My chart says one thing. The record says another.",
+            "vo": "My teacher's chart has a sub in bar seven. The track doesn't. One of us is going to lose that argument, and it isn't the recording."
+          },
+          {
+            "t": "0:50-1:40",
+            "title": "Why stems are frozen",
+            "action": "Simple visual: a waveform locked behind glass versus a text chart with a cursor blinking in it.",
+            "onScreen": "Already played = unchangeable",
+            "vo": "A stem is a performance that already happened. It sounds fantastic and it will never sound like anything else. That's the deal you signed."
+          },
+          {
+            "t": "1:40-2:35",
+            "title": "Edit 1 — tritone sub",
+            "action": "Screen recording: change G7 to Db7 in the text chart, hit play, hear the bass line and piano voicings move with it. Play a chorus over both versions.",
+            "onScreen": "G7 → Db7",
+            "vo": "Swap the five for its tritone sub. The bass walks the new root, the piano re-voices it, and I can hear whether I actually like it."
+          },
+          {
+            "t": "2:35-3:25",
+            "title": "Edit 2 — insert the ii",
+            "action": "Add a bar of ii-7 before each dominant across the form. Show before/after chart side by side, play both.",
+            "onScreen": "V7 → ii-7 V7",
+            "vo": "Now I want a ii in front of every five, because that's the version the band's playing on the gig. Two edits, whole form updated."
+          },
+          {
+            "t": "3:25-4:20",
+            "title": "Edit 3 — practice skeleton",
+            "action": "Delete passing chords down to root harmonic motion only. Play a chorus over the skeleton then over the full changes.",
+            "onScreen": "Strip it. Hear the bones.",
+            "vo": "When a tune's fighting me I take the passing chords out and play the skeleton for a week. You can't do that to a recording."
+          },
+          {
+            "t": "4:20-5:10",
+            "title": "Edit 4 — stretch the form",
+            "action": "Double the bar count so each chord lasts twice as long, tempo unchanged. Play over it.",
+            "onScreen": "One chord, two bars",
+            "vo": "Give each chord two bars instead of one. Same tempo, more room. Great for actually hearing what you're playing over the change."
+          },
+          {
+            "t": "5:10-6:00",
+            "title": "Fixing wrong changes",
+            "action": "Two real books open on the stand with conflicting changes for the same tune. Type the version the band actually uses.",
+            "onScreen": "Every book disagrees",
+            "vo": "This is the real use case. Books disagree. Your teacher disagrees with your book. Make the track match your chart, not the other way around."
+          },
+          {
+            "t": "6:00-6:35",
+            "title": "Transpose the edited chart",
+            "action": "Take the edited chart up a fourth, play a chorus, then back. No smear on the audio.",
+            "onScreen": "Edited + transposed, still clean",
+            "vo": "And because none of this is pre-rendered, your edited chart transposes clean. Singer wants it up a fourth on Tuesday — done."
+          },
+          {
+            "t": "6:35-6:50",
+            "title": "CTA",
+            "action": "Landing page, text chart editor open, cursor blinking.",
+            "onScreen": "jamalong.vercel.app",
+            "vo": "Type your chart, hit play, argue with the harmony. Free in guest mode."
+          }
+        ]
+      },
+      "script": "NARRATION BED — long form.\n\n[0:00]\n\"My teacher's chart has a tritone sub in bar seven. The stem track I'm playing over does not.\"\n(plays into the clash, stops)\n\"And there's nothing I can do about that, because the record's already been made.\"\n\n[0:50]\n\"That's the trade with stem-based play-alongs. What you're hearing is a performance that already happened. It sounds fantastic and it will never sound like anything else. Beautiful, frozen.\"\n\n[1:40]\n\"Over here the chart is text. Watch — G seven becomes D-flat seven.\"\n(types, plays)\n\"Bass walks the new root, piano re-voices it with the connectors intact, and now I can actually hear whether I like the sub before I put it on a gig.\"\n\n[2:35]\n\"Second edit. I want a ii in front of every dominant, because that's the version my band plays.\"\n(types)\n\"Whole form updated. Play it.\"\n(plays a chorus)\n\n[3:25]\n\"Third one, and this is the drill I use most. When a tune's fighting me, I strip the passing chords out and play the skeleton for a week — just the harmonic bones. Then I put the passing chords back and the tune feels twice as slow.\"\n(plays skeleton, then full changes)\n\n[4:20]\n\"Fourth: stretch the form. Same tempo, but every chord gets two bars instead of one. Ridiculously useful when you're learning to actually hear what you're playing over a change instead of just getting through it.\"\n\n[5:10]\n\"Here's the honest reason this matters. Every real book disagrees with every other real book. Your teacher disagrees with both. The guy who called the tune learned it off a record that disagrees with everyone. Being able to make the play-along match your chart is not a luxury — otherwise you're practicing somebody else's version of the tune.\"\n\n[6:00]\n\"And your edited chart transposes clean, because none of this is pre-rendered audio. Up a fourth for the singer, back down for you, no smearing, no time-stretch mush.\"\n\n[6:35]\n\"jamalong.vercel.app. Type a chart, hit play, and go argue with the harmony. Comment with the reharm you want to hear a band play.\"",
+      "cta": "Type in the changes your teacher actually gave you — including the ones the app got wrong — and play a chorus over your own version. Drop your favourite reharm in the comments.",
+      "tags": [
+        "jamzone edit chord charts",
+        "editable backing track",
+        "custom chord chart",
+        "reharmonization",
+        "jazz harmony practice",
+        "tritone substitution",
+        "jazz standards changes",
+        "play along app",
+        "transpose chord chart",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "When the stem's changes are wrong"
+        },
+        {
+          "time": "0:50",
+          "title": "Why fixed audio can't be edited"
+        },
+        {
+          "time": "1:40",
+          "title": "Edit 1 — tritone sub in bar 7"
+        },
+        {
+          "time": "2:35",
+          "title": "Edit 2 — add the ii in front of every V"
+        },
+        {
+          "time": "3:25",
+          "title": "Edit 3 — strip it to a practice skeleton"
+        },
+        {
+          "time": "4:20",
+          "title": "Edit 4 — stretch the form for slow drilling"
+        },
+        {
+          "time": "5:10",
+          "title": "Fixing changes your real book got wrong"
+        },
+        {
+          "time": "6:00",
+          "title": "Transposing your edited chart"
+        },
+        {
+          "time": "6:35",
+          "title": "Go type a chart"
+        }
+      ]
+    },
+    {
+      "slug": "blue-bossa-backing-track",
+      "topicSlug": "blue-bossa-backing-track",
+      "format": "long",
+      "intent": "utility",
+      "feature": "latin",
+      "priority": 1,
+      "primaryKeyword": "blue bossa backing track with drums",
+      "secondaryKeywords": [
+        "blue bossa play along",
+        "blue bossa changes",
+        "blue bossa in c minor",
+        "bossa nova backing track",
+        "clave backing track",
+        "kenny dorham blue bossa"
+      ],
+      "titles": {
+        "searchExact": "Blue Bossa Backing Track With Real Clave And Drums (Cm)",
+        "browseCtr": [
+          "Blue Bossa, But The Clave Is Right",
+          "Most Blue Bossa Tracks Get The Feel Wrong",
+          "16 Bars, One Modulation, Endless Practice"
+        ]
+      },
+      "description": {
+        "hook": "Blue Bossa is sixteen bars and everybody's first Latin tune, which is exactly why so many play-alongs treat it like a swing tune with a shaker on top.",
+        "body": "Blue Bossa is a 16-bar form in C minor whose middle section modulates up to D-flat major before dropping back home. The changes go Cm7 for two bars, Fm7 for two, Dm7b5 to G7 altered, Cm7 for two — then Ebm7, Ab7, and two bars of DbMaj7, before Dm7b5 and G7 turn it back around into C minor. That D-flat is the whole reason the tune is worth practicing: it's a clean pivot that teaches you to hear a modulation coming and change gears without stopping.\n\nThis walkthrough uses Jam-a-Lot's Latin engine, which plays an actual clave-anchored feel with authentic bossa comping rather than swing eighths dressed up as Latin. The piano puts down real bossa voicings with two hands and voice-leading connectors between chords, so the move into D-flat major has motion in the inner voices instead of a block-chord jump.\n\nI take it at three tempos — a slow 120 for hearing the modulation, a working 160, and a bright 180 — and cover what to play over each section: minor material over the Cm7 and Fm7, the half-diminished-to-altered move into the tonic, and the ii-V into D-flat that most people fumble. There's a full play-along chorus at the end with no talking.\n\nBecause the chart is editable text, you can also lengthen the D-flat section to drill just the modulation, or transpose the whole tune to any key with no audio artifacts.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why Blue Bossa is worth 20 minutes a day"
+          },
+          {
+            "time": "0:45",
+            "label": "The 16-bar form, bar by bar"
+          },
+          {
+            "time": "1:40",
+            "label": "The Db major modulation — what to actually hear"
+          },
+          {
+            "time": "2:35",
+            "label": "Clave vs a shaker on a swing track"
+          },
+          {
+            "time": "3:25",
+            "label": "Bossa piano voicings and voice leading"
+          },
+          {
+            "time": "4:15",
+            "label": "Slow at 120 — hearing the pivot"
+          },
+          {
+            "time": "5:00",
+            "label": "Working tempo 160 and bright 180"
+          },
+          {
+            "time": "5:45",
+            "label": "Drill: loop only the Db section"
+          },
+          {
+            "time": "6:20",
+            "label": "Full chorus, no talking"
+          }
+        ],
+        "links": [
+          {
+            "label": "Play Blue Bossa in your browser",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#bluebossa",
+          "#bossanova",
+          "#jazzstandards",
+          "#playalong",
+          "#jazzpractice",
+          "#jamalot"
+        ],
+        "full": "Blue Bossa is sixteen bars and everybody's first Latin tune, which is exactly why so many play-alongs treat it like a swing tune with a shaker on top.\n\nBlue Bossa is a 16-bar form in C minor whose middle section modulates up to D-flat major before dropping back home. The changes go Cm7 for two bars, Fm7 for two, Dm7b5 to G7 altered, Cm7 for two — then Ebm7, Ab7, and two bars of DbMaj7, before Dm7b5 and G7 turn it back around into C minor. That D-flat is the whole reason the tune is worth practicing: it's a clean pivot that teaches you to hear a modulation coming and change gears without stopping.\n\nThis walkthrough uses Jam-a-Lot's Latin engine, which plays an actual clave-anchored feel with authentic bossa comping rather than swing eighths dressed up as Latin. The piano puts down real bossa voicings with two hands and voice-leading connectors between chords, so the move into D-flat major has motion in the inner voices instead of a block-chord jump.\n\nI take it at three tempos — a slow 120 for hearing the modulation, a working 160, and a bright 180 — and cover what to play over each section: minor material over the Cm7 and Fm7, the half-diminished-to-altered move into the tonic, and the ii-V into D-flat that most people fumble. There's a full play-along chorus at the end with no talking.\n\nBecause the chart is editable text, you can also lengthen the D-flat section to drill just the modulation, or transpose the whole tune to any key with no audio artifacts.\n\nCHAPTERS\n0:00 Why Blue Bossa is worth 20 minutes a day\n0:45 The 16-bar form, bar by bar\n1:40 The Db major modulation — what to actually hear\n2:35 Clave vs a shaker on a swing track\n3:25 Bossa piano voicings and voice leading\n4:15 Slow at 120 — hearing the pivot\n5:00 Working tempo 160 and bright 180\n5:45 Drill: loop only the Db section\n6:20 Full chorus, no talking\n\nLINKS\nPlay Blue Bossa in your browser: https://jamalong.vercel.app/\nChannel: https://www.youtube.com/@jamalot-jazz\n\n#bluebossa #bossanova #jazzstandards #playalong #jazzpractice #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:00",
+        "beats": [
+          {
+            "t": "0:00-0:45",
+            "title": "The tune everybody learns and nobody finishes",
+            "action": "Player states the melody over the track. Cut to camera.",
+            "onScreen": "Blue Bossa · 16 bars · C minor",
+            "vo": "Sixteen bars. First Latin tune most of us learn, and the first one most of us stop working on the day we can get through it."
+          },
+          {
+            "t": "0:45-1:40",
+            "title": "The form, bar by bar",
+            "action": "Chart on screen, bars highlighting in time with playback. Cursor tracks each chord.",
+            "onScreen": "Cm7 · Fm7 · Dm7b5 G7alt · Cm7 · Ebm7 Ab7 · DbMaj7 · Dm7b5 G7alt · Cm7",
+            "vo": "Two bars of C minor seven, two of F minor seven, a half-diminished two and an altered five, back to C minor for two. Then it leaves."
+          },
+          {
+            "t": "1:40-2:35",
+            "title": "The D-flat modulation",
+            "action": "Isolate bars 9-12. Piano plays the Ebm7 Ab7 into DbMaj7 slowly with notation on screen showing the guide tones moving.",
+            "onScreen": "Ebm7 → Ab7 → DbMaj7",
+            "vo": "E-flat minor seven, A-flat seven, and you're in D-flat major. That's a whole new key nine bars in. Hear the guide tones move and you'll never get lost in it."
+          },
+          {
+            "t": "2:35-3:25",
+            "title": "Clave, not decoration",
+            "action": "A/B: a generic swing groove with percussion pasted on, versus the clave-anchored bossa feel. Clave pattern visualised as dots on a grid.",
+            "onScreen": "Clave is the skeleton, not the garnish",
+            "vo": "A shaker over swing eighths is not a bossa. The clave is the skeleton everything else hangs off, and when it's right the whole tune sits differently."
+          },
+          {
+            "t": "3:25-4:15",
+            "title": "Bossa piano voicings",
+            "action": "Close on the piano roll / voicing display through the whole 16 bars, showing inner-voice motion instead of shape jumps.",
+            "onScreen": "Two hands. Real connectors.",
+            "vo": "Two-hand comping with voice-leading connectors. Watch the inner voices walk from the F minor into the two-five instead of jumping shapes."
+          },
+          {
+            "t": "4:15-5:00",
+            "title": "Slow at 120",
+            "action": "Full chorus at 120 with the player soloing sparsely and calling out the modulation as it arrives.",
+            "onScreen": "120 · hear the pivot",
+            "vo": "Slow it to one-twenty and just play long tones through the modulation. You're training your ear to feel bar nine coming."
+          },
+          {
+            "t": "5:00-5:45",
+            "title": "160 and 180",
+            "action": "Two short choruses at working tempos, tempo readout on screen.",
+            "onScreen": "160 → 180",
+            "vo": "One-sixty is where most people call it. One-eighty is where you find out whether you actually know the changes or just the fingering."
+          },
+          {
+            "t": "5:45-6:20",
+            "title": "Loop the modulation",
+            "action": "Screen recording: editing the chart to repeat bars 9-12, then playing over the loop.",
+            "onScreen": "Loop bars 9-12",
+            "vo": "Because the chart's text, I can loop just those four bars and play the modulation forty times in a row. That's the drill."
+          },
+          {
+            "t": "6:20-7:00",
+            "title": "Full chorus, no talking",
+            "action": "Clean play-along chorus, chart on screen, no voiceover.",
+            "onScreen": "Your turn",
+            "vo": "(silence — play along)"
+          }
+        ]
+      },
+      "script": "NARRATION BED — long form.\n\n[0:00]\n(states the melody)\n\"Sixteen bars. It's the first Latin tune most of us learn, and it's the first one most of us stop working on the second we can get through it. Which is a shame, because it's got one of the cleanest modulations in the standard book sitting right in the middle of it.\"\n\n[0:45]\n\"Here's the form. Two bars of C minor seven. Two bars of F minor seven. A D half-diminished to an altered G seven, back to C minor for two bars. That's the first half and it's all home key.\"\n\n[1:40]\n\"Then it leaves. E-flat minor seven, A-flat seven, and two bars of D-flat major seven. You are in a new key nine bars into a sixteen-bar tune. Then a D half-diminished and a G altered turn you straight back around into C minor.\"\n(piano plays the guide tones slowly)\n\"If you learn to hear those two voices move, you will never get lost in this tune again.\"\n\n[2:35]\n\"Now the feel. This is where most play-alongs give up.\"\n(A: generic swing with percussion pasted on)\n\"That's a swing groove with a shaker on it. The clave isn't decoration — it's the skeleton the whole thing hangs off.\"\n(B: clave-anchored bossa)\n\"Same tempo, same changes. Completely different tune to play over.\"\n\n[3:25]\n\"The piano's comping with two hands and real voice-leading connectors. Watch the inner voices coming out of the F minor into the two-five — they walk. They don't jump between block shapes.\"\n\n[4:15]\n\"Practice order. Start at one-twenty and play nothing but long tones through the modulation. Don't solo. Just land on a guide tone in bar nine and let the band hold you up.\"\n(plays)\n\n[5:00]\n\"One-sixty is the working tempo. One-eighty is where you find out whether you know the changes or just the fingering.\"\n(plays both)\n\n[5:45]\n\"And because the chart is text, I can loop bars nine to twelve on their own and play that modulation forty times in a row. That's a real practice session, not a lap around the form.\"\n\n[6:20]\n\"Full chorus, no talking. Chart's on screen. Go.\"\n(silence, play-along chorus)\n\n[outro]\n\"jamalong.vercel.app if you want to run this yourself. Tell me what tempo you can hold the D-flat at.\"",
+      "cta": "Loop bars 9-12 and play the D-flat modulation twenty times before you touch the rest of the tune. Free at jamalong.vercel.app — comment the tempo you can hold it at.",
+      "tags": [
+        "blue bossa backing track",
+        "blue bossa play along",
+        "blue bossa changes",
+        "bossa nova backing track",
+        "jazz standards practice",
+        "c minor jazz",
+        "clave",
+        "latin jazz play along",
+        "jazz piano voicings",
+        "jamalot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why Blue Bossa is worth 20 minutes a day"
+        },
+        {
+          "time": "0:45",
+          "title": "The 16-bar form, bar by bar"
+        },
+        {
+          "time": "1:40",
+          "title": "The Db major modulation"
+        },
+        {
+          "time": "2:35",
+          "title": "Clave vs a shaker on a swing track"
+        },
+        {
+          "time": "3:25",
+          "title": "Bossa piano voicings and voice leading"
+        },
+        {
+          "time": "4:15",
+          "title": "Slow at 120 — hearing the pivot"
+        },
+        {
+          "time": "5:00",
+          "title": "Working tempo 160 and bright 180"
+        },
+        {
+          "time": "5:45",
+          "title": "Drill: loop only the Db section"
+        },
+        {
+          "time": "6:20",
+          "title": "Full chorus, no talking"
+        }
+      ]
+    }
+  ]
+}
