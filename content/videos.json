@@ -3251,6 +3251,562 @@
       ]
     },
     {
+      "slug": "montuno-voicings",
+      "topicSlug": "montuno-voicings",
+      "format": "long",
+      "intent": "education",
+      "feature": "latin",
+      "priority": 3,
+      "primaryKeyword": "montuno piano voicings practice",
+      "secondaryKeywords": [
+        "latin jazz piano montuno",
+        "guajeo pattern piano",
+        "afro cuban piano comping",
+        "montuno left hand right hand",
+        "salsa piano voicings"
+      ],
+      "titles": {
+        "searchExact": "Montuno Piano Voicings Practice — Authentic, Not Mush",
+        "browseCtr": [
+          "Why Your Montuno Sounds Like Mush",
+          "Stop Comping Latin Like It's Swing",
+          "The Pattern Is The Voicing"
+        ]
+      },
+      "description": {
+        "hook": "The most common mistake in Latin jazz piano isn't wrong notes. It's playing a correct voicing as a block chord and calling it a montuno.",
+        "body": "A montuno is not a chord you hold — it's a repeating rhythmic figure in which the notes of the harmony are distributed across a two-bar pattern. If you take a rootless voicing and just play it on the downbeats, you get harmony without the language.\n\nThis walks through building a montuno properly: the octave-and-fifth skeleton in the left hand, the right hand outlining chord tones as a repeating cell, and how the figure locks to the clave orientation rather than to the bar line.\n\nThe key practice point is that the pattern has to survive a chord change. We take a ii-V-i in C minor and keep the rhythmic cell identical while the notes move underneath it, which is what makes it sound like a genre rather than an exercise.\n\nWe use the app's Latin rhythm section throughout, because hearing a real clave and a percussion section underneath makes the alignment obvious in a way a metronome never will.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "The block-chord mistake"
+          },
+          {
+            "time": "0:55",
+            "label": "What a montuno actually is"
+          },
+          {
+            "time": "1:50",
+            "label": "Left hand: octaves and fifths"
+          },
+          {
+            "time": "2:55",
+            "label": "Right hand: the repeating cell"
+          },
+          {
+            "time": "4:05",
+            "label": "Locking to clave, not the bar line"
+          },
+          {
+            "time": "5:20",
+            "label": "Keeping the cell through a ii-V-i"
+          },
+          {
+            "time": "6:30",
+            "label": "Playing it with the section"
+          },
+          {
+            "time": "7:20",
+            "label": "Practice order"
+          }
+        ],
+        "links": [
+          {
+            "label": "Practice with a Latin section",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written walkthrough",
+            "url": "https://jamalong.vercel.app/blog/montuno-voicings"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#latinjazz",
+          "#montuno",
+          "#jazzpiano",
+          "#afrocuban",
+          "#pianopractice",
+          "#jamalot"
+        ],
+        "full": "The most common mistake in Latin jazz piano isn't wrong notes. It's playing a correct voicing as a block chord and calling it a montuno.\n\nA montuno is not a chord you hold — it's a repeating rhythmic figure in which the notes of the harmony are distributed across a two-bar pattern. If you take a rootless voicing and just play it on the downbeats, you get harmony without the language.\n\nThis walks through building a montuno properly: the octave-and-fifth skeleton in the left hand, the right hand outlining chord tones as a repeating cell, and how the figure locks to the clave orientation rather than to the bar line.\n\nThe key practice point is that the pattern has to survive a chord change. We take a ii-V-i in C minor and keep the rhythmic cell identical while the notes move underneath it, which is what makes it sound like a genre rather than an exercise.\n\nWe use the app's Latin rhythm section throughout, because hearing a real clave and a percussion section underneath makes the alignment obvious in a way a metronome never will.\n\nCHAPTERS\n0:00 The block-chord mistake\n0:55 What a montuno actually is\n1:50 Left hand: octaves and fifths\n2:55 Right hand: the repeating cell\n4:05 Locking to clave, not the bar line\n5:20 Keeping the cell through a ii-V-i\n6:30 Playing it with the section\n7:20 Practice order\n\nLINKS\nPractice with a Latin section: https://jamalong.vercel.app/\nWritten walkthrough: https://jamalong.vercel.app/blog/montuno-voicings\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#latinjazz #montuno #jazzpiano #afrocuban #pianopractice #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:55",
+        "beats": [
+          {
+            "t": "0:00-0:55",
+            "title": "The mistake",
+            "action": "Play a correct Cm9 rootless voicing as block chords over a Latin groove. Let it sound wrong.",
+            "onScreen": "RIGHT NOTES · WRONG LANGUAGE",
+            "vo": "Those notes are correct. It still doesn't sound like the music, and that's not a harmony problem."
+          },
+          {
+            "t": "0:55-1:50",
+            "title": "What it actually is",
+            "action": "Notation: the same harmony distributed across a two-bar rhythmic cell.",
+            "onScreen": "A FIGURE, NOT A CHORD",
+            "vo": "A montuno is a repeating figure. The harmony gets spread across it. You don't play the chord — you play the pattern, and the chord emerges."
+          },
+          {
+            "t": "1:50-2:55",
+            "title": "Left hand",
+            "action": "Demonstrate octaves and fifths in the left hand alone, locked to the groove.",
+            "onScreen": "LH · OCTAVES & 5THS",
+            "vo": "Left hand is skeleton — octaves and fifths, anchoring the harmony and the pulse. Nothing clever."
+          },
+          {
+            "t": "2:55-4:05",
+            "title": "Right hand cell",
+            "action": "Build the right-hand cell one note at a time over the left hand.",
+            "onScreen": "RH · THE CELL",
+            "vo": "Right hand outlines the chord tones as a repeating cell. Same shape every two bars — that repetition is the point, not a limitation."
+          },
+          {
+            "t": "4:05-5:20",
+            "title": "Locking to clave",
+            "action": "Show the cell aligned correctly, then deliberately shifted by a bar so it fights the clave.",
+            "onScreen": "IT LOCKS TO CLAVE",
+            "vo": "Now I'll shift it by one bar. Same notes, same rhythm — and it's fighting everything. That's what people mean by being on the wrong side of the clave."
+          },
+          {
+            "t": "5:20-6:30",
+            "title": "Through the changes",
+            "action": "Play a ii-V-i in C minor keeping the rhythmic cell identical while notes move.",
+            "onScreen": "SAME CELL · NEW NOTES",
+            "vo": "Dm7 flat five, G7 altered, C minor. The rhythm never changes. Only the notes move underneath it."
+          },
+          {
+            "t": "6:30-7:20",
+            "title": "With the section",
+            "action": "Full Latin section in, playing the montuno in context.",
+            "onScreen": "IN CONTEXT",
+            "vo": "With the percussion and the bass underneath, the alignment stops being theoretical."
+          },
+          {
+            "t": "7:20-7:55",
+            "title": "Practice order",
+            "action": "Summary card; CTA.",
+            "onScreen": "LH → RH → CLAVE → CHANGES",
+            "vo": "Left hand alone. Right hand alone. Both against the clave. Then through changes. In that order."
+          }
+        ]
+      },
+      "script": "Let me start with the mistake, because almost everyone makes it and it isn't a wrong-note mistake.\n\n[plays a correct Cm9 rootless voicing as block chords over a Latin groove]\n\nEvery note in that is right. It still doesn't sound like the music. You could analyse that voicing all day and never find the problem, because the problem isn't the harmony — it's that I played a chord where the style requires a figure.\n\nA montuno is a repeating rhythmic pattern. The harmony is distributed across it. You don't play the chord and then add rhythm; you play the pattern and the chord emerges out of it. That distinction sounds pedantic until you hear it.\n\nLeft hand first. Octaves and fifths — skeleton. It anchors the harmony and the pulse and it does nothing clever, deliberately.\n\n[demonstrates left hand alone]\n\nRight hand now. The cell outlines chord tones, and it repeats every two bars. Let me build it a note at a time.\n\n[builds the right hand cell]\n\nThat repetition is the whole point. Players coming from a swing background keep wanting to vary it, because in swing comping variation is a virtue. Here the repetition is the groove. Vary it constantly and you're back to playing chords with extra steps.\n\nNow the part that actually matters. The figure locks to the clave, not to the bar line. Watch — same notes, same rhythm, but I'll start it one bar later.\n\n[plays the cell displaced by one bar against the clave]\n\nIt's fighting everything. Nothing about the notes changed. That's what people mean when they say you're on the wrong side of the clave, and this is why practising it against a real percussion section beats practising it against a metronome — a click has no side to be on.\n\nLast piece: the cell has to survive a chord change. D minor seven flat five, G7 altered, C minor. Listen to the rhythm across all three.\n\n[plays the ii-V-i keeping the cell identical]\n\nThe rhythm never moved. Only the notes underneath it moved. That's what makes it sound like a genre rather than an exercise.\n\nPractice order, and don't skip steps: left hand alone until it's boring. Right hand alone. Both together against the clave. Then through changes. Most people jump straight to changes and end up with mush.",
+      "cta": "Practise montunos against a real clave and percussion section at jamalong.vercel.app.",
+      "tags": [
+        "montuno",
+        "latin jazz piano",
+        "afro cuban",
+        "jazz piano",
+        "salsa piano",
+        "clave",
+        "piano practice",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "The block-chord mistake"
+        },
+        {
+          "time": "0:55",
+          "title": "What a montuno actually is"
+        },
+        {
+          "time": "1:50",
+          "title": "Left hand: octaves and fifths"
+        },
+        {
+          "time": "2:55",
+          "title": "Right hand: the repeating cell"
+        },
+        {
+          "time": "4:05",
+          "title": "Locking to clave, not the bar line"
+        },
+        {
+          "time": "5:20",
+          "title": "Keeping the cell through a ii-V-i"
+        },
+        {
+          "time": "6:30",
+          "title": "Playing it with the section"
+        },
+        {
+          "time": "7:20",
+          "title": "Practice order"
+        }
+      ]
+    },
+    {
+      "slug": "practice-without-a-band",
+      "topicSlug": "practice-without-a-band",
+      "format": "long",
+      "intent": "education",
+      "feature": "education",
+      "priority": 1,
+      "primaryKeyword": "how to practice jazz without a band",
+      "secondaryKeywords": [
+        "practicing jazz alone",
+        "jazz practice routine solo",
+        "no band to play with",
+        "jazz practice without musicians"
+      ],
+      "titles": {
+        "searchExact": "How To Practice Jazz Without A Band",
+        "browseCtr": [
+          "No Band? Here's What Actually Works",
+          "The 4 Things You Can't Learn Alone",
+          "Practising Alone Without Building Bad Habits"
+        ]
+      },
+      "description": {
+        "hook": "Most jazz advice assumes you have people to play with. Plenty of players don't — and practising alone quietly teaches things that are hard to unlearn.",
+        "body": "There are four things a band gives you that a metronome cannot: response to your dynamics, someone filling the space when you stop, an answer when you trade, and the experience of holding your part while something else moves against you.\n\nPractise alone for long enough without those and you develop habits that only show up when you finally do play with people — playing continuously because silence feels wrong, ignoring dynamics because nothing responds to them, and knowing tunes as sequences rather than as forms.\n\nThis is an honest look at what you can and can't replace. Some of it needs real people and I say so. A lot of it doesn't, and this walks through a practice routine that covers the gap: leaving deliberate space, trading with a responsive drummer, working dynamics as a first-class parameter, and testing whether you know a form by removing the cues that mark it.\n\nWritten routine and a weekly table in the article below.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "What a band actually gives you"
+          },
+          {
+            "time": "1:05",
+            "label": "The habits practising alone builds"
+          },
+          {
+            "time": "2:15",
+            "label": "Fixing #1 — leave space on purpose"
+          },
+          {
+            "time": "3:20",
+            "label": "Fixing #2 — trade, don't just solo"
+          },
+          {
+            "time": "4:30",
+            "label": "Fixing #3 — practise dynamics as a parameter"
+          },
+          {
+            "time": "5:35",
+            "label": "Fixing #4 — test the form, don't follow it"
+          },
+          {
+            "time": "6:40",
+            "label": "What this still can't replace"
+          },
+          {
+            "time": "7:30",
+            "label": "A week that works"
+          }
+        ],
+        "links": [
+          {
+            "label": "Practise with a responsive band",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written routine and weekly table",
+            "url": "https://jamalong.vercel.app/blog/practice-without-a-band"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzpractice",
+          "#practicetips",
+          "#jazzeducation",
+          "#improvisation",
+          "#jamalot"
+        ],
+        "full": "Most jazz advice assumes you have people to play with. Plenty of players don't — and practising alone quietly teaches things that are hard to unlearn.\n\nThere are four things a band gives you that a metronome cannot: response to your dynamics, someone filling the space when you stop, an answer when you trade, and the experience of holding your part while something else moves against you.\n\nPractise alone for long enough without those and you develop habits that only show up when you finally do play with people — playing continuously because silence feels wrong, ignoring dynamics because nothing responds to them, and knowing tunes as sequences rather than as forms.\n\nThis is an honest look at what you can and can't replace. Some of it needs real people and I say so. A lot of it doesn't, and this walks through a practice routine that covers the gap: leaving deliberate space, trading with a responsive drummer, working dynamics as a first-class parameter, and testing whether you know a form by removing the cues that mark it.\n\nWritten routine and a weekly table in the article below.\n\nCHAPTERS\n0:00 What a band actually gives you\n1:05 The habits practising alone builds\n2:15 Fixing #1 — leave space on purpose\n3:20 Fixing #2 — trade, don't just solo\n4:30 Fixing #3 — practise dynamics as a parameter\n5:35 Fixing #4 — test the form, don't follow it\n6:40 What this still can't replace\n7:30 A week that works\n\nLINKS\nPractise with a responsive band: https://jamalong.vercel.app/\nWritten routine and weekly table: https://jamalong.vercel.app/blog/practice-without-a-band\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzpractice #practicetips #jazzeducation #improvisation #jamalot"
+      },
+      "outline": {
+        "durationTarget": "8:05",
+        "beats": [
+          {
+            "t": "0:00-1:05",
+            "title": "The four things",
+            "action": "Talking head; four cards appear — dynamics, space, answer, independence.",
+            "onScreen": "4 THINGS A CLICK CAN'T DO",
+            "vo": "A metronome gives you a pulse. It doesn't respond, doesn't fill, doesn't answer, and never pulls against you."
+          },
+          {
+            "t": "1:05-2:15",
+            "title": "The habits",
+            "action": "Demonstrate playing continuously and flat-dynamic over a static track.",
+            "onScreen": "WHAT ALONE TEACHES YOU",
+            "vo": "Listen to me here — I never stop, and I never change volume. Nothing punished me for either, so I stopped noticing."
+          },
+          {
+            "t": "2:15-3:20",
+            "title": "Leave space",
+            "action": "Play four bars, stop, drums fill. Repeat several times at different phrase points.",
+            "onScreen": "FIX 1 · STOP PLAYING",
+            "vo": "Stop at the end of a phrase. Something fills it. Do that twenty times and silence stops feeling like failure."
+          },
+          {
+            "t": "3:20-4:30",
+            "title": "Trade",
+            "action": "Trade 4s with Max; show the answer relating to the phrase just played.",
+            "onScreen": "FIX 2 · TRADE, DON'T SOLO",
+            "vo": "Soloing over a track is a monologue. Trading is the thing you actually can't do alone, and it's the thing most people never practise."
+          },
+          {
+            "t": "4:30-5:35",
+            "title": "Dynamics",
+            "action": "Play the same chorus at three dynamic levels; band follows each time.",
+            "onScreen": "FIX 3 · DYNAMICS ARE A PARAMETER",
+            "vo": "Practise a quiet chorus deliberately. Not quiet because you're unsure — quiet as a choice, with the band coming with you."
+          },
+          {
+            "t": "5:35-6:40",
+            "title": "Test the form",
+            "action": "Switch to Tony's broken time so the form stops being marked; play through.",
+            "onScreen": "FIX 4 · REMOVE THE CUES",
+            "vo": "Switch to broken time and the drums stop spelling out where you are. If you get lost, you were following the form, not holding it."
+          },
+          {
+            "t": "6:40-7:30",
+            "title": "The honest part",
+            "action": "Talking head, no music.",
+            "onScreen": "WHAT THIS WON'T FIX",
+            "vo": "Reading a room, adjusting to a singer's phrasing, negotiating an ending with three other people. Go and play with humans when you can."
+          },
+          {
+            "t": "7:30-8:05",
+            "title": "A week",
+            "action": "Weekly table on screen; CTA.",
+            "onScreen": "20 MIN/DAY",
+            "vo": "Twenty minutes a day, one fix at a time. Table's in the article."
+          }
+        ]
+      },
+      "script": "Most jazz practice advice quietly assumes you have people to play with. A lot of players don't — wrong town, wrong schedule, wrong stage of learning — and I want to be useful to that situation rather than pretend it isn't common.\n\nStart with what a band actually gives you that a metronome doesn't. Four things. It responds to your dynamics. It fills the space when you stop. It answers you when you trade. And it pulls against you, so you have to hold your own part.\n\nA click does none of that. It gives you a pulse, which is real and worth having, and nothing else.\n\nHere's why that matters more than it sounds. Listen to me playing over a completely static track.\n\n[plays a chorus, continuously, at one dynamic level]\n\nI never stopped, and I never changed volume. And nothing punished me for either of those, so over a few hundred hours I stopped noticing I was doing it. That's the actual risk of practising alone — not that you don't improve, but that you get very good at habits that only reveal themselves when you finally sit in with people.\n\nSo, four fixes.\n\nFirst: leave space on purpose. Play four bars and stop.\n\n[plays four bars, stops; drums fill the gap]\n\nSomething filled it. Do that twenty times in a session and silence stops feeling like failure and starts feeling like part of the phrase. That's a feel you can't reason your way into.\n\nSecond: trade, don't just solo. Soloing over a backing track is a monologue no matter how good the track is. Trading is genuinely the thing you can't do alone, which is exactly why almost nobody practises it.\n\n[trades fours with Max]\n\nListen to how that answer relates to what I just played, rather than being a fill he had lined up.\n\nThird: treat dynamics as a real parameter. Play a deliberately quiet chorus — not quiet because you're unsure, quiet as a choice, with the band coming down with you.\n\n[plays a soft chorus; band follows]\n\nFourth: test the form instead of following it. I'm switching to broken time. Now the drums have stopped spelling out where we are.\n\n[plays over broken time]\n\nIf you get lost there, you were following the form rather than holding it. Better to find that out alone at home than on a bandstand.\n\nNow the honest part, because I'd rather say this than sell past it. This does not replace playing with people. Reading a room, adapting to a singer who phrases behind the beat, negotiating an ending with three other humans on the fly, the social business of a band — none of that is here. If you can play with people, do, and treat this as what you do on the other six days.\n\nTwenty minutes a day, one fix at a time. There's a weekly table in the article below.",
+      "cta": "Practise the four fixes against a band that responds — free in the browser at jamalong.vercel.app.",
+      "tags": [
+        "jazz practice",
+        "practicing alone",
+        "jazz routine",
+        "improvisation practice",
+        "no band",
+        "jazz education",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "What a band actually gives you"
+        },
+        {
+          "time": "1:05",
+          "title": "The habits practising alone builds"
+        },
+        {
+          "time": "2:15",
+          "title": "Fixing #1 — leave space on purpose"
+        },
+        {
+          "time": "3:20",
+          "title": "Fixing #2 — trade, don't just solo"
+        },
+        {
+          "time": "4:30",
+          "title": "Fixing #3 — practise dynamics as a parameter"
+        },
+        {
+          "time": "5:35",
+          "title": "Fixing #4 — test the form, don't follow it"
+        },
+        {
+          "time": "6:40",
+          "title": "What this still can't replace"
+        },
+        {
+          "time": "7:30",
+          "title": "A week that works"
+        }
+      ]
+    },
+    {
+      "slug": "guitar-comping-along",
+      "topicSlug": "guitar-comping-along",
+      "format": "long",
+      "intent": "utility",
+      "feature": "listening-band",
+      "priority": 2,
+      "primaryKeyword": "jazz guitar backing track interactive",
+      "secondaryKeywords": [
+        "jazz guitar comping practice",
+        "freddie green comping",
+        "guitar play along jazz",
+        "comping with a drummer"
+      ],
+      "titles": {
+        "searchExact": "Interactive Jazz Guitar Backing Track — Comping Practice",
+        "browseCtr": [
+          "Stop Comping For A Metronome",
+          "Guitarists: Your Comping Has No One To React To",
+          "Comping Against A Drummer Who Answers"
+        ]
+      },
+      "description": {
+        "hook": "Comping is a reactive skill. Practising it against something that can't react is like practising conversation against a recording.",
+        "body": "Guitarists get a raw deal from play-alongs. If there's a recorded comping guitar you're fighting it; if you mute it you're left comping into a void where nothing responds to what you played.\n\nThis is a comping-focused session. The guitar chair is empty, the rest of the band is live, and the drums are tracking your onset density and where your phrases land — so a stab that lands in a gap gets acknowledged, and busy comping gets met with a busier response.\n\nWe cover three settings: Freddie Green-style four-to-the-bar on Blues in F at 150, sparse rootless stabs behind a horn line, and comping through the bridge of a rhythm changes at 200 where the temptation is to overplay.\n\nThe last section is about dynamics specifically, because comping volume is the single thing guitarists get complained about most and it is impossible to practise against a fixed track.",
+        "timestamps": [
+          {
+            "time": "0:00",
+            "label": "Why comping practice is broken"
+          },
+          {
+            "time": "0:50",
+            "label": "Emptying the guitar chair"
+          },
+          {
+            "time": "1:40",
+            "label": "Four to the bar, Blues in F"
+          },
+          {
+            "time": "3:00",
+            "label": "Sparse stabs and phrase gaps"
+          },
+          {
+            "time": "4:20",
+            "label": "Rhythm changes bridge at 200"
+          },
+          {
+            "time": "5:40",
+            "label": "Comping dynamics"
+          },
+          {
+            "time": "6:50",
+            "label": "What to practise this week"
+          }
+        ],
+        "links": [
+          {
+            "label": "Take the guitar chair",
+            "url": "https://jamalong.vercel.app/"
+          },
+          {
+            "label": "Written comping guide",
+            "url": "https://jamalong.vercel.app/blog/guitar-comping-along"
+          },
+          {
+            "label": "More on the channel",
+            "url": "https://www.youtube.com/@jamalot-jazz"
+          }
+        ],
+        "hashtags": [
+          "#jazzguitar",
+          "#comping",
+          "#guitarpractice",
+          "#backingtrack",
+          "#freddiegreen",
+          "#jamalot"
+        ],
+        "full": "Comping is a reactive skill. Practising it against something that can't react is like practising conversation against a recording.\n\nGuitarists get a raw deal from play-alongs. If there's a recorded comping guitar you're fighting it; if you mute it you're left comping into a void where nothing responds to what you played.\n\nThis is a comping-focused session. The guitar chair is empty, the rest of the band is live, and the drums are tracking your onset density and where your phrases land — so a stab that lands in a gap gets acknowledged, and busy comping gets met with a busier response.\n\nWe cover three settings: Freddie Green-style four-to-the-bar on Blues in F at 150, sparse rootless stabs behind a horn line, and comping through the bridge of a rhythm changes at 200 where the temptation is to overplay.\n\nThe last section is about dynamics specifically, because comping volume is the single thing guitarists get complained about most and it is impossible to practise against a fixed track.\n\nCHAPTERS\n0:00 Why comping practice is broken\n0:50 Emptying the guitar chair\n1:40 Four to the bar, Blues in F\n3:00 Sparse stabs and phrase gaps\n4:20 Rhythm changes bridge at 200\n5:40 Comping dynamics\n6:50 What to practise this week\n\nLINKS\nTake the guitar chair: https://jamalong.vercel.app/\nWritten comping guide: https://jamalong.vercel.app/blog/guitar-comping-along\nMore on the channel: https://www.youtube.com/@jamalot-jazz\n\n#jazzguitar #comping #guitarpractice #backingtrack #freddiegreen #jamalot"
+      },
+      "outline": {
+        "durationTarget": "7:25",
+        "beats": [
+          {
+            "t": "0:00-0:50",
+            "title": "The problem",
+            "action": "Comp over a static track; nothing changes regardless of what's played.",
+            "onScreen": "COMPING INTO A VOID",
+            "vo": "I just played something that should have got a reaction. Nothing. Comping is reactive, and there's nothing here to react to."
+          },
+          {
+            "t": "0:50-1:40",
+            "title": "Empty the chair",
+            "action": "Screen record muting the guitar channel; rest of the band stays live.",
+            "onScreen": "GUITAR CHAIR: YOURS",
+            "vo": "Guitar out, everything else live. This is the setup that's normally awkward — usually muting a part means muting the interaction too."
+          },
+          {
+            "t": "1:40-3:00",
+            "title": "Four to the bar",
+            "action": "Freddie Green style comping on Blues in F at 150 with Philly Joe on brushes.",
+            "onScreen": "4 TO THE BAR · 150",
+            "vo": "Four to the bar, Freddie Green territory. The job here is time and nothing else, and the drums are locking to it."
+          },
+          {
+            "t": "3:00-4:20",
+            "title": "Sparse stabs",
+            "action": "Play sparse rootless stabs; land one in a phrase gap and let the drums acknowledge it.",
+            "onScreen": "LAND IT IN THE GAP",
+            "vo": "Now sparse. That stab landed in a hole, and it got answered. On a fixed track it would have just been a chord in a gap."
+          },
+          {
+            "t": "4:20-5:40",
+            "title": "The bridge at 200",
+            "action": "Rhythm changes bridge at 200; deliberately overplay, then pare back.",
+            "onScreen": "STOP OVERPLAYING THE BRIDGE",
+            "vo": "Fast cycle of dominants and every guitarist's instinct is to fill it. Listen to what happens when I stop doing that."
+          },
+          {
+            "t": "5:40-6:50",
+            "title": "Dynamics",
+            "action": "Comp too loud, then correct; band responds to both.",
+            "onScreen": "THE #1 COMPLAINT",
+            "vo": "Comping volume is what guitarists get asked about most, and it's the one thing a fixed track cannot teach you, because it never flinches."
+          },
+          {
+            "t": "6:50-7:25",
+            "title": "This week",
+            "action": "Practice summary card; CTA.",
+            "onScreen": "3 SETTINGS · 20 MIN",
+            "vo": "Three settings, twenty minutes. Link below."
+          }
+        ]
+      },
+      "script": "Comping is a reactive skill. That's the whole thing. You're responding to a soloist, to the drummer, to what just happened two bars ago. So practising it against something that cannot react is a bit like rehearsing a conversation with a recording.\n\nLet me show you the problem first.\n\n[comps over a completely static track, plays something pointed]\n\nThat should have got a reaction. It got nothing, because there's nothing there to react. And guitarists have this worse than anyone, because the standard play-along leaves you two bad options: fight a recorded comping guitar that's already occupying your frequency range and your rhythmic space, or mute it and comp into a void.\n\nSo — guitar chair out, everything else live.\n\n[screen record: mutes the guitar channel]\n\nThat's the bit that's usually awkward. On most play-alongs, muting a part means muting the interaction along with it. Here the drums are still tracking onset density and where my phrases land.\n\nFirst setting: four to the bar, Blues in F at one fifty, brushes. Freddie Green territory.\n\n[comps four to the bar]\n\nThe job here is time. That's it. No voicing cleverness. And you can hear the drums locking to it rather than running past it.\n\nSecond setting: sparse. Rootless stabs, lots of air.\n\n[plays sparse stabs; one lands in a gap and gets answered]\n\nThat one landed in a hole and got acknowledged. On a fixed recording that's just a chord sitting in a gap. Here it's a thing I said and something came back.\n\nThird: the bridge of a rhythm changes at two hundred. D7, G7, C7, F7. Every guitarist's instinct on this is to fill it, because it's fast and it feels like it needs support.\n\n[overplays deliberately, then pares back]\n\nListen to the difference when I stop doing that. Less from me, and the whole thing breathes.\n\nLast thing, and it's the one I'd actually spend time on. Comping volume is the single most common complaint about guitar players, and it is impossible to practise against a fixed track, because a fixed track never flinches. Here—\n\n[comps too loud; then corrects, band responds to both]\n\nThat's feedback. That's the thing you've been missing.\n\nThree settings, twenty minutes a day. Link's below.",
+      "cta": "Take the guitar chair and comp against a band that reacts — jamalong.vercel.app.",
+      "tags": [
+        "jazz guitar",
+        "comping",
+        "guitar practice",
+        "freddie green",
+        "jazz backing track",
+        "rhythm guitar",
+        "jam-a-lot"
+      ],
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Why comping practice is broken"
+        },
+        {
+          "time": "0:50",
+          "title": "Emptying the guitar chair"
+        },
+        {
+          "time": "1:40",
+          "title": "Four to the bar, Blues in F"
+        },
+        {
+          "time": "3:00",
+          "title": "Sparse stabs and phrase gaps"
+        },
+        {
+          "time": "4:20",
+          "title": "Rhythm changes bridge at 200"
+        },
+        {
+          "time": "5:40",
+          "title": "Comping dynamics"
+        },
+        {
+          "time": "6:50",
+          "title": "What to practise this week"
+        }
+      ]
+    },
+    {
       "slug": "bass-walking-practice",
       "topicSlug": "bass-walking-practice",
       "format": "short",
