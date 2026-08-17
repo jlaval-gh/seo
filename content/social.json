@@ -1993,6 +1993,107 @@
       ]
     },
     {
+      "topicSlug": "montuno-voicings",
+      "youtubeCommunity": {
+        "post": "Pianists — a question about crossing over into Latin jazz.\n\nThe most common mistake I hear isn't wrong notes. It's a correct rootless voicing played as a block chord on the downbeats and called a montuno.\n\nA montuno isn't a chord you hold. It's a repeating rhythmic figure with the harmony distributed across it. You don't play the chord and add rhythm — you play the pattern and the chord emerges out of it.\n\nThe hard part for swing players is that the repetition is the groove. In swing comping, varying your figure is a virtue. Here, varying it constantly puts you right back to playing chords with extra steps.",
+        "poll": {
+          "question": "Comping in a style outside your main one — what trips you up most?",
+          "options": [
+            "The rhythm, not the harmony",
+            "Wanting to vary too much",
+            "Sitting on the wrong side of the clave",
+            "Volume and density"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Every note in this is correct. It still sounds wrong.",
+          "script": "Every note in this is correct. It still sounds wrong.\n\n[plays a rootless Cm9 as block chords over a Latin groove]\n\nYou could analyse that voicing all day and never find the problem, because the problem isn't the harmony.\n\nI played a chord where the style needs a figure.\n\n[plays the same harmony as a montuno pattern]\n\nSame notes. Distributed across a repeating two-bar cell.\n\nThat's a montuno.",
+          "onScreenText": [
+            "right notes",
+            "STILL WRONG",
+            "it's not the harmony",
+            "I played a CHORD",
+            "…it needs a FIGURE"
+          ],
+          "caption": "The most common Latin jazz piano mistake isn't a wrong note. #latinjazz #jazzpiano #montuno #piano",
+          "hashtags": [
+            "#latinjazz",
+            "#jazzpiano",
+            "#montuno",
+            "#piano",
+            "#afrocuban"
+          ],
+          "durationTarget": "0:28"
+        },
+        {
+          "platform": "reels",
+          "hook": "Same notes. Same rhythm. One bar later. Listen.",
+          "script": "Same notes. Same rhythm. Started one bar later.\n\n[plays the montuno cell correctly aligned]\n\nThat's locked.\n\n[plays the identical cell displaced by one bar]\n\nThat's fighting everything. Nothing about the notes changed.\n\nThat's what people mean when they say you're on the wrong side of the clave.\n\nAnd this is exactly why you practise it against a real percussion section instead of a metronome. A click doesn't have a side to be on.",
+          "onScreenText": [
+            "same notes",
+            "same rhythm",
+            "ONE BAR LATER",
+            "now it's fighting everything",
+            "a click has no side"
+          ],
+          "caption": "Displace a montuno by one bar and hear it fight the clave 🥁 #latinjazz #clave #jazzpiano #afrocubanjazz",
+          "hashtags": [
+            "#latinjazz",
+            "#clave",
+            "#jazzpiano",
+            "#afrocubanjazz",
+            "#pianopractice"
+          ],
+          "durationTarget": "0:33"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Montuno piano voicings practice — how to build one properly.",
+          "script": "Montuno piano voicings practice — how to actually build one.\n\nLeft hand first: octaves and fifths. Skeleton. It anchors the harmony and the pulse and does nothing clever, deliberately.\n\nRight hand: a cell that outlines chord tones and repeats every two bars. That repetition is the groove, not a limitation.\n\nThen the important part — it locks to the clave, not to the bar line. Displace it by a bar and it fights everything, with no note changed.\n\nLast: the cell has to survive a chord change. Play a ii-V-i in C minor keeping the rhythm identical while the notes move underneath.\n\nPractice order: left hand alone, right hand alone, both against clave, then changes. Don't skip steps.",
+          "onScreenText": [
+            "MONTUNO VOICINGS",
+            "LH · octaves & 5ths",
+            "RH · repeating 2-bar cell",
+            "locks to CLAVE not the bar",
+            "same cell through the changes"
+          ],
+          "caption": "Montuno piano voicings practice: left-hand skeleton, right-hand cell, clave alignment, and keeping the rhythm identical through a ii-V-i. #montuno #latinjazz #jazzpiano #pianopractice",
+          "hashtags": [
+            "#montuno",
+            "#latinjazz",
+            "#jazzpiano",
+            "#pianopractice",
+            "#afrocubanpiano"
+          ],
+          "durationTarget": "0:43"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/Jazz",
+          "title": "Swing pianists moving into Latin: the repetition is the groove, and that's the hard part",
+          "body": "Offering an observation and inviting correction from people who play this music properly, which I do not claim to.\n\nComing from a swing background, the hardest adjustment in Latin jazz comping was not harmonic and it was not technical. It was that the repetition is the point.\n\nIn swing comping, varying your rhythmic figure is a virtue. You avoid predictability, you respond to the soloist, you don't play the same thing twice in a row. That instinct is deeply trained and it is actively wrong in a montuno context, where the figure repeats and the repetition is what generates the groove. Every time I varied, I was quietly reverting to playing chords with extra steps.\n\nThe second thing, and the one I'm less confident about: the figure aligns to the clave rather than to the bar line. Displace an otherwise-correct pattern by a bar and it fights everything, without a single note changing. I can hear this reliably now. I still cannot always predict it before I play.\n\nA caveat I want to state clearly, because I think it gets glossed over: I'm describing this in Afro-Cuban terms, and Brazilian musicians largely reject the clave framing for bossa. Using son clave as a scaffold is a practical shortcut for jazz players, not a claim about how the music is conceived by people inside the tradition.\n\nWhat I'd like to know from people with more experience: is the 'repetition is the groove' framing how you'd actually put it, or is that a beginner's oversimplification that stops being true at a certain level? And how much does a good montuno player vary in practice?",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot) that includes Latin rhythm sections, so I have a commercial interest in this area. I'm asking because I want the framing corrected, not to promote anything — I'd rather be right than be selling something wrong.",
+          "painPointAddressed": "Swing-trained pianists apply variation instincts to montuno comping, where repetition generates the groove, and misdiagnose the result as a harmonic problem.",
+          "subredditRules": "r/Jazz restricts self-promotion and rewards substantive posts. Explicit humility about a tradition you're outside of is well received; overclaiming is not.",
+          "postingGuidance": "Keep the caveat about Brazilian vs Afro-Cuban framing — removing it would be the kind of overclaim this community punishes. Invite correction and actually accept it."
+        },
+        {
+          "venue": "r/musicians",
+          "title": "Practising a groove-based style against a metronome doesn't work, and here's the specific reason",
+          "body": "A general point that came out of trying to learn Afro-Cuban piano patterns, but which I think applies to a lot of groove-based music.\n\nA metronome gives you a pulse. For a lot of practice that's sufficient — you're checking whether events land where you intended.\n\nBut in styles organised around a repeating two-bar rhythmic cell, the thing you need to align to isn't the pulse. It's the cell. And a metronome has no cell. It's the same on every beat and identical in every bar, which means it literally cannot tell you that you've started your pattern on the wrong bar.\n\nThat's the failure mode. You can practise a pattern against a click for months, be perfectly in time by every measure the click can offer, and still be starting it in the wrong place relative to the underlying two-bar structure. The click will never once object, because from its point of view nothing is wrong.\n\nThe only fix I've found is practising against something that actually has the structure in it — a percussion loop with the two-bar figure audible, ideally a full section. The moment there's a real cell underneath, being displaced becomes immediately, physically obvious, in a way that no amount of theory explains as well.\n\nI think this generalises beyond Latin music. Anywhere the organising unit is longer than a bar — a lot of West African music, plenty of funk, some odd-meter writing — a metronome is measuring the wrong thing.\n\nCurious whether people who work in these styles regularly would agree, or whether there's a metronome-based approach I'm missing.",
+          "disclosure": "Disclosure: I build a play-along app with Latin rhythm sections (Jam-a-Lot), so 'metronomes are insufficient' is a convenient argument for me to make. A free percussion loop with an audible clave does the job described above just as well.",
+          "painPointAddressed": "In styles organised around a two-bar cell, a metronome cannot detect displacement error, so players practise a correct pattern in the wrong position indefinitely.",
+          "subredditRules": "r/musicians accepts tool discussion with disclosed affiliation and removes posts that function as advertising. Cross-genre framing helps a post read as discussion.",
+          "postingGuidance": "The free alternative must be named explicitly and be genuinely adequate. Invite disagreement from percussionists — they'll have the sharpest view."
+        }
+      ]
+    },
+    {
       "topicSlug": "bass-walking-practice",
       "youtubeCommunity": {
         "post": "Bassists — how do you practise walking lines at home?\n\nGenuine question, because I think you get the worst deal of anyone from play-alongs. Either the recorded bass is sitting exactly where you want to be, or you mute it and lose the interaction along with it.\n\nSo you end up walking against a drummer on tape who plays identically whether you're laying it back, pushing, or have stopped entirely.\n\nInterested in what people have worked out. Drummerless tracks? Just a metronome? Recording yourself and playing against it?",
@@ -2090,6 +2191,107 @@
           "painPointAddressed": "Almost all bass pedagogy addresses line construction, while the reactive half of the job goes unpractised because solo practice offers nothing to react to.",
           "subredditRules": "r/Bass allows educational discussion but removes undisclosed promotion. Posts should stand on their own without requiring a click.",
           "postingGuidance": "The record-yourself-soloing tip is the load-bearing part — make sure it's specific enough to actually try. Do not link anything."
+        }
+      ]
+    },
+    {
+      "topicSlug": "free-jazz-play-along-browser",
+      "youtubeCommunity": {
+        "post": "Practical question: where do you actually practise?\n\nI ask because I think install size shapes practice habits more than anyone admits. When the software lives on one machine, practice becomes a thing you do at that desk. Twenty spare minutes on a laptop somewhere else doesn't turn into practice, because getting set up is the whole twenty minutes.\n\nThree standards are free in guest mode here with no signup — Blues in F, Oleo, Mr. P.C. — and it's the same app on whatever you open it on.\n\nWhat's your setup? Fixed desk, or wherever you happen to be?",
+        "poll": {
+          "question": "Where does your practice actually happen?",
+          "options": [
+            "One fixed desk/room",
+            "Wherever I am",
+            "Mostly on a phone or tablet",
+            "Rehearsal space only"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Ten seconds from a link to actually playing.",
+          "script": "Ten seconds from a link to actually playing.\n\n[page loads]\n\nNo account. No installer. No hundred-gigabyte library to download first.\n\nThree standards free — Blues in F, Oleo, Mr. P.C.\n\n[picks one, counts in, plays]\n\nAnd it's not a crippled demo. Transposition works. Tempo works. Pick your drummer. The listening band's on.",
+          "onScreenText": [
+            "10 SECONDS",
+            "no account · no installer",
+            "3 free standards",
+            "not a crippled demo",
+            "everything works"
+          ],
+          "caption": "From link to playing in about ten seconds. No signup. #jazz #playalong #practice #freetools",
+          "hashtags": [
+            "#jazz",
+            "#playalong",
+            "#practice",
+            "#freetools",
+            "#musicianlife"
+          ],
+          "durationTarget": "0:27"
+        },
+        {
+          "platform": "reels",
+          "hook": "Install size decides where you practise. Nobody talks about that.",
+          "script": "Install size decides where you practise, and nobody talks about it.\n\nWhen your software lives on one machine, practice becomes a thing you do at that desk.\n\nSo the twenty spare minutes you've got on a laptop somewhere else? That doesn't become practice. Getting set up is the twenty minutes.\n\nThis runs in a browser and stays under 500 megabytes on device.\n\nWhich sounds like a technical detail and isn't. It's the difference between practising where you are and only practising where you installed something.",
+          "onScreenText": [
+            "install size = where you practise",
+            "one machine = one desk",
+            "20 spare minutes elsewhere?",
+            "gone on setup",
+            "<500MB · in a browser"
+          ],
+          "caption": "The most underrated spec in music software is how little of it there is 🎷 #musicproduction #jazz #practice #apps",
+          "hashtags": [
+            "#musicproduction",
+            "#jazz",
+            "#practice",
+            "#apps",
+            "#musictech"
+          ],
+          "durationTarget": "0:32"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Free jazz play along online — three standards, no signup.",
+          "script": "Free jazz play along online, with no signup at all.\n\nThree standards in guest mode: Blues in F, Oleo, and Mr. P.C. Open the page, pick one, play. About ten seconds from link to playing.\n\nAnd it isn't a locked-down demo. Transposition works, tempo works, you can choose your drummer, and the listening band is on — the mic tracks your dynamics and phrasing the same as it would with an account.\n\nThe whole thing runs in the browser and stays under 500MB on device, so it's the same app on whatever machine you happen to be near.\n\nNo install, no library download, no account.",
+          "onScreenText": [
+            "FREE JAZZ PLAY ALONG",
+            "3 standards · no signup",
+            "Blues in F · Oleo · Mr. P.C.",
+            "transpose · tempo · drummers",
+            "runs in your browser"
+          ],
+          "caption": "Free jazz play along online: three standards in guest mode with no signup, full transposition, tempo control, drummer selection and the listening band. #freejazz #playalong #jazzbackingtrack #jazzpractice",
+          "hashtags": [
+            "#freejazz",
+            "#playalong",
+            "#jazzbackingtrack",
+            "#jazzpractice",
+            "#jazzstandards"
+          ],
+          "durationTarget": "0:39"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/ipadmusic",
+          "title": "Does anyone else find install size determines whether they practise at all?",
+          "body": "A observation about behaviour rather than software quality.\n\nI have a large, genuinely excellent, desktop music package. It lives on one machine because it is far too big to live anywhere else. And I have gradually realised that this fact, rather than any feature of the software, is what determines how much I use it.\n\nPractice has become a thing that happens at that desk. Which sounds fine until you count the time you're not at that desk. Twenty minutes waiting somewhere with a laptop, half an hour before a rehearsal, an evening at someone else's place — none of that converts into practice, because the setup cost eats the whole window.\n\nMeanwhile the thing I use most often is whatever loads fastest, which is not the same as whatever is best. I suspect I'm not unusual in this and I suspect most of us underweight it when choosing tools, because we evaluate software by capability and then use it according to friction.\n\nThe iOS/iPadOS angle: I think this community works this out earlier than desktop users do, because the platform forces it. An app that takes ten seconds to become useful gets opened in gaps. One that requires a session gets opened when you've scheduled a session.\n\nCurious whether people here consciously choose lighter tools for this reason, or whether it just happens. And whether anyone's found the reverse — a heavy tool worth restructuring your habits around.",
+          "disclosure": "Disclosure: I build a browser-based play-along (Jam-a-Lot) that's deliberately small, so 'lighter tools get used more' is an argument that suits me. I'd make it anyway — it's mostly a criticism of how I choose software, including my own habits.",
+          "painPointAddressed": "Large installs confine practice to a single machine, so available short practice windows never convert into actual practice.",
+          "subredditRules": "r/ipadmusic is app-focused and tolerant of disclosed developers, but dislikes posts that are launch announcements in disguise.",
+          "postingGuidance": "Keep it about behaviour, not features. Genuinely engage with people who defend heavy tools — several will, and they have a point."
+        },
+        {
+          "venue": "r/Guitar",
+          "title": "Three free jazz standards to start on, and why F, B-flat and C minor",
+          "body": "For anyone here poking at jazz and wanting somewhere concrete to start, three tunes worth more than a scale chart:\n\n**A blues in F.** Twelve bars. F7, Bb7, F7, Cm7-F7 / Bb7, Bdim7, F7, D7 / Gm7, C7, F7-D7, Gm7-C7. If you play blues already this is the shortest bridge into jazz, and the turnaround in bars 9-12 recurs across an enormous amount of repertoire.\n\n**Oleo** (rhythm changes, B-flat). Thirty-two bars, AABA. The A sections are I-vi-ii-V territory. The bridge is a cycle of dominants — D7, G7, C7, F7, two bars each. Learn the bridge first and separately; everyone practises it last, tired, and then wonders why it's their weak spot.\n\n**Mr. P.C.** (minor blues, C minor). Twelve bars, harmonically simple by design, usually played fast. It's a form-retention exercise more than a harmony exercise.\n\nOn keys, since it comes up: F, B-flat and C minor are horn keys. Guitarists often learn everything in E and A and then can't function at a session. Learning these in the keys they get called in is worth the initial awkwardness.\n\nPractical suggestion: start each at a tempo that feels insultingly slow. Around 100 for the blues. Fast tempos let you hide behind momentum, and the whole point early on is to expose your phrasing so you can work on it.\n\nHappy to go into any of the changes in more detail if that's useful to anyone.",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot) and these three happen to be its free tunes, which is why I picked them as examples — they're also just the standard starting repertoire. Any backing track or a friend on piano works identically for everything above.",
+          "painPointAddressed": "Guitarists entering jazz get pointed at scales rather than a concrete starting repertoire, and learn tunes in guitar keys rather than the keys they're called in.",
+          "subredditRules": "r/Guitar removes undisclosed self-promotion and posts whose main purpose is a link. Educational posts are welcome when complete in themselves.",
+          "postingGuidance": "Whole lesson must live in the post with no link needed. Expect debate about key choice and about whether Oleo is too hard early — answer both musically."
         }
       ]
     }
