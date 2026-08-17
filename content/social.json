@@ -1284,6 +1284,208 @@
           "postingGuidance": "Ending on an unsolved problem you actually have keeps this a question rather than a pitch - and the versioning question is real. No URL. Weekday morning. If commenters recommend competing tools, engage with them fairly rather than steering."
         }
       ]
+    },
+    {
+      "topicSlug": "improvisation-timing-drills",
+      "youtubeCommunity": {
+        "post": "Honest question for everyone here, because I think the answer splits the room.\n\nWhen you practise with a metronome, where do you put the click?\n\nI ask because a click on every beat will happily let you rush for two bars and drag for two bars and never say a word about it. Averaged out you're perfect. To a band you're all over the place. I only found this out about my own playing when someone made me put the click on beat 1 of every other bar and I discovered my phrase endings had been drifting for years.\n\nCurious what people here use, and whether anyone has a drill they swear by.",
+        "poll": {
+          "question": "Where does your metronome click live?",
+          "options": [
+            "Every beat",
+            "2 and 4",
+            "Beat 1 only",
+            "I don't use one"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Your metronome is lying to you.",
+          "script": "Your metronome is lying to you.\n\nWatch. I rush for two bars — then I drag for two bars. Averaged out? Perfect. The click never complained once.\n\nTo a band that's a train wreck.\n\nSo move the click to 2 and 4. Now when I rush, it flips. Suddenly I'm hearing it on 1 and 3 and there's no argument about who moved.\n\nThat flip is the alarm. A click that just sits there being right will never give you that.",
+          "onScreenText": [
+            "YOUR METRONOME IS LYING",
+            "rush 2 bars… drag 2 bars",
+            "averaged = 'perfect'",
+            "MOVE IT TO 2 AND 4",
+            "now it FLIPS when you rush"
+          ],
+          "caption": "The click on every beat lets you hide. Move it to 2 and 4 and it stops covering for you. #jazzpractice #metronome #timefeel",
+          "hashtags": [
+            "#jazzpractice",
+            "#metronome",
+            "#timefeel",
+            "#musicianlife",
+            "#practicetips"
+          ],
+          "durationTarget": "0:29"
+        },
+        {
+          "platform": "reels",
+          "hook": "Three drills that find the exact bar where your time falls apart.",
+          "script": "Three drills that find the exact bar where your time falls apart.\n\nOne: click on 2 and 4. You're now responsible for where 1 lives, not the machine.\n\nTwo: click on beat 1 of every other bar. Two full bars of silence. Most people hold together for one. Bar two is where the truth shows up.\n\nThree: enter on beat 3. If you can only start on beat one, you don't own the form — the count-in does.\n\nThen do all three at 92. Slow is harder, and everyone pretends otherwise.",
+          "onScreenText": [
+            "3 DRILLS",
+            "1 · click on 2 & 4",
+            "2 · click every other bar",
+            "3 · enter on beat 3",
+            "now do it at 92 BPM"
+          ],
+          "caption": "Slow tempos expose more than fast ones. The gaps between the notes get long enough that you have to actually hold the time. 🎷 #jazz #practiceroutine #timing",
+          "hashtags": [
+            "#jazz",
+            "#practiceroutine",
+            "#timing",
+            "#jazzmusician",
+            "#musicpractice"
+          ],
+          "durationTarget": "0:34"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Jazz timing drills: how to find your weak bar.",
+          "script": "Jazz timing drills — how to find the bar where your time actually falls apart.\n\nDrill one, metronome on 2 and 4. Drill two, click on beat 1 of every other bar so you get two bars of silence. Drill three, start your solo on beat 3 instead of beat 1.\n\nRun them over a blues at 160, then run the same drills at 92.\n\nAnd here's the part people miss: leave a gap at the end of bar 8. If the band fills it and the answer doesn't line up, your phrase ending drifted. That's better feedback than any click.",
+          "onScreenText": [
+            "JAZZ TIMING DRILLS",
+            "click on 2 and 4",
+            "click every OTHER bar",
+            "enter on beat 3",
+            "leave a gap → hear the drift"
+          ],
+          "caption": "Jazz improvisation timing drills that expose rushing and dragging — click on 2 and 4, click every other bar, and delayed entries. Full routine linked. #jazzimprovisation #timingdrills #jazzpractice",
+          "hashtags": [
+            "#jazzimprovisation",
+            "#timingdrills",
+            "#jazzpractice",
+            "#metronomepractice",
+            "#jazzeducation"
+          ],
+          "durationTarget": "0:38"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "The metronome averages your mistakes, and that's the problem",
+          "body": "Something I got wrong for about a decade, in case it saves someone else the time.\n\nI practised with a click on every beat, daily, for years. My time was 'fine'. Then I recorded myself against a drummer and it was obvious I was pushing into the top of every phrase and pulling back at the end of it. Two bars fast, two bars slow, arriving in the right place. The click had been averaging my errors and reporting the average.\n\nWhat actually surfaced it:\n\n1. Click on 2 and 4. When you rush, it doesn't just sound wrong — it flips, and you start hearing it as 1 and 3. That flip is unambiguous in a way a steady click never is.\n\n2. Click on beat 1 of every other bar. Two bars of nothing in between. Almost everyone is solid through bar one. Bar two is where drift lives. This one found my problem.\n\n3. Entering on beat 3, or the and of 4, instead of beat 1. If you can only ever start on beat one you're being carried by the count-in rather than holding the form.\n\nThe other thing I'd push back on: everyone practises this fast. Do it at 90. The gaps between notes get long enough that you have to actually hold the time instead of being carried along by momentum, and it is much less flattering.\n\nCurious whether anyone has drills that go further than this — particularly for phrase endings specifically, which still seem to be where I lose it first.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, a browser play-along with a rhythm section that responds to mic input, so I clearly have an interest in the 'practise against something responsive' argument. The three drills above work with any metronome and I'd rather people just used them. Mods, remove if this is over the line.",
+          "painPointAddressed": "A steady metronome averages rushing and dragging, hiding exactly where a player's time breaks down.",
+          "subredditRules": "r/WeAreTheMusicMakers requires genuine discussion over promotion and removes posts that read as advertising. Self-promo is tolerated when the post stands alone as useful content and the affiliation is stated plainly.",
+          "postingGuidance": "Post midweek mornings US time. Lead with the personal failure, not the product — the useful part must survive with the disclosure removed. Reply to drill questions with actual answers rather than links."
+        },
+        {
+          "venue": "r/Jazz",
+          "title": "Where do you put the click? (and the drill that found my phrase-ending drift)",
+          "body": "A question and a small offering.\n\nThe question: where do you put your metronome click, and why? I'm interested in whether there's consensus here or whether it's genuinely personal.\n\nThe offering: the drill that changed things for me was putting the click on beat 1 of every *other* bar. Two bars of reference, two bars of nothing.\n\nWhat it exposed was very specific. My time was solid through the first bar of every gap. It was the second bar — and particularly the end of an eight-bar phrase — where I'd arrive a shade early. Consistently. For years. With a click on every beat I never heard it, because there was always another click along shortly to reset me.\n\nThe related thing that helped was practising phrase *endings* deliberately, which I'd never done. I'd always practised starting lines. Ending them in a specific place, on purpose, on a chosen beat, turned out to be a separate skill, and it's the one that shows when you play with people.\n\nAlso: do it at 90 rather than 200. Slow is harder. I don't think that's controversial here but it's worth repeating because everyone's practice tempo creeps up over time without them noticing.\n\nWhat do people use? Anything better than the every-other-bar thing?",
+          "disclosure": "Disclosure so it's on the record: I build a play-along app (Jam-a-Lot). Nothing above needs it — it's all doable with a free metronome — but I'd rather say it up front than have someone find it later and feel misled.",
+          "painPointAddressed": "Players practise starting phrases but never practise ending them in a chosen place, which is where drift shows up with a band.",
+          "subredditRules": "r/Jazz is discussion-focused and hostile to promotion; self-promotion is restricted and best confined to a disclosed line at the end. The subreddit tolerates long-form writing if it is substantive.",
+          "postingGuidance": "Needs established account history to avoid the spam filter. Ask a real question and actually engage with the answers; do not link the product in the body at all, keep it to the disclosure line."
+        }
+      ]
+    },
+    {
+      "topicSlug": "rhythm-changes-oleo",
+      "youtubeCommunity": {
+        "post": "Unscientific poll, but I suspect I know the answer.\n\nOn rhythm changes — which part actually gives you trouble at tempo?\n\nMy money's on the bridge. Four dominants, two bars each, D7 G7 C7 F7, back to B-flat. It's the simplest harmony in the tune and it's where I hear good players come apart at 240, because simple changes at a fast tempo give you nothing to hide behind.\n\nThe thing that helped me most was embarrassingly basic: practise the bridge FIRST, at the start of the session, while you're fresh. Everyone saves it for last, arrives tired, plays it badly, and that's why everyone's bridge is worse than their A sections.",
+        "poll": {
+          "question": "Rhythm changes — where does it fall apart for you?",
+          "options": [
+            "The bridge",
+            "A sections at tempo",
+            "The turnarounds",
+            "Holding the form past chorus 3"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Everyone's rhythm changes bridge is worse than their A sections. Here's why.",
+          "script": "Everyone's rhythm changes bridge is worse than their A sections. Here's why, and it's not what you think.\n\nIt's not harder. D7, G7, C7, F7 — two bars each. That's the easiest eight bars in the tune on paper.\n\nIt's that you always practise it LAST. You run the head, you play the A sections, you get to the bridge tired, you play it badly, and then you do the same thing tomorrow.\n\nPractise it first. While you're fresh. That's it. That's the whole tip.",
+          "onScreenText": [
+            "YOUR BRIDGE IS WORSE",
+            "D7 G7 C7 F7 — that's it",
+            "it's not harder",
+            "you just always play it LAST",
+            "PRACTISE IT FIRST"
+          ],
+          "caption": "Rhythm changes bridge: not harder, just always practised tired. #jazz #rhythmchanges #oleo #jazzpractice",
+          "hashtags": [
+            "#jazz",
+            "#rhythmchanges",
+            "#oleo",
+            "#jazzpractice",
+            "#bebop"
+          ],
+          "durationTarget": "0:27"
+        },
+        {
+          "platform": "reels",
+          "hook": "Oleo at 240 — and I'm playing less, not more.",
+          "script": "Oleo at 240. And listen to what I'm doing, or rather not doing.\n\nI'm playing less here, not more.\n\nThe instinct at this tempo is to fill every bar, because the track is loud and busy and you feel like you have to compete with it. That instinct is exactly what wrecks the bridge.\n\nAnd here — watch when I thin right out. The band comes down with me. The ride gets lighter.\n\nOn a fixed recording I'd be whispering underneath a wall of cymbal that has no idea I changed anything.",
+          "onScreenText": [
+            "OLEO · 240 BPM",
+            "playing LESS, not more",
+            "the instinct is to fill — don't",
+            "watch when I thin out",
+            "the band came with me"
+          ],
+          "caption": "240 BPM and the rhythm section still follows your dynamics. Oleo's free in guest mode 🎺 #rhythmchanges #jazz #bebop",
+          "hashtags": [
+            "#rhythmchanges",
+            "#jazz",
+            "#bebop",
+            "#jazzstandards",
+            "#practice"
+          ],
+          "durationTarget": "0:31"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Rhythm changes backing track — how to actually practise the bridge.",
+          "script": "Rhythm changes backing track, and how to actually practise the bridge.\n\nOleo. 32 bars, AABA, B-flat. The bridge is bars 17 to 24 — D7, G7, C7, F7, two bars each, cycling back to B-flat.\n\nHere's the practice move. Select just those eight bars. Loop them. Drop the tempo to 140.\n\nThat took four seconds. Then step it: 140, 180, 210, 240. Twenty BPM at a time, and if it falls apart go back down twenty — there's no prize for grinding at a tempo you can't hold.\n\nOleo's free in guest mode, no signup.",
+          "onScreenText": [
+            "RHYTHM CHANGES BRIDGE",
+            "bars 17-24 · D7 G7 C7 F7",
+            "loop JUST the bridge",
+            "140 → 180 → 210 → 240",
+            "free in guest mode"
+          ],
+          "caption": "Rhythm changes backing track: loop the bridge alone and step the tempo. Oleo free in guest mode, no signup. #rhythmchanges #oleo #jazzbackingtrack #bebop",
+          "hashtags": [
+            "#rhythmchanges",
+            "#oleo",
+            "#jazzbackingtrack",
+            "#bebop",
+            "#jazzpractice"
+          ],
+          "durationTarget": "0:36"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "JazzGuitar.be",
+          "title": "On practising the rhythm changes bridge, and the order we do things in",
+          "body": "A small observation that I suspect applies to more players than just me.\n\nFor a long time my bridge on rhythm changes was noticeably weaker than my A sections. I assumed this was a harmonic problem and spent a good while on the cycle of dominants — D7, G7, C7, F7 — arpeggios, guide tones, the usual work. It helped a little and the gap remained.\n\nThe actual problem was the order of my practice. I always started at the top of the form. By the time I reached the bridge I had already played sixteen bars, my hands were tired, my concentration was going, and I was playing the hardest eight bars of the tune in the worst condition of the session. Then I would do the same thing the next day, and the day after.\n\nSince I started sessions with the bridge alone, cold, at a slow tempo, the difference has been larger than any harmonic work I did on it. I would be interested to know whether others have found the same, and whether there are other spots in the standard repertoire where practice order is quietly doing this — the last A of a long AABA seems a likely candidate.\n\nOne related point on tempo. I now step in twenty beat increments and go back down twenty the moment it stops being clean. I used to grind away at a tempo I could not hold, on the theory that it would eventually come. It did not; I was simply rehearsing the mistake at speed.",
+          "disclosure": "In the interest of full disclosure: I am the developer of Jam-a-Lot, a browser-based play-along. The practice points above require no particular software and I have deliberately not described any. Moderators, if this belongs in the commercial section instead, please move or remove it.",
+          "painPointAddressed": "Players practise the hardest section of a tune last, when tired, and misdiagnose the resulting weakness as a harmonic problem.",
+          "subredditRules": "JazzGuitar.be has an older, more formal membership and a low tolerance for commercial posting. Vendors are expected to identify themselves and contribute as musicians; product announcements belong in the designated commercial area.",
+          "postingGuidance": "Write in full paragraphs and a measured register — the board dislikes breeziness. Do not include a product link in the body. Participate in other threads for a while before posting anything with a disclosure attached."
+        },
+        {
+          "venue": "r/Jazz",
+          "title": "Does anyone else practise tunes in the wrong order and then blame their harmony?",
+          "body": "Genuine question, prompted by finally noticing something about my own practice.\n\nMy rhythm changes bridge was always weaker than my A sections. I spent months treating this as a harmonic issue — cycle of dominants, D7 G7 C7 F7, guide tone lines, all of it. Marginal improvement.\n\nThen it occurred to me that I had literally never played the bridge while fresh. Every single practice session started at bar 1. By bar 17 I'd already played sixteen bars, and I was giving the hardest part of the tune my worst attention, every day, for years.\n\nStarted opening sessions with the bridge alone, slow. The improvement in a month beat everything the harmonic work had done.\n\nWhich makes me wonder how much of what we diagnose as 'I don't know these changes' is actually 'I have only ever played these changes tired'. The last A section of a long AABA feels like it might have the same problem. Bridges of ballads too, maybe.\n\nAnyone else caught themselves doing this? And are there tunes where you've deliberately reordered your practice and got a result?",
+          "disclosure": "Disclosure: I build Jam-a-Lot (a play-along app), so I'm not a neutral party in discussions about practice tools. Nothing in this post needs one — it's about the order you practise in, which is free.",
+          "painPointAddressed": "Weakness in a specific section gets misattributed to harmonic unfamiliarity when the real cause is always practising it fatigued.",
+          "subredditRules": "r/Jazz restricts self-promotion and prefers discussion posts. A disclosed affiliation at the end is generally acceptable if the post itself is a genuine question or contribution.",
+          "postingGuidance": "Frame as a question, not a lesson. Weekday evenings do well. Engage with replies about other tunes rather than steering back to any product."
+        }
+      ]
     }
   ]
 }
