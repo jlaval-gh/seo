@@ -1688,6 +1688,208 @@
           "postingGuidance": "End with a real question so the thread has somewhere to go. Avoid product links entirely. Weekday evenings perform best."
         }
       ]
+    },
+    {
+      "topicSlug": "drummer-avatars-explained",
+      "youtubeCommunity": {
+        "post": "Which drummer would you most want to practise with, and why that one?\n\nNot which you'd most want to listen to — which you'd want in the room while you work on something. I think those are different answers.\n\nMy own view: Philly Joe if my time needs work, because everything lands exactly where you expect and there's no ambiguity to hide in. Elvin if I want to get better at holding my own line against a strong cross-current. Tony if I want to find out whether I actually know the form. Max if I want to trade, because he hands you ideas rather than patterns.\n\nInterested in whether anyone would swap those around.",
+        "poll": {
+          "question": "Who do you want in the practice room?",
+          "options": [
+            "Philly Joe — crisp and supportive",
+            "Elvin — the triplet undertow",
+            "Tony — broken time, no crutches",
+            "Max — melodic, great to trade with"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Same eight bars. Four different drummers.",
+          "script": "Same eight bars. Four different drummers. Listen.\n\nPhilly Joe — crisp bebop, and that rimshot at the end of my phrase. That's punctuation.\n\nElvin — hear that rolling triplet underneath? That's six-eight pulling against the four-four.\n\nTony — hi-hat on all four, and the time just broke up. He's stopped marking the form for you.\n\nMax — that snare figure develops across four bars. It's an idea, not a pattern.\n\nSame eight bars.",
+          "onScreenText": [
+            "SAME 8 BARS · 4 DRUMMERS",
+            "PHILLY JOE — crisp",
+            "ELVIN — triplet undertow",
+            "TONY — broken time",
+            "MAX — melodic"
+          ],
+          "caption": "Four legendary feels, same eight bars of Blues in F. Which one do you practise with? #jazzdrums #phillyjoejones #elvinjones #tonywilliams",
+          "hashtags": [
+            "#jazzdrums",
+            "#phillyjoejones",
+            "#elvinjones",
+            "#tonywilliams",
+            "#maxroach"
+          ],
+          "durationTarget": "0:32"
+        },
+        {
+          "platform": "reels",
+          "hook": "Pick your drummer by the problem you're fixing, not by preference.",
+          "script": "Pick your drummer by the problem you're fixing, not by who you like most.\n\nTime falling apart? Philly Joe. Everything lands where you expect, no ambiguity to hide in.\n\nCan't hold your own line? Elvin. That triplet undertow is a current, and you have to swim in it.\n\nNot sure you really know the form? Tony. Broken time means nobody's spelling out where bar nine is.\n\nWant to practise trading? Max. He plays ideas, so you get handed something worth answering.",
+          "onScreenText": [
+            "PICK BY PROBLEM",
+            "time → PHILLY JOE",
+            "independence → ELVIN",
+            "form → TONY",
+            "trading → MAX"
+          ],
+          "caption": "Choosing a drummer isn't cosmetic — it changes what you're able to practise 🥁 #jazzdrums #jazzpractice #drummers",
+          "hashtags": [
+            "#jazzdrums",
+            "#jazzpractice",
+            "#drummers",
+            "#jazz",
+            "#practicetips"
+          ],
+          "durationTarget": "0:31"
+        },
+        {
+          "platform": "shorts",
+          "hook": "Jazz drummer styles compared — Philly Joe vs Elvin vs Tony vs Max.",
+          "script": "Jazz drummer styles compared, on the same eight bars of Blues in F at 160.\n\nPhilly Joe Jones: crisp bebop comping, the rimshot Philly lick punctuating phrase ends. Most supportive if you're working on time.\n\nElvin Jones: rolling triplet undertow implying six-eight against the four-four. Teaches you to hold a line against a cross-current.\n\nTony Williams: broken time, hi-hat on all four, aggressive ride. Stops marking the form, so it exposes whether you know it.\n\nMax Roach: melodic and thematic, developing ideas on snare and toms. The one to trade with.\n\nAll four respond to your dynamics. The difference is what they do with what they hear.",
+          "onScreenText": [
+            "4 JAZZ DRUMMER STYLES",
+            "PHILLY JOE · crisp bebop",
+            "ELVIN · triplet undertow",
+            "TONY · broken time",
+            "MAX · melodic & thematic"
+          ],
+          "caption": "Jazz drummer styles comparison: Philly Joe Jones, Elvin Jones, Tony Williams and Max Roach on the same eight bars. Which feel suits your practice? #jazzdrums #jazzdrummers #drumstyles #jazzeducation",
+          "hashtags": [
+            "#jazzdrums",
+            "#jazzdrummers",
+            "#drumstyles",
+            "#jazzeducation",
+            "#bluesinf"
+          ],
+          "durationTarget": "0:42"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/jazzdrums",
+          "title": "Trying to characterise four feels in words — where am I wrong?",
+          "body": "I've been trying to write down what actually distinguishes four very well-known feels, and I've reached the limit of my ear. Drummers here will do better than I can, so I'd rather be corrected than keep guessing.\n\nWhat I think I hear:\n\nPhilly Joe Jones — crisp, clean bebop comping, very clear placement, the rimshot figure used as punctuation at phrase ends. From a horn player's seat it's the most 'legible' feel; you always know where you are.\n\nElvin Jones — a rolling triplet-based undertow that implies six-eight underneath the four-four. The thing I notice most is that it's a genuine cross-current rather than decoration, and playing over it is a different skill from playing over straighter time.\n\nTony Williams — broken time, hi-hat on all four, ride pushing hard. The characteristic that matters most to me is that he stops marking the form, which is either liberating or terrifying depending on how well you know the tune.\n\nMax Roach — thematic development on the kit, ideas that grow across several bars rather than patterns that repeat. Treats the drums melodically.\n\nWhere I'm least confident: I suspect I'm underselling Philly Joe by making him sound merely tidy, and I suspect 'broken time' is doing too much work in the Tony description. I'd also like to know whether the six-eight framing for Elvin is how drummers actually think about it or whether that's a horn player's simplification.\n\nCorrections very welcome — particularly on anything that's flatly wrong rather than just incomplete.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, which has selectable drummer feels, so getting these characterisations right matters to my work. That's exactly why I'd rather be told where they're wrong than have them go uncorrected.",
+          "painPointAddressed": "Horn and guitar players describe drum feels in vague terms and get them subtly wrong, which affects how they practise against each one.",
+          "subredditRules": "r/jazzdrums is small and specialist, values technical accuracy, and is quick to identify marketing. Disclosed affiliation is acceptable when the post genuinely invites expertise.",
+          "postingGuidance": "Ask to be corrected and mean it — this only works if you actually revise in the replies. No links. Thank people specifically rather than generically."
+        },
+        {
+          "venue": "r/Jazz",
+          "title": "Do you choose who to practise with differently from who you listen to?",
+          "body": "A question that came out of a conversation with a teacher and has been rattling around since.\n\nWhen you put on a record, you choose by taste. When you choose who to practise against — a specific play-along, a specific drummer in your head, whatever — do you choose differently?\n\nMy teacher's argument was that you should, and that most people don't. His framing was roughly: pick the accompaniment that attacks your current weakness, not the one you enjoy most.\n\nSo if your time is the problem, you want a drummer whose placement is completely unambiguous, because you need a clear reference to measure yourself against. If you can't hold your own line, you want someone laying a strong cross-current underneath you, because that's the actual skill. If you're not sure you really know a form, you want someone who stops marking it. If you want to develop ideas, you want someone who plays ideas at you rather than patterns.\n\nThe uncomfortable part of his argument was that people naturally gravitate to the accompaniment that makes them sound best, which is by definition the one addressing a weakness they've already fixed.\n\nDoes this match anyone's experience? And does it hold up for pianists and bassists too, or is it a horn-player framing?",
+          "disclosure": "Disclosure: I build a play-along app (Jam-a-Lot) that lets you pick between drummer feels, so I'm plainly not neutral on 'choose your accompaniment deliberately'. The idea came from a teacher, not from marketing, and it applies just as well to choosing records to play along with.",
+          "painPointAddressed": "Players default to accompaniment that flatters them rather than accompaniment that targets their current weakness.",
+          "subredditRules": "r/Jazz prefers discussion and restricts promotion; a closing disclosure is generally accepted when the body is a genuine question.",
+          "postingGuidance": "Post as a question with a position to argue against. Do not link. Engage with pianists and bassists who reply, since the post explicitly invites their view."
+        }
+      ]
+    },
+    {
+      "topicSlug": "dynamics-tracking-demo",
+      "youtubeCommunity": {
+        "post": "When did you last practise a genuinely quiet chorus?\n\nNot quiet because you weren't sure of the changes. Quiet as a choice, all the way through, as a musical decision.\n\nI'd wager most of us don't, and I think the reason is structural: if you practise against a fixed track, playing quietly doesn't do anything. The track doesn't come with you. You just get smaller underneath something that isn't listening, and it feels bad, so you stop doing it.\n\nWhich means dynamics quietly drop out of your practice entirely, and then show up as a problem on the bandstand.",
+        "poll": {
+          "question": "Do you practise dynamics deliberately?",
+          "options": [
+            "Yes, regularly",
+            "Occasionally",
+            "Almost never",
+            "Never thought about it"
+          ]
+        },
+        "link": "https://jamalong.vercel.app/"
+      },
+      "shortForm": [
+        {
+          "platform": "tiktok",
+          "hook": "Play softer. Watch the band.",
+          "script": "Play softer. Watch what the band does.\n\n[plays at full volume]\n\nNormal volume. Band's right there with me.\n\nNow I come down.\n\n[drops to a whisper — band drops with it]\n\nThey came down too. Nobody touched a fader. The mic heard me get quieter and the band got quieter.\n\nAnd back up.\n\nThat's it. That's the whole thing.",
+          "onScreenText": [
+            "PLAY SOFTER",
+            "watch the band",
+            "nobody touched a fader",
+            "the mic heard me",
+            "…and back up"
+          ],
+          "caption": "A backing track that follows your dynamics instead of steamrolling them. #jazzpractice #dynamics #musictech #backingtrack",
+          "hashtags": [
+            "#jazzpractice",
+            "#dynamics",
+            "#musictech",
+            "#backingtrack",
+            "#jazz"
+          ],
+          "durationTarget": "0:25"
+        },
+        {
+          "platform": "reels",
+          "hook": "Every backing track you own has exactly one volume.",
+          "script": "Every backing track you own has exactly one volume — the one it was recorded at.\n\nSo the moment you decide to play a quiet chorus, you're not shaping a performance. You're just getting smaller underneath something that isn't listening to you.\n\nAnd because that feels bad, you stop doing it. And then dynamics quietly disappear from your practice altogether.\n\nWatch what happens when the band actually follows.\n\n[plays softly — band comes down]\n\nThat's a musical decision instead of a losing battle.",
+          "onScreenText": [
+            "one recording = one volume",
+            "you get smaller, it doesn't",
+            "so you stop trying",
+            "dynamics leave your practice",
+            "…unless it follows"
+          ],
+          "caption": "This is why dynamics disappear from most people's practice 🎺 #dynamics #jazz #practicetips #backingtracks",
+          "hashtags": [
+            "#dynamics",
+            "#jazz",
+            "#practicetips",
+            "#backingtracks",
+            "#musicians"
+          ],
+          "durationTarget": "0:33"
+        },
+        {
+          "platform": "shorts",
+          "hook": "A backing track that follows your dynamics.",
+          "script": "A backing track that follows your dynamics — here's what that actually means.\n\nThe microphone is tracking how hard you're playing. Not a fader, not automation, not a preset.\n\nI play at full volume, the band's at full density. I come down to a whisper — and the band comes down with me. I build back up, and it builds back.\n\nWhy it matters: a fixed recording has one volume, the one it was recorded at. So practising a quiet chorus against it isn't a musical decision, it's just you getting smaller under something that can't hear you.\n\nFree to try in the browser, no signup.",
+          "onScreenText": [
+            "FOLLOWS YOUR DYNAMICS",
+            "mic tracks how hard you play",
+            "come down → band comes down",
+            "build → it builds",
+            "free · no signup"
+          ],
+          "caption": "Backing track that follows dynamics: the mic tracks how hard you're playing and the rhythm section moves with you. Free in the browser. #dynamics #backingtrack #jazzpractice #musictech",
+          "hashtags": [
+            "#dynamics",
+            "#backingtrack",
+            "#jazzpractice",
+            "#musictech",
+            "#responsiveaccompaniment"
+          ],
+          "durationTarget": "0:36"
+        }
+      ],
+      "forumPosts": [
+        {
+          "venue": "r/WeAreTheMusicMakers",
+          "title": "Dynamics quietly disappear from solo practice, and I think it's structural",
+          "body": "A pattern I noticed in my own playing and have since seen in others, offered in case it's useful.\n\nI could not remember the last time I had practised a deliberately quiet chorus. Not tentative-quiet — quiet as a decision, sustained, all the way through.\n\nWhen I thought about why, the answer seemed structural rather than lazy. I practise against fixed recordings. A recording has exactly one dynamic level: the one it was captured at. So when I play quietly against it, nothing responds. I don't shape anything. I just become less audible underneath something that is indifferent to me. That feels bad and produces no musical result, so over time I stopped, without ever deciding to.\n\nThe consequence only shows up with other people. You get on a stand, someone takes it down for a chorus, and you discover your dynamic range in performance is roughly one notch wide — because everything you've reinforced for years has been at one level.\n\nThings that seem to help, none of which require any particular gear:\n\n- Practise a chorus at a chosen dynamic and commit to it, even though nothing responds. Treat it as an exercise in intent rather than interaction.\n- Record yourself. It's the only honest feedback available when the accompaniment can't give you any.\n- Play with actual people as often as possible, obviously.\n\nCurious whether other people have caught this in themselves, and whether anyone has a better workaround than 'just be disciplined about it', which is what I'm currently doing and which is clearly the weakest possible answer.",
+          "disclosure": "Disclosure: I build Jam-a-Lot, which has a rhythm section that responds to mic input, so I'm obviously interested in this problem and stand to benefit if people agree it's real. The workarounds above deliberately don't involve it.",
+          "painPointAddressed": "Practising against fixed recordings gives no feedback for dynamics, so dynamic range quietly atrophies without the player noticing.",
+          "subredditRules": "r/WeAreTheMusicMakers wants substantive discussion and removes promotional posts. Affiliation must be disclosed and the post must be useful independent of any product.",
+          "postingGuidance": "The workaround list must be genuinely product-free, or the post reads as a setup. Ask for better answers than your own and mean it."
+        },
+        {
+          "venue": "r/ipadmusic",
+          "title": "Has anyone found a play-along that responds to input level rather than just playing back?",
+          "body": "Asking because I've been through a lot of these apps and want to know if I've missed something.\n\nThe category seems to split into two approaches. Either you get MIDI-driven accompaniment, which is endlessly editable but doesn't react to you in any way, or you get recorded audio stems, which sound genuinely good but are completely fixed — the take was finished before you opened the app.\n\nWhat I keep wanting is something in between: accompaniment that adjusts to what I'm actually doing while I play. Specifically dynamics. If I take a chorus down, I want the rhythm section to come down with me rather than continuing at recorded level while I get progressively less audible.\n\nI'm aware this is a hard problem and that latency on iOS makes anything mic-driven fiddly. But it seems like the obvious gap, and it's odd that the category has stabilised around two approaches that both ignore the player entirely.\n\nHas anyone found anything that does this well? I'd genuinely like to know about alternatives — this isn't rhetorical, I've been looking for a while and would rather use something that already exists than keep waiting.\n\nAlso interested in whether anyone's tried routing through an audio interface rather than the built-in mic and whether that changes the practicality.",
+          "disclosure": "Disclosure before anyone finds it out later: I'm building something in this space (Jam-a-Lot, browser-based rather than native iOS), which is exactly why I want to know what already exists and what people have tried. Happy for this to be removed if it reads as fishing.",
+          "painPointAddressed": "The play-along category splits into non-reactive MIDI and fixed audio stems, with nothing that responds to the player's dynamics.",
+          "subredditRules": "r/ipadmusic is app-focused and tolerant of developer participation when clearly disclosed, but dislikes launch announcements dressed as questions.",
+          "postingGuidance": "Genuinely engage with any alternatives suggested, including competitors — the post is only honest if you'd actually use a better answer. Do not link your own thing in the body."
+        }
+      ]
     }
   ]
 }
